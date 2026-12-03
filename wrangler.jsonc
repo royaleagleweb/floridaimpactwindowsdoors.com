@@ -1,6 +1,6 @@
 {
   "$schema": "https://unpkg.com/wrangler@latest/config-schema.json",
-  "name": "floridaimpactwindowsdoors",
+  "name": "floridaimpactwindowsdoorscom",
   "compatibility_date": "2025-04-01",
   "main": "worker/index.ts",
   // /api/lead posts form leads to WhatsApp. Set each GREEN_API_* value with
