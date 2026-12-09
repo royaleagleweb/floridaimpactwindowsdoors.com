@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { cities } from "@/data/cities";
+import { cities, localServiceAnchors } from "@/data/cities";
 
 const cityNameToSlug: Record<string, string> = {};
 for (const city of cities) {
@@ -14,14 +14,16 @@ const nameAliases: Record<string, string> = {
 
 /** Hubs that were easy for Google to miss because they were not in the old footer lists. */
 const extraByCounty: Record<string, string[]> = {
-  "Miami-Dade County": ["Miami Gardens"],
-  "Broward County": ["Pompano Beach", "North Lauderdale"],
-  "Palm Beach County": ["Royal Palm Beach", "Greenacres", "Juno Beach", "Tequesta", "Lake Worth Beach"],
+  "Miami-Dade County": ["Miami Gardens", "Miami Lakes"],
+  "Broward County": ["Pompano Beach", "North Lauderdale", "Dania Beach", "Cooper City"],
+  "Palm Beach County": ["Royal Palm Beach", "Greenacres", "Juno Beach", "Tequesta", "Lake Worth Beach", "Loxahatchee"],
 };
 
 interface ServiceAreaLinksProps {
   title: string;
   subtitle?: string;
+  /** Anchor phrase for the priority city pages. Defaults to "impact windows". */
+  priorityPhrase?: string;
   counties: {
     county: string;
     cities: string[];
@@ -33,7 +35,7 @@ function resolveName(name: string): string {
   return nameAliases[name] ?? name;
 }
 
-export default function ServiceAreaLinks({ title, subtitle, counties }: ServiceAreaLinksProps) {
+export default function ServiceAreaLinks({ title, subtitle, counties, priorityPhrase = "impact windows" }: ServiceAreaLinksProps) {
   return (
     <section className="py-20 bg-gray-50">
       <div className="max-w-7xl mx-auto px-4">
@@ -85,7 +87,9 @@ export default function ServiceAreaLinks({ title, subtitle, counties }: ServiceA
                           href={`/areas/${item.slug}/`}
                           className="hover:text-palm-600 transition-colors"
                         >
-                          {item.label}
+                          {localServiceAnchors[item.slug]
+                            ? localServiceAnchors[item.slug].replace(/^impact windows/, priorityPhrase)
+                            : item.label}
                         </Link>
                       ) : (
                         item.label

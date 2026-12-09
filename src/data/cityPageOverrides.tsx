@@ -83,6 +83,17 @@ const hollywood: CityPageOverride = {
         That is a daily reason to replace, not a storm-season talking point.
       </p>
       <p>
+        Hollywood sits between Dania Beach and Hallandale Beach. The Broadwalk and A1A are the beach
+        side. Hollywood Boulevard runs to Young Circle and ArtsPark. Sheridan Street runs west toward
+        Topeekeegee Yugnee Park and West Lake Park. North of Stirling Road, Fort Lauderdale-Hollywood
+        International Airport and Port Everglades are the landmarks people use for the north end of
+        town. The same Broward HVHZ rules cover the next cities over:{" "}
+        <InlineLink href="/areas/dania-beach/">impact windows in Dania Beach</InlineLink> and, west of
+        the Turnpike,{" "}
+        <InlineLink href="/areas/cooper-city/">impact windows in Cooper City</InlineLink>. This page is
+        the Hollywood service page. The shop address is here because the company is here.
+      </p>
+      <p>
         Brand fit from this shop: PGT WinGuard is the usual whole-house pick for typical Hollywood openings —
         vinyl or aluminum, single-hung and{" "}
         <InlineLink href="/services/door-types/sliding-glass/">sliding glass doors</InlineLink> from one factory.
@@ -353,6 +364,419 @@ const miramar: CityPageOverride = {
   ],
 };
 
+const daniaBeach: CityPageOverride = {
+  title: "Impact Windows & Doors in Dania Beach, FL",
+  description:
+    "Impact windows and doors in Dania Beach, Broward County — not Miami-Dade. HVHZ homes from the historic downtown to the Intracoastal. Free estimates.",
+  h1: (
+    <>
+      Impact Windows & Doors in <span className="gradient-text">Dania Beach</span>, FL
+    </>
+  ),
+  heroIntro: (
+    <>
+      Dania Beach is in Broward County, between Fort Lauderdale and Hollywood, on the county line with
+      Miami-Dade. It is not a Miami-Dade city. The antique district along US-1, 1920s houses downtown,
+      1960s concrete-block houses, and newer townhomes all sit in the High-Velocity Hurricane Zone, with
+      the Intracoastal, Port Everglades, and the airport on the edges of town.
+    </>
+  ),
+  countyBadge: "Dania Beach · Broward HVHZ",
+  uniqueHeading: "A Broward city on the Miami-Dade line, not a Miami-Dade city",
+  uniqueBody: (
+    <>
+      <p>
+        Dania Beach was founded in 1904 and is one of the oldest cities in Broward. The housing is not
+        one subdivision repeated. Downtown still has early wood-frame houses and non-standard openings.
+        Later streets are concrete block and stucco. Townhome rows are newer. East of US-1, low
+        elevation, the Intracoastal, and the Port Everglades channel are the water problem. West of
+        I-95 the problem is more ordinary Broward debris: tile, trees, and older single-pane aluminum.
+      </p>
+      <p>
+        Because the city is Broward, the permit path is the HVHZ path: a current Miami-Dade Notice of
+        Acceptance that matches the opening, and a City of Dania Beach permit. A Florida Product Approval
+        that a Palm Beach city might accept is not the packet we copy onto a Dania Beach job. We pull
+        the permit from the Hollywood shop on Stirling Road, a short drive south.
+      </p>
+      <p>
+        Sliding glass doors show up on these houses as often as the windows do. If the search was for
+        doors, start with{" "}
+        <InlineLink href="/services/impact-doors/">impact doors</InlineLink> and the{" "}
+        <InlineLink href="/services/door-types/sliding-glass/">sliding glass door</InlineLink> page, then
+        come back to the openings on the house. Neighbors with the same Broward rules are{" "}
+        <InlineLink href="/areas/hollywood/">impact windows in Hollywood</InlineLink> to the south and{" "}
+        <InlineLink href="/areas/fort-lauderdale/">Fort Lauderdale</InlineLink> to the north.{" "}
+        <InlineLink href="/areas/hallandale-beach/">Hallandale Beach</InlineLink> is the next city south
+        of Hollywood.
+      </p>
+    </>
+  ),
+  codeParagraph: (
+    <>
+      Dania Beach is in Broward County&apos;s High-Velocity Hurricane Zone, not Miami-Dade County. The
+      city limits sit on the Miami-Dade line, which is why the county gets mixed up. Replacement impact
+      windows and doors need HVHZ-approved assemblies — typically a current Miami-Dade NOA — and a City
+      of Dania Beach permit. That is the same zone family as Hollywood, and a different path from Palm
+      Beach County, where an FL# is often accepted.
+    </>
+  ),
+  hurricaneZone: "HVHZ (Broward)",
+  buildingCodeNote: "City of Dania Beach + FBC / NOA",
+  officeLine: "Served from Hollywood HQ",
+  faqs: [
+    {
+      question: "Is Dania Beach in Miami-Dade County or Broward County?",
+      answer:
+        "Broward County. Dania Beach is between Fort Lauderdale and Hollywood, on the county line with Miami-Dade. The city itself is Broward. Permits are City of Dania Beach permits, not Miami-Dade County permits.",
+    },
+    {
+      question: "Are impact windows and doors in Dania Beach in the HVHZ?",
+      answer:
+        "Yes. All of Broward County is in the High-Velocity Hurricane Zone. Impact windows and doors in Dania Beach generally need a current Miami-Dade Notice of Acceptance for the size and anchors being installed, plus a City of Dania Beach permit and inspection.",
+    },
+    {
+      question: "What kinds of homes are common in Dania Beach?",
+      answer:
+        "The city mixes 1920s wood-frame houses in the historic downtown, 1960s concrete-block houses, and newer townhomes. Older downtown openings are often not a stock size. East of US-1, houses deal with the Intracoastal and Port Everglades. West of I-95, the houses look more like the rest of inland Broward.",
+    },
+    {
+      question: "Do you install impact doors in Dania Beach, or only windows?",
+      answer:
+        "Both. Entry doors and sliding glass doors are openings on the same Broward permit. A window-only scope leaves the largest opening on many of these houses unprotected. We measure windows and doors from our shop at 3000 Stirling Rd, Hollywood, and pull the Dania Beach permit.",
+    },
+  ],
+};
+
+const tequesta: CityPageOverride = {
+  title: "Impact Windows & Doors in Tequesta, FL",
+  description:
+    "Impact windows and doors in Tequesta, Palm Beach County. Not the HVHZ: river and inlet homes near Jupiter, where an FL# is often accepted. Free estimates.",
+  h1: (
+    <>
+      Impact Windows & Doors in <span className="gradient-text">Tequesta</span>, FL
+    </>
+  ),
+  heroIntro: (
+    <>
+      Tequesta is a Palm Beach County village at the Loxahatchee River and the Jupiter Inlet, on the
+      Martin County line. It is not in the High-Velocity Hurricane Zone. Houses run from 1970s ranches
+      to custom riverfront homes and golf-course houses around Tequesta Country Club, many of them with
+      a lot of glass facing the water.
+    </>
+  ),
+  countyBadge: "Tequesta · Palm Beach, not HVHZ",
+  uniqueHeading: "A river-and-inlet village, with Palm Beach paperwork",
+  uniqueBody: (
+    <>
+      <p>
+        Tequesta sits at the north end of Palm Beach County, beside Jupiter and across the inlet from
+        the coast. The Loxahatchee River is the southern and western edge of the village. Waterfront
+        houses here were built to face that river, so the openings are larger than a typical inland
+        ranch. Tequesta Country Club adds golf-course houses. Inland streets are more often 1970s
+        single-family ranches. The tree canopy is part of the debris story in a storm, which Frances
+        and Jeanne made obvious in 2004.
+      </p>
+      <p>
+        Palm Beach County is a wind-borne debris region, not the HVHZ that covers Miami-Dade and
+        Broward. A current Florida Product Approval is often what the Village of Tequesta permit asks
+        for. We do not paste a Broward NOA packet onto a Tequesta application and call it the same job.
+        Salt still matters on river and inlet elevations, so hardware and finish get specified for that
+        exposure even when the approval type is an FL#.
+      </p>
+      <p>
+        Jupiter is the neighboring city people often search instead.{" "}
+        <InlineLink href="/areas/jupiter/">Impact windows in Jupiter</InlineLink> cover a larger town
+        with the same county rules.{" "}
+        <InlineLink href="/areas/palm-beach-gardens/">Palm Beach Gardens</InlineLink> and{" "}
+        <InlineLink href="/areas/juno-beach/">Juno Beach</InlineLink> are farther south. For the
+        difference between this county and Broward, read{" "}
+        <InlineLink href="/blog/impact-window-cost-palm-beach-county/">Palm Beach County cost notes</InlineLink>.
+        We measure Tequesta from the Hollywood shop and pull the local permit.
+      </p>
+    </>
+  ),
+  codeParagraph: (
+    <>
+      Tequesta is in Palm Beach County, not in the High-Velocity Hurricane Zone. Miami-Dade and Broward
+      are the HVHZ. Tequesta is in the wind-borne debris region, where a Florida Product Approval (FL#)
+      is often accepted. The Village of Tequesta still permits the work. We submit the approval that
+      matches the product and the opening, rather than a copied Broward HVHZ package.
+    </>
+  ),
+  hurricaneZone: "Wind-borne debris (not HVHZ)",
+  buildingCodeNote: "Village of Tequesta · FL# often accepted",
+  officeLine: "Served from Hollywood HQ",
+  faqs: [
+    {
+      question: "Is Tequesta in the High-Velocity Hurricane Zone?",
+      answer:
+        "No. Tequesta is in Palm Beach County, which is a wind-borne debris region, not the HVHZ that covers Miami-Dade and Broward. Impact products still need a permit and a current approval. A Florida Product Approval is often accepted here.",
+    },
+    {
+      question: "What county is Tequesta in?",
+      answer:
+        "Palm Beach County. The village is at the north end of the county, on the Martin County line, at the Loxahatchee River and the Jupiter Inlet. It is not in Martin County and it is not in Broward.",
+    },
+    {
+      question: "What home styles are common in Tequesta?",
+      answer:
+        "Mostly single-family houses: 1970s ranches, custom waterfront homes with glass facing the Loxahatchee River, and golf-course houses around Tequesta Country Club. River elevations tend to have more glass than the inland streets.",
+    },
+    {
+      question: "How is a Tequesta permit different from a Hollywood permit?",
+      answer:
+        "Hollywood is Broward HVHZ and typically needs a Miami-Dade NOA. Tequesta is Palm Beach County, and an FL# is often enough if it matches the opening. We pull the Village of Tequesta permit either way. The shop is at 3000 Stirling Rd, Hollywood.",
+    },
+  ],
+};
+
+const miamiLakes: CityPageOverride = {
+  title: "Impact Windows & Doors in Miami Lakes, FL",
+  description:
+    "Impact windows and doors in Miami Lakes, Miami-Dade. HVHZ glass for planned ranch and two-story homes around the lakes and Town Center. Free estimates.",
+  h1: (
+    <>
+      Impact Windows & Doors in <span className="gradient-text">Miami Lakes</span>, FL
+    </>
+  ),
+  heroIntro: (
+    <>
+      Miami Lakes is a master-planned town in Miami-Dade County, built around a chain of lakes starting
+      in the 1960s. Original sections are ranch and split-level concrete-block houses. Later sections,
+      including Miami Lakes West, are two-story houses and townhomes. The whole town is in the
+      High-Velocity Hurricane Zone.
+    </>
+  ),
+  countyBadge: "Miami Lakes · Miami-Dade HVHZ",
+  uniqueHeading: "A planned lake town, not a beach city with the name swapped",
+  uniqueBody: (
+    <>
+      <p>
+        Miami Lakes does not look like Miami Beach, and it should not be written like it. The Graham
+        Companies planned the town on former dairy land. Streets wind around the lakes. Main Street and
+        the Town Center are the commercial core. Neighborhoods such as Royal Oaks, Lakeshore, and Lake
+        Patricia are single-family concrete-block houses, many of them from the 1960s and 1970s, with
+        original aluminum single-hung or jalousie windows. Newer western sections add two-story houses
+        and townhomes. HOAs in those sections often care that the new frames match the street.
+      </p>
+      <p>
+        The town is inland Miami-Dade. There is no ocean salt story and no dune line. The lakes and the
+        flat streets do not block wind, which is why Wilma in 2005 peeled roofs and sent tile through
+        unprotected glass. The code story is still HVHZ: Miami-Dade County, a current Notice of
+        Acceptance, and a Town of Miami Lakes permit. That is the same product standard as Hialeah or
+        Doral, and a different approval path from Palm Beach County.
+      </p>
+      <p>
+        Nearby pages with the same county rules:{" "}
+        <InlineLink href="/areas/hialeah/">impact windows in Hialeah</InlineLink>,{" "}
+        <InlineLink href="/areas/miami-gardens/">Miami Gardens</InlineLink>, and{" "}
+        <InlineLink href="/areas/doral/">Doral</InlineLink>. For how Miami-Dade quotes differ from
+        Broward, see{" "}
+        <InlineLink href="/blog/impact-window-cost-miami-dade-county/">Miami-Dade cost notes</InlineLink>.
+        We measure Miami Lakes from 3000 Stirling Rd in Hollywood.
+      </p>
+    </>
+  ),
+  codeParagraph: (
+    <>
+      Miami Lakes is in Miami-Dade County&apos;s High-Velocity Hurricane Zone, the same zone as the rest
+      of the county and Broward. It is not on the Palm Beach path, where a Florida Product Approval is
+      often accepted. Impact windows and doors here generally need a current Miami-Dade NOA and a Town
+      of Miami Lakes permit. We pull that permit and install to the approval.
+    </>
+  ),
+  hurricaneZone: "HVHZ (Miami-Dade)",
+  buildingCodeNote: "Town of Miami Lakes + FBC / NOA",
+  officeLine: "Served from Hollywood HQ",
+  faqs: [
+    {
+      question: "Is Miami Lakes in the High-Velocity Hurricane Zone?",
+      answer:
+        "Yes. Miami Lakes is in Miami-Dade County, and the entire county is in the HVHZ. Replacement impact windows and doors generally need a current Miami-Dade Notice of Acceptance and a Town of Miami Lakes permit.",
+    },
+    {
+      question: "What do Miami Lakes houses usually look like?",
+      answer:
+        "The original sections are 1960s and 1970s ranch and split-level concrete-block houses with stucco, often still on aluminum single-hung or jalousie windows. Miami Lakes West and later sections add two-story houses and townhomes. Many streets are HOA communities that want the new frames to match.",
+    },
+    {
+      question: "Is Miami Lakes a coastal install?",
+      answer:
+        "No. The town is inland, planned around its lakes, with the Palmetto Expressway and I-75 as the main highways. Wind and neighbor debris are the storm issue. Salt-air hardware specified for a beach condo is not the default conversation on these streets.",
+    },
+    {
+      question: "Which nearby cities use the same permit rules?",
+      answer:
+        "Hialeah, Hialeah Gardens, Miami Gardens, and Doral are also Miami-Dade HVHZ. Each city still has its own building department. We pull the Town of Miami Lakes permit for a Miami Lakes address, not a generic county form with the city name changed.",
+    },
+  ],
+};
+
+const loxahatchee: CityPageOverride = {
+  title: "Impact Windows & Doors in Loxahatchee, FL",
+  description:
+    "Impact windows and doors in Loxahatchee, Palm Beach County. Not the HVHZ: acreage and equestrian homes beside the wildlife refuge. Free estimates.",
+  h1: (
+    <>
+      Impact Windows & Doors in <span className="gradient-text">Loxahatchee</span>, FL
+    </>
+  ),
+  heroIntro: (
+    <>
+      Loxahatchee, in western Palm Beach County, is acreage and equestrian property along the Arthur R.
+      Marshall Loxahatchee National Wildlife Refuge — not a beach city and not the High-Velocity
+      Hurricane Zone. Lots are often an acre or more, with ranch houses, barns, and custom homes rather
+      than a repeated subdivision plan.
+    </>
+  ),
+  countyBadge: "Loxahatchee · Palm Beach, not HVHZ",
+  uniqueHeading: "Western acreage beside the refuge, with Palm Beach rules",
+  uniqueBody: (
+    <>
+      <p>
+        &quot;Loxahatchee&quot; on a 33470 address usually means the western Palm Beach communities along
+        Southern Boulevard, Okeechobee Boulevard, and Seminole Pratt Whitney Road. Loxahatchee Groves is
+        its own town in that area. The Acreage and the surrounding estate streets are mostly
+        unincorporated Palm Beach County. The wildlife refuge, the northern Everglades, is the western
+        edge. Wellington and Royal Palm Beach are the suburban cities to the east.
+      </p>
+      <p>
+        Houses here are not a single floor plan. Equestrian properties often have a main house plus a
+        barn, a guest house, or a workshop. Custom ranches and Mediterranean-style estates show up on
+        the same roads as newer planned streets such as Fox Trail and Deer Run. Open terrain means wind
+        crosses the refuge with little in the way. That is a design-pressure conversation. It does not
+        turn Palm Beach County into the HVHZ.
+      </p>
+      <p>
+        Palm Beach County is a wind-borne debris region. A Florida Product Approval is often the approval
+        on the permit. Unincorporated addresses are reviewed by the county. Loxahatchee Groves reviews
+        its own town. We say which one is on the proposal. Eastern neighbors with the same county rules
+        are <InlineLink href="/areas/wellington/">impact windows in Wellington</InlineLink> and{" "}
+        <InlineLink href="/areas/royal-palm-beach/">Royal Palm Beach</InlineLink>. The code contrast with
+        Broward is on the{" "}
+        <InlineLink href="/blog/impact-window-cost-palm-beach-county/">Palm Beach cost page</InlineLink>.
+      </p>
+    </>
+  ),
+  codeParagraph: (
+    <>
+      Loxahatchee is in Palm Beach County. It is not in the High-Velocity Hurricane Zone that covers
+      Miami-Dade and Broward. Opening protection still applies in the wind-borne debris region, and a
+      Florida Product Approval (FL#) is often accepted. Large custom openings and outbuildings still have
+      to match the approval for that size. We do not treat a barn, a guest house, or a wide slider as a
+      copy of a bedroom window.
+    </>
+  ),
+  hurricaneZone: "Wind-borne debris (not HVHZ)",
+  buildingCodeNote: "Palm Beach County or Loxahatchee Groves · FL# often accepted",
+  officeLine: "Served from Hollywood HQ",
+  faqs: [
+    {
+      question: "Is Loxahatchee in the HVHZ?",
+      answer:
+        "No. Loxahatchee is in western Palm Beach County, which is a wind-borne debris region, not the High-Velocity Hurricane Zone. Miami-Dade and Broward are the HVHZ. A Florida Product Approval is often accepted on Palm Beach permits.",
+    },
+    {
+      question: "Is Loxahatchee its own city?",
+      answer:
+        "Partly. Loxahatchee Groves is an incorporated town. Much of the 33470 area people call Loxahatchee, including The Acreage, is unincorporated Palm Beach County. This page covers that western area. The county is Palm Beach either way.",
+    },
+    {
+      question: "What homes are typical in Loxahatchee?",
+      answer:
+        "Acreage lots with ranch houses, equestrian properties that include barns or guest houses, and custom homes. Some newer streets, including Fox Trail and Deer Run, repeat a plan. Many older properties do not. Openings are often larger than a standard suburban single-hung.",
+    },
+    {
+      question: "Who permits impact windows in Loxahatchee?",
+      answer:
+        "Unincorporated Palm Beach County addresses go through the county. The Town of Loxahatchee Groves permits inside the town. We identify which one applies before the application goes in. Crews are based at 3000 Stirling Rd, Hollywood.",
+    },
+  ],
+};
+
+const cooperCity: CityPageOverride = {
+  title: "Impact Windows & Doors in Cooper City, FL",
+  description:
+    "Impact windows and doors in Cooper City, Broward County. HVHZ glass for Rock Creek, Embassy Lakes, Monterra, and other CBS subdivisions. Free estimates.",
+  h1: (
+    <>
+      Impact Windows & Doors in <span className="gradient-text">Cooper City</span>, FL
+    </>
+  ),
+  heroIntro: (
+    <>
+      Cooper City is a Broward suburb between Davie and Pembroke Pines, with Southwest Ranches to the
+      west. Most houses are 1980s and 1990s two-story concrete-block homes in subdivisions such as Rock
+      Creek and Embassy Lakes, plus newer houses in Monterra. The city is in the High-Velocity Hurricane
+      Zone.
+    </>
+  ),
+  countyBadge: "Cooper City · Broward HVHZ",
+  uniqueHeading: "Subdivision CBS houses, with Broward HVHZ permits",
+  uniqueBody: (
+    <>
+      <p>
+        A Cooper City house is usually a two-story concrete-block home with a tile roof, a two-car
+        garage, and a screened lanai. Rock Creek, Embassy Lakes, Country Glen, and Cooper Colony are
+        that pattern. Monterra is the newer end of town. The openings repeat more than they do in
+        downtown Hollywood or Dania Beach, but a lanai slider and a second-story window are still the
+        lines that change a quote. Many of these houses were built with shutter tracks rather than
+        impact glass.
+      </p>
+      <p>
+        Wilma in 2005 took tile off roofs in Rock Creek and Embassy Lakes, and that tile became the
+        debris for the next house. The western edge, toward Southwest Ranches, is more open. None of
+        that changes the code map: Cooper City is Broward, so it is HVHZ. The City of Cooper City
+        permit expects an approval that matches the opening, typically a current Miami-Dade NOA. Palm
+        Beach&apos;s FL# path is the wrong template here.
+      </p>
+      <p>
+        Davie is north, Pembroke Pines is south, and Hollywood is east. Pages for those cities:{" "}
+        <InlineLink href="/areas/davie/">impact windows in Davie</InlineLink>,{" "}
+        <InlineLink href="/areas/pembroke-pines/">Pembroke Pines</InlineLink>, and{" "}
+        <InlineLink href="/areas/hollywood/">impact windows in Hollywood</InlineLink>. The garage still
+        counts as an opening if the goal is the whole house — see{" "}
+        <InlineLink href="/services/door-types/garage/">impact garage doors</InlineLink>. We measure
+        Cooper City from the Stirling Road shop.
+      </p>
+    </>
+  ),
+  codeParagraph: (
+    <>
+      Cooper City is in Broward County&apos;s High-Velocity Hurricane Zone, same as Davie, Pembroke
+      Pines, and Hollywood. It is not on the Palm Beach wind-borne debris path. Impact windows and
+      doors need HVHZ-approved assemblies — typically a current Miami-Dade NOA — and a City of Cooper
+      City permit. Shutters already on the house can be a legal starting point. Switching those
+      openings to impact glass still needs a permit.
+    </>
+  ),
+  hurricaneZone: "HVHZ (Broward)",
+  buildingCodeNote: "City of Cooper City + FBC / NOA",
+  officeLine: "Served from Hollywood HQ",
+  faqs: [
+    {
+      question: "Is Cooper City in the HVHZ?",
+      answer:
+        "Yes. Cooper City is in Broward County, and all of Broward is in the High-Velocity Hurricane Zone. Impact windows and doors generally need a current Miami-Dade NOA and a City of Cooper City permit.",
+    },
+    {
+      question: "What do Cooper City homes look like?",
+      answer:
+        "Mostly 1980s and 1990s two-story concrete-block houses with tile roofs, two-car garages, and screened lanais, in subdivisions such as Rock Creek, Embassy Lakes, Country Glen, and Cooper Colony. Monterra is newer. Many houses were built with shutter tracks.",
+    },
+    {
+      question: "How is Cooper City different from Hollywood?",
+      answer:
+        "Both are Broward HVHZ, so the product standard is the same family. Hollywood includes beach condos, salt air, and older ranches. Cooper City is inland subdivisions with repeated two-story plans, a lanai slider, and western exposure toward Southwest Ranches. The City of Cooper City signs the permit, not the City of Hollywood.",
+    },
+    {
+      question: "Do garage doors count on a Cooper City impact window job?",
+      answer:
+        "The garage is its own opening. Protecting the windows and leaving a non-rated garage door is a common way to miss whole-house opening protection. We can include an impact garage door in the same Cooper City scope, or phase it, as long as the proposal says which openings are in this visit.",
+    },
+  ],
+};
+
 export const cityPageOverrides: Record<string, CityPageOverride> = {
   hollywood,
   "boca-raton": bocaRaton,
@@ -367,6 +791,11 @@ export const cityPageOverrides: Record<string, CityPageOverride> = {
   aventura,
   "delray-beach": delrayBeach,
   "west-palm-beach": westPalmBeach,
+  "dania-beach": daniaBeach,
+  tequesta,
+  "miami-lakes": miamiLakes,
+  loxahatchee,
+  "cooper-city": cooperCity,
 };
 
 export function getCityPageOverride(slug: string): CityPageOverride | undefined {

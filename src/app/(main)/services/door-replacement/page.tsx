@@ -378,6 +378,7 @@ export default function DoorReplacementPage() {
 
       {/* Service Areas */}
       <ServiceAreaLinks
+        priorityPhrase="impact doors"
         title="Door Replacement Throughout South Florida"
         counties={[
           { county: "Miami-Dade County", cities: ["Miami", "Miami Beach", "Coral Gables", "Hialeah", "Doral", "Aventura", "Pinecrest", "Key Biscayne"], href: "/areas/miami/" },

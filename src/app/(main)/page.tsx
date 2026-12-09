@@ -7,9 +7,14 @@ import HowItWorks from "@/components/HowItWorks";
 import { homeGuides } from "@/lib/guideLinks";
 
 export const metadata: Metadata = {
-  title: "Impact Windows & Doors Hollywood | Serving South Florida",
+  title: { absolute: "Impact Windows & Doors in South Florida" },
   description:
-    "Premium impact windows & doors at affordable prices. Serving Broward & Palm Beach County. A+ BBB rating, 5-star reviews. HVHZ experts. Call (754) 600-4876.",
+    "Impact windows and doors for homes in Miami-Dade, Broward, and Palm Beach. Hurricane-rated installation and free in-home estimates. Call (754) 600-4876.",
+  openGraph: {
+    title: "Impact Windows & Doors in South Florida",
+    description:
+      "Impact windows and doors for homes in Miami-Dade, Broward, and Palm Beach. Hurricane-rated installation and free in-home estimates. Call (754) 600-4876.",
+  },
   alternates: { canonical: "https://floridaimpactwindowsdoors.com/" },
 };
 
@@ -72,8 +77,8 @@ export default function HomePage() {
   const homeSchema = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    name: "Impact Windows & Doors Hollywood | Serving South Florida",
-    description: "South Florida's premier impact window and door installation company. Hurricane-rated protection for homes in Miami-Dade, Broward & Palm Beach County.",
+    name: "Impact Windows & Doors in South Florida",
+    description: "Impact windows and doors for homes in Miami-Dade, Broward, and Palm Beach County. Hurricane-rated installation and free in-home estimates.",
     url: "https://floridaimpactwindowsdoors.com/",
     isPartOf: { "@type": "WebSite", name: "Florida Impact Windows & Doors", url: "https://floridaimpactwindowsdoors.com" },
   };
@@ -166,7 +171,11 @@ export default function HomePage() {
                 <span className="text-[#e8930f]">Affordable Prices</span>
               </h1>
               <p className="hero-description text-lg md:text-xl text-white/90 mb-5 max-w-xl leading-relaxed" data-speakable="true">
-                Protect your home with high-quality impact windows installed by HVHZ experts. We measure, permit, and install from 3000 Stirling Rd in Hollywood — serving Miami-Dade, Broward, and Palm Beach.
+                Protect your home with high-quality impact windows installed by HVHZ experts. We measure, permit, and install from 3000 Stirling Rd and serve Miami-Dade, Broward, and Palm Beach. For the city itself, see{" "}
+                <Link href="/areas/hollywood/" className="underline underline-offset-4 decoration-white/40 hover:decoration-[#e8930f]">
+                  impact windows in Hollywood
+                </Link>
+                .
               </p>
               <p className="text-base text-white/75 mb-10 max-w-xl leading-relaxed">
                 Every project installed by our own team, led by one of our owners &mdash; no shortcuts. Florida&apos;s most trusted brands for impact windows and doors.

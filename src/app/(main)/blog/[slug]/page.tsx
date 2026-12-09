@@ -27,13 +27,13 @@ export async function generateMetadata({
   }
 
   return {
-    title: post.title,
+    title: post.serpTitle ? { absolute: post.serpTitle } : post.title,
     description: post.excerpt,
     alternates: {
       canonical: `https://floridaimpactwindowsdoors.com/blog/${slug}/`,
     },
     openGraph: {
-      title: `${post.title} | Florida Impact Windows & Doors Blog`,
+      title: post.serpTitle ?? `${post.title} | Florida Impact Windows & Doors Blog`,
       description: post.excerpt,
       type: "article",
       publishedTime: post.date,

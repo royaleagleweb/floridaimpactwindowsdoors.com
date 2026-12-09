@@ -293,6 +293,7 @@ export default function ImpactDoorsPage() {
 
       {/* Service Areas */}
       <ServiceAreaLinks
+        priorityPhrase="impact doors"
         title="Impact Door Installation Throughout South Florida"
         subtitle="From oceanfront condos in Miami Beach to lakeside estates in Wellington, we install impact doors across the entire tri-county region."
         counties={[
