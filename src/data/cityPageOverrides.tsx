@@ -51,7 +51,7 @@ const hollywood: CityPageOverride = {
       Hollywood is our home base. A licensed contractor in your area measures, permits, and installs impact windows
       and doors from our shop and office at 3000 Stirling Rd, Hollywood, FL 33021 — not a remote call center.
       Beach condos along the Broadwalk, 1920s homes in Hollywood Lakes, and CBS ranches in Hollywood Hills all
-      sit in Broward&apos;s High-Velocity Hurricane Zone, so the glass we set has to carry a current Miami-Dade
+      sit in Broward&apos;s High-Velocity Hurricane Zone, so the glass that gets installed has to carry a current Miami-Dade
       NOA, not a generic inland label.
     </>
   ),
@@ -99,9 +99,8 @@ const hollywood: CityPageOverride = {
         <InlineLink href="/services/door-types/sliding-glass/">sliding glass doors</InlineLink> from one factory.
         CGI is the conversation when a beach condo or a wide water-view slider needs a heavier coastal
         assembly. ES Windows is the conversation when you want every opening protected without stretching
-        the budget, and you can wait for a South Florida-made aluminum line. We also install CWS when the
-        opening calls for it. We are a referral service, not the manufacturer and not the installer — PGT, CGI, and ES manufacture; a licensed contractor in your area measures, permits,
-        and set the units.
+        the budget, and you can wait for a South Florida-made aluminum line. A licensed contractor can install CWS when the
+        opening calls for it. We are a referral service, not the manufacturer and not the installer — PGT, CGI, and ES manufacture; a licensed contractor in your area measures, permits, and sets the units.
       </p>
       <p>
         Financing and paperwork live on the same job:{" "}
@@ -157,9 +156,9 @@ const hollywood: CityPageOverride = {
 };
 
 const bocaRaton: CityPageOverride = {
-  title: "Impact Windows Boca Raton | Palm Beach County Installer",
+  title: "Impact Windows Boca Raton | Palm Beach County",
   description:
-    "Impact windows in Boca Raton installed by Florida Impact Windows & Doors. Palm Beach County is a wind-borne debris region, not HVHZ — FL# products are often accepted. Permits pulled. Free estimates. (754) 600-4876.",
+    "Impact windows in Boca Raton, with installation by a licensed contractor. Palm Beach County is a wind-borne debris region, not HVHZ — FL# products are often accepted. Permits pulled. Free estimates. (754) 600-4876.",
   h1: (
     <>
       Impact Windows in <span className="gradient-text">Boca Raton</span> — Palm Beach Rules, Not Broward HVHZ
@@ -170,7 +169,7 @@ const bocaRaton: CityPageOverride = {
       Searching for impact windows in Boca Raton should not land you on a Broward template that calls every
       city an HVHZ. Boca is Palm Beach County: a wind-borne debris region where a current Florida Product
       Approval (FL#) is often accepted, and the City of Boca Raton — not Miami-Dade — signs the permit.
-      We still install the same PGT, CGI, and ES Windows lines we set in Hollywood; the paperwork and the
+      A licensed contractor can still install the same PGT, CGI, and ES Windows lines used in Hollywood; the paperwork and the
       country-club design review are what change.
     </>
   ),
@@ -202,8 +201,7 @@ const bocaRaton: CityPageOverride = {
         <InlineLink href="/brands/cgi/">CGI</InlineLink> (Sentinel / Estate) is the conversation for
         oversized sliders, golf-course glass walls, and east-side buildings that need a heavier coastal
         assembly. <InlineLink href="/brands/es-windows/">ES Windows</InlineLink> is the value line when
-        you want every opening done and the ARB will accept a clean aluminum profile. We are the installer
-        based at 3000 Stirling Rd in Hollywood — about a straight I-95 run north — and we treat Boca as a
+        you want every opening done and the ARB will accept a clean aluminum profile. The office is at 3000 Stirling Rd in Hollywood — about a straight I-95 run north — and we treat Boca as a
         regular service city, not an afterthought.
       </p>
       <p>
@@ -241,7 +239,7 @@ const bocaRaton: CityPageOverride = {
     {
       question: "Will Boca Raton accept an FL# instead of a Miami-Dade NOA?",
       answer:
-        "Often yes. Palm Beach municipalities commonly accept current Florida Product Approvals that meet local wind-borne debris rules. The City of Boca Raton still decides what goes on the permit for your address, elevation, and product. The licensed contractor pulls the permit and submit the approval that matches the unit we will install — we do not assume a Broward NOA package is required, or that any FL# will pass without checking the model.",
+        "Often yes. Palm Beach municipalities commonly accept current Florida Product Approvals that meet local wind-borne debris rules. The City of Boca Raton still decides what goes on the permit for your address, elevation, and product. The licensed contractor pulls the permit and submits the approval that matches the unit to be installed — we do not assume a Broward NOA package is required, or that any FL# will pass without checking the model.",
     },
     {
       question: "Do Boca country clubs and HOAs approve impact windows?",

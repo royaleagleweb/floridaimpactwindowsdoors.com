@@ -101,30 +101,30 @@ export const fortLauderdale: CityPageOverride = {
 };
 
 export const miami: CityPageOverride = {
-  title: "Impact Windows in Miami | Miami-Dade NOA Installer",
+  title: "Impact Windows in Miami | Miami-Dade NOA",
   description:
-    "Impact windows in Miami installed by Florida Impact Windows & Doors. Miami-Dade HVHZ — current NOA products, Miami-Dade permit, from our Hollywood shop. Brickell to Coconut Grove. Free estimates. (754) 600-4876.",
+    "Impact windows in Miami, with installation by a licensed contractor. Miami-Dade HVHZ — current NOA products, Miami-Dade permit, from our Hollywood shop. Brickell to Coconut Grove. Free estimates. (754) 600-4876.",
   h1: (
     <>
-      Impact Windows in <span className="gradient-text">Miami</span> — Miami-Dade NOA, Hollywood Crew
+      Impact Windows in <span className="gradient-text">Miami</span> — Miami-Dade NOA, Hollywood Office
     </>
   ),
   heroIntro: (
     <>
       Miami is Miami-Dade HVHZ from Brickell to Little Havana. Every replacement window and door needs a
-      current Miami-Dade Notice of Acceptance and a county (or municipal) permit. We are the installer at
+      current Miami-Dade Notice of Acceptance and a county (or municipal) permit. The office is at
       3000 Stirling Rd in Hollywood — not a Miami factory and not a brand catalog with the city name
       swapped in.
     </>
   ),
   countyBadge: "Miami · Miami-Dade HVHZ",
-  uniqueHeading: "Miami-Dade NOA is the document. The crew still leaves from Hollywood.",
+  uniqueHeading: "Miami-Dade NOA is the document. The office is in Hollywood.",
   uniqueBody: (
     <>
       <p>
         Miami-Dade invented the large-missile test that the rest of Florida copies. If someone quotes an
-        FL#-only product for a Miami house, that unit will not pass inspection. We submit the NOA that
-        matches the opening, pull the permit, and meet the inspector.
+        FL#-only product for a Miami house, that unit will not pass inspection. A licensed contractor submits the NOA that
+        matches the opening, pulls the permit, and meets the inspector.
       </p>
       <p>
         Coconut Grove and Coral Way still have 1920s–50s wood and CBS openings that are not square. Brickell
@@ -556,8 +556,8 @@ export const delrayBeach: CityPageOverride = {
   heroIntro: (
     <>
       Delray Beach is Palm Beach County: wind-borne debris region, not Broward HVHZ. A Florida
-      Product Approval (FL#) is often accepted. The City of Delray Beach signs the permit. We still
-      install PGT, CGI, and ES from Hollywood — the paperwork is what changes.
+      Product Approval (FL#) is often accepted. The City of Delray Beach signs the permit. A licensed contractor can still
+      install PGT, CGI, and ES. The office is in Hollywood — the paperwork is what changes.
     </>
   ),
   countyBadge: "Delray Beach · Palm Beach · not HVHZ",

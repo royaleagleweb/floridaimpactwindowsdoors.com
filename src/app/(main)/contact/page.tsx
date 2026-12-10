@@ -152,7 +152,7 @@ export default function ContactPage() {
                   </Link>
                   <Link href="/our-process/" className="flex items-center gap-2 text-palm-600 font-medium hover:text-palm-700 transition-colors">
                     <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
-                    Our Installation Process
+                    How Installation Works
                   </Link>
                   <Link href="/reviews/" className="flex items-center gap-2 text-palm-600 font-medium hover:text-palm-700 transition-colors">
                     <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>

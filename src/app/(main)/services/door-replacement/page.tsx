@@ -75,12 +75,12 @@ const faqs = [
   {
     question: "Can you replace a standard sliding door with a wider impact sliding door?",
     answer:
-      "Yes. If you want to widen an existing door opening to install a larger impact sliding glass door, a licensed contractor can modify the structural opening to accommodate the new size. This involves header and framing modifications, which we handle as part of the project. We also install multi-panel sliding door systems that provide extra-wide openings for homes that want to maximize their connection to outdoor living spaces.",
+      "Yes. If you want to widen an existing door opening to install a larger impact sliding glass door, a licensed contractor can modify the structural opening to accommodate the new size. This involves header and framing modifications, which that contractor handles as part of the project. Licensed contractors also install multi-panel sliding door systems that provide extra-wide openings for homes that want to maximize their connection to outdoor living spaces.",
   },
   {
     question: "How long does door replacement take?",
     answer:
-      "A single door replacement is typically completed in half a day to a full day depending on the type and any structural modifications needed. If you are replacing multiple doors throughout your home, expect 1 to 3 days of on-site work. The total project timeline from order to completion is usually 4 to 8 weeks, with manufacturing accounting for most of that lead time. We coordinate all permits and schedule inspections after installation.",
+      "A single door replacement is typically completed in half a day to a full day depending on the type and any structural modifications needed. If you are replacing multiple doors throughout your home, expect 1 to 3 days of on-site work. The total project timeline from order to completion is usually 4 to 8 weeks, with manufacturing accounting for most of that lead time. The licensed contractor pulls the permits and schedules inspections after installation.",
   },
   {
     question: "Do impact doors come in different colors and styles?",
@@ -166,10 +166,10 @@ export default function DoorReplacementPage() {
               Every door replacement project begins with a detailed assessment at your home. Our project manager evaluates the condition of your existing doors, measures each opening precisely, and discusses your preferences for style, color, hardware, and glass options. We then prepare a comprehensive proposal that includes product specifications, pricing, a timeline, and financing options. Once you approve the project, the licensed contractor handles permitting, order your custom doors, and schedule installation at a date that works for your family.
             </p>
             <p>
-              Installation quality is critical for doors because they must withstand both daily use and extreme storm conditions. Our certified crews use manufacturer-approved installation methods including proper structural anchoring, threshold waterproofing, and multi-point lock alignment. We set and adjust every door for smooth operation, ensure all weatherstripping creates a proper seal, and finish both the interior and exterior trim to a clean, professional standard. After installation, we coordinate the required building inspection and provide you with all warranty documentation.
+              Installation quality is critical for doors because they must withstand both daily use and extreme storm conditions. The licensed contractor uses the manufacturer's installation method, including structural anchoring, threshold waterproofing, and multi-point lock alignment. That contractor sets and adjusts every door, checks the weatherstripping, and finishes the trim. After installation, the contractor schedules the building inspection and leaves the warranty paperwork.
             </p>
             <p>
-              Whether your South Florida home needs a grand new entry door to make a statement in Coral Gables, a wider sliding glass system for a waterfront home in Fort Lauderdale, elegant French doors for a formal dining room in Boca Raton, or a complete door replacement package for a family home in Pembroke Pines, Florida Impact Windows & Doors has the product selection, installation expertise, and competitive pricing to make your project a success.
+              Whether your South Florida home needs a grand new entry door to make a statement in Coral Gables, a wider sliding glass system for a waterfront home in Fort Lauderdale, elegant French doors for a formal dining room in Boca Raton, or a complete door replacement package for a family home in Pembroke Pines, Florida Impact Windows & Doors can introduce you to a licensed contractor with the product options and a written price for the project.
             </p>
           </div>
         </div>
@@ -278,7 +278,7 @@ export default function DoorReplacementPage() {
               {
                 step: "03",
                 title: "Expert Installation",
-                description: "Our certified crews remove your old doors and install your new impact doors with factory-approved methods. We handle structural anchoring, weatherproofing, hardware alignment, and trim finishing.",
+                description: "A licensed contractor removes the old doors and installs the new impact doors with the manufacturer's method, including structural anchoring, weatherproofing, hardware alignment, and trim finishing.",
               },
               {
                 step: "04",

@@ -66,7 +66,7 @@ const resources = [
   { name: "Financing Options", href: "/financing/" },
   { name: "Hurricane Tips", href: "/hurricane-tips/" },
   { name: "Contractor Checklist", href: "/contractor-checklist/" },
-  { name: "Our Installation Process", href: "/our-process/" },
+  { name: "How Installation Works", href: "/our-process/" },
   { name: "Warranty Information", href: "/warranties/" },
   { name: "Careers", href: "/careers/" },
   { name: "Privacy Policy", href: "/privacy-policy/" },

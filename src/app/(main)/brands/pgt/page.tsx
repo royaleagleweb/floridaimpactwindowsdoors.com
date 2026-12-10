@@ -24,7 +24,7 @@ const pgtFaqs = [
   {
     question: "Is PGT approved for HVHZ homes in Broward and Miami-Dade?",
     answer:
-      "PGT impact lines, including WinGuard, carry Miami-Dade Notices of Acceptance and Florida Product Approvals. Approval is by model and glass package, not by the logo on the truck. We put the exact NOA on the permit so the inspector sees the same unit we set in the wall.",
+      "PGT impact lines, including WinGuard, carry Miami-Dade Notices of Acceptance and Florida Product Approvals. Approval is by model and glass package, not by the logo on the truck. The licensed contractor puts the exact NOA on the permit so the inspector sees the same unit that was set in the wall.",
   },
   {
     question: "How long do PGT impact windows take to arrive?",
@@ -183,7 +183,7 @@ export default function PGTBrandPage() {
               What sets PGT apart from competitors is the breadth and depth of their product catalog. Whether you need an affordable aluminum single hung window, a high-performance vinyl casement with triple-pane insulating glass, or an oversized multi-slide door system, PGT offers a solution engineered specifically for the demands of the Florida climate. Every product undergoes rigorous testing at their in-house test lab, which simulates hurricane-force wind pressures, large and small missile impacts, and forced-entry attempts before any unit leaves the factory floor.
             </p>
             <p>
-              PGT holds Miami-Dade County Notices of Acceptance and Florida Product Approvals across their entire lineup, giving South Florida homeowners confidence that their windows and doors will perform when the next major storm arrives. Beyond hurricane protection, PGT products deliver tangible everyday benefits including significant reductions in energy consumption, outside noise, and harmful UV radiation that damages interior furnishings. When you choose PGT through Florida Impact Windows & Doors, you get the full backing of Florida&apos;s premier manufacturer combined with our expert local installation.
+              PGT holds Miami-Dade County Notices of Acceptance and Florida Product Approvals across their entire lineup, giving South Florida homeowners confidence that their windows and doors will perform when the next major storm arrives. Beyond hurricane protection, PGT products deliver tangible everyday benefits including significant reductions in energy consumption, outside noise, and harmful UV radiation that damages interior furnishings. When you choose PGT through Florida Impact Windows & Doors, you get the full backing of Florida&apos;s premier manufacturer installed by a licensed contractor in your area.
             </p>
           </div>
         </div>

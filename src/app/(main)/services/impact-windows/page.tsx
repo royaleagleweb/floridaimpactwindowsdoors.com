@@ -83,7 +83,7 @@ const faqs = [
   {
     question: "How long does impact window installation take?",
     answer:
-      "A typical whole-home impact window installation in South Florida takes 1 to 3 days depending on the number of windows and the complexity of the project. Our experienced crews usually complete an average-sized home (10 to 15 windows) in about two days. The licensed contractor handles permits, inspections, and cleanup so you can enjoy your new windows with no hassle.",
+      "A typical whole-home impact window installation in South Florida takes 1 to 3 days depending on the number of windows and the complexity of the project. A licensed crew usually completes an average-sized home (10 to 15 windows) in about two days. The licensed contractor handles permits, inspections, and cleanup so you can enjoy your new windows with no hassle.",
   },
   {
     question: "Are impact windows required by Florida building code?",
@@ -266,7 +266,7 @@ export default function ImpactWindowsPage() {
           <div className="text-center mb-12">
             <span className="inline-block text-sm font-semibold text-palm-600 uppercase tracking-wider mb-3">Window Styles</span>
             <h2 className="text-3xl md:text-4xl font-bold font-display text-gray-900 mb-4">
-              Impact Window Types We Install
+              Impact Window Types
             </h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
               Every home is unique. We offer a full range of impact window styles to match your architecture, preferences, and budget.

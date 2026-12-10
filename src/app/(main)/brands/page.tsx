@@ -4,7 +4,7 @@ import RelatedGuides from "@/components/RelatedGuides";
 import { pgtGuides } from "@/lib/guideLinks";
 
 export const metadata: Metadata = {
-  title: "Impact Window Brands We Install | PGT, CGI, ES & CWS",
+  title: "Impact Window Brands | PGT, CGI, ES & CWS",
   description:
     "Licensed contractors install PGT, CGI, ES Windows, and Custom Window Systems from Hollywood. HVHZ/NOA in Miami-Dade and Broward. Palm Beach often accepts an FL#.",
   alternates: { canonical: "https://floridaimpactwindowsdoors.com/brands/" },
@@ -150,7 +150,7 @@ export default function BrandsPage() {
         <div className="max-w-3xl mx-auto px-4 text-center">
           <h2 className="text-3xl font-bold font-display text-white mb-4">Price more than one line on the same openings</h2>
           <p className="text-gray-300 mb-8">
-            Call (754) 600-4876 or request an estimate. A licensed contractor measures from Hollywood and write the permit for the county the house is actually in.
+            Call (754) 600-4876 or request an estimate. A licensed contractor measures from Hollywood and writes the permit for the county the house is actually in.
           </p>
           <Link href="/get-estimate/" className="inline-flex items-center gap-2 bg-gradient-to-r from-palm-500 to-palm-600 text-white px-8 py-4 rounded-full font-bold hover:from-palm-600 hover:to-palm-700 transition-all">
             Get a free estimate

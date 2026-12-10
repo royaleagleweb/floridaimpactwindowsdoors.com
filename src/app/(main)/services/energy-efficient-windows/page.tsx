@@ -111,7 +111,7 @@ export default function EnergyEfficientWindowsPage() {
               <span className="gradient-text">Low-E Impact Windows</span> for South Florida Heat
             </h1>
             <p className="text-lg text-gray-300 mb-8 max-w-xl leading-relaxed">
-              Low-E coatings reflect more solar heat than clear laminated glass, which is why FPL bills drop on many whole-house jobs. The unit still has to carry the right NOA or FL# for the county. We spec the glass package from Hollywood — we do not sell a &quot;energy only&quot; window that fails inspection.
+              Low-E coatings reflect more solar heat than clear laminated glass, which is why FPL bills drop on many whole-house jobs. The unit still has to carry the right NOA or FL# for the county. The glass package has to match the county. An energy-only window that fails inspection is not the product.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link

@@ -72,7 +72,7 @@ const steps = [
     step: "1",
     title: "Get Your Free Estimate",
     description:
-      "Schedule a free in-home consultation. We will measure your openings, discuss product options, and provide a detailed written proposal with transparent pricing.",
+      "Schedule a free in-home consultation. A licensed contractor measures the openings and prepares a written proposal. We can talk through the product options with you.",
   },
   {
     step: "2",
@@ -90,7 +90,7 @@ const steps = [
     step: "4",
     title: "Project Begins with $0 Down",
     description:
-      "Once approved, your project kicks off immediately with no money out of pocket. We handle permitting, scheduling, and installation while you enjoy predictable monthly payments.",
+      "Once approved, your project kicks off immediately with no money out of pocket. A licensed contractor handles permitting, scheduling, and installation while you make the monthly payments.",
   },
 ];
 

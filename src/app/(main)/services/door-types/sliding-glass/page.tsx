@@ -253,7 +253,7 @@ export default function SlidingGlassDoorsPage() {
             Impact Sliding Glass Door Installation Across South Florida
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto mb-10">
-            Our certified installers serve homeowners throughout Miami-Dade, Broward, and Palm Beach County with expert sliding glass door installation and replacement.
+            Licensed contractors install and replace sliding glass doors for homeowners throughout Miami-Dade, Broward, and Palm Beach County.
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             {["Miami", "Fort Lauderdale", "West Palm Beach", "Boca Raton", "Coral Gables", "Hollywood", "Pembroke Pines", "Aventura", "Doral", "Weston", "Jupiter", "Delray Beach"].map((city) => (

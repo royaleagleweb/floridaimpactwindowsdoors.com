@@ -23,7 +23,7 @@ const reviews = [
     date: "October 2024",
     rating: 5,
     project: "12 Windows + Sliding Door - CGI",
-    text: "After Hurricane Irma showed us the vulnerability of our old jalousie windows, we knew it was time to upgrade. We got quotes from five different companies and Florida Impact Windows & Doors stood out for their honesty and product knowledge. David walked us through every option without pressure and helped us choose CGI windows that fit our budget. The installation crew was outstanding and Miguel personally inspected everything. Our home feels completely different now. Secure, quiet, and cool even on the hottest days.",
+    text: "After Hurricane Irma showed us the vulnerability of our old jalousie windows, we knew it was time to upgrade. We got quotes from five different companies and Florida Impact Windows & Doors stood out for their honesty and product knowledge. David walked us through every option without pressure and helped us choose CGI windows that fit our budget. The installers were careful and the finished work was checked before they left. Our home feels completely different now. Secure, quiet, and cool even on the hottest days.",
   },
   {
     name: "South Florida homeowner",
@@ -31,7 +31,7 @@ const reviews = [
     date: "September 2024",
     rating: 5,
     project: "20 Windows - PGT EnergyVue",
-    text: "We compared five different companies and Florida Impact Windows & Doors offered the best combination of quality products and competitive pricing. We chose PGT EnergyVue vinyl impact windows for our whole home and the results exceeded our expectations. The vinyl frames look sharp, the Low-E glass keeps our house cooler than ever, and we have already seen a significant reduction in our FPL bill. The permit process was handled entirely by Florida Impact and we did not have to deal with a single piece of paperwork. Highly recommend.",
+    text: "We compared five different companies and Florida Impact Windows & Doors offered the best combination of quality products and competitive pricing. We chose PGT EnergyVue vinyl impact windows for our whole home and the results exceeded our expectations. The vinyl frames look sharp, the Low-E glass keeps our house cooler than ever, and we have already seen a significant reduction in our FPL bill. The licensed contractor handled the permit, and we did not have to stand in line ourselves. Highly recommend.",
   },
   {
     name: "South Florida homeowner",
@@ -55,7 +55,7 @@ const reviews = [
     date: "June 2024",
     rating: 5,
     project: "Custom Home - CWS Multi-Slide",
-    text: "We worked with an architect to design a modern home with floor-to-ceiling glass and we needed impact products that could handle the large openings. Florida Impact Windows & Doors brought Custom Window Systems to the table and their multi-slide door system was exactly what we needed. The installation was complex but the Florida Impact crew handled it expertly. The finished product is stunning. We have a twelve-foot-wide opening that slides completely open to our pool deck. Modern design with Category 5 protection. Incredible.",
+    text: "We worked with an architect to design a modern home with floor-to-ceiling glass and we needed impact products that could handle the large openings. Florida Impact Windows & Doors brought Custom Window Systems to the table and their multi-slide door system was exactly what we needed. The installation was complex but the installers handled a complicated opening carefully. The finished product is stunning. We have a twelve-foot-wide opening that slides completely open to our pool deck. Modern design with Category 5 protection. Incredible.",
   },
   {
     name: "South Florida homeowner",

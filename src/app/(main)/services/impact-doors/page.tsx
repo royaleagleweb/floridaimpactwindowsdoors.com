@@ -48,7 +48,7 @@ const benefits = [
     icon: "📋",
     title: "Full Code Compliance",
     description:
-      "All impact doors meet or exceed Florida Building Code, Miami-Dade County NOA approvals, and Broward County product approvals. We handle every permit and inspection for your project.",
+      "All impact doors meet or exceed Florida Building Code, Miami-Dade County NOA approvals, and Broward County product approvals. The licensed contractor handles the permit and the inspection.",
   },
 ];
 
@@ -160,7 +160,7 @@ export default function ImpactDoorsPage() {
               Doors represent some of the largest and most vulnerable openings in any South Florida home. When a hurricane strikes, unprotected doors can blow in under extreme wind pressure, allowing rain, wind, and debris to devastate your interior. Impact doors are specifically engineered to resist these forces, combining reinforced frames with laminated impact glass that holds together even when struck by wind-borne debris traveling at over 100 miles per hour.
             </p>
             <p>
-              At Florida Impact Windows & Doors, licensed contractors install the complete range of impact door styles demanded by South Florida homeowners. Our most popular product is the impact sliding glass door, which is essential for the lanai, patio, and pool-deck living that defines life in Miami, Fort Lauderdale, and the Palm Beaches. We also install impact French doors for formal living and dining areas, impact entry doors that make a stunning first impression, and impact patio doors designed for seamless indoor-outdoor transitions.
+              At Florida Impact Windows & Doors, licensed contractors install the complete range of impact door styles demanded by South Florida homeowners. Our most popular product is the impact sliding glass door, which is essential for the lanai, patio, and pool-deck living that defines life in Miami, Fort Lauderdale, and the Palm Beaches. Licensed contractors also install impact French doors for formal living and dining areas, impact entry doors that make a stunning first impression, and impact patio doors designed for seamless indoor-outdoor transitions.
             </p>
             <p>
               Every impact door installation begins with measurements taken at your home by a licensed contractor. Doors carry real wind loads, so sizing and installation matter. That contractor uses the fasteners, anchors, and waterproofing in the product approval, then pulls the permit and meets the inspector so you have the paperwork.
@@ -257,7 +257,7 @@ export default function ImpactDoorsPage() {
           <div className="text-center mb-12">
             <span className="inline-block text-sm font-semibold text-ocean-600 uppercase tracking-wider mb-3">Door Styles</span>
             <h2 className="text-3xl md:text-4xl font-bold font-display text-gray-900 mb-4">
-              Impact Door Types We Install
+              Impact Door Types
             </h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
               From grand entry doors to expansive sliding glass panels, licensed contractors install every style of impact door for South Florida homes.

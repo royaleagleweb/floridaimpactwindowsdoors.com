@@ -34,7 +34,7 @@ const cgiFaqs = [
   {
     question: "Do you install CGI in Palm Beach as well as the HVHZ?",
     answer:
-      "Yes. Broward and Miami-Dade HVHZ jobs need the NOA path. Boca Raton and other Palm Beach cities are a wind-borne debris region — FL# is often accepted. CGI publishes the approvals; the licensed contractor pulls the local permit from our Hollywood shop and installs to that sheet.",
+      "Yes. Broward and Miami-Dade HVHZ jobs need the NOA path. Boca Raton and other Palm Beach cities are a wind-borne debris region — FL# is often accepted. CGI publishes the approvals; the licensed contractor pulls the local permit and installs to that sheet. The office is in Hollywood.",
   },
 ];
 
@@ -391,7 +391,7 @@ export default function CGIBrandPage() {
             CGI publishes a full catalog. Florida Impact Windows & Doors is not a CGI dealer and does not set CGI prices. A licensed contractor measures and installs to CGI's instructions and the Florida Building Code, which is what keeps the manufacturer warranty in force.
           </p>
           <p className="text-lg text-gray-600 mb-8 leading-relaxed max-w-3xl mx-auto">
-            Whether you are building a new oceanfront residence, renovating a high-rise condo unit, or upgrading the windows in your family home, Florida Impact Windows & Doors pairs CGI&apos;s commercial-grade products with the attentive local service you deserve. We handle permitting, HOA coordination, and scheduling so that your CGI project goes smoothly from start to finish.
+            Whether you are building a new oceanfront residence, renovating a high-rise condo unit, or upgrading the windows in your family home, Florida Impact Windows & Doors pairs CGI&apos;s commercial-grade products with the attentive local service you deserve. A licensed contractor handles permitting and any HOA packet so the CGI project can move from estimate to inspection.
           </p>
         </div>
       </section>

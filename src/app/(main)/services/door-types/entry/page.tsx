@@ -141,7 +141,7 @@ export default function EntryDoorsPage() {
                 Design possibilities with our entry doors are virtually limitless. Choose from sleek modern slabs with full-lite impact glass to traditional raised-panel designs with ornate decorative inserts. We offer dozens of glass options including frosted, textured, reed, rain, and custom art glass, all in impact-rated laminated construction. Standard and oversized heights are available, with eight-foot doors creating the kind of grand entrance that luxury South Florida homes demand. Add matching impact sidelites and transoms to frame your entryway in light and style.
               </p>
               <p className="text-gray-600 leading-relaxed">
-                The practical performance of our entry doors matches their visual impact. Insulated cores deliver excellent thermal efficiency, reducing the heat that penetrates your foyer during sweltering South Florida summers. Triple-layer compression weather stripping blocks wind-driven rain and prevents air infiltration, contributing to a tighter building envelope and lower energy bills. Marine-grade hardware and finishes resist the corrosion caused by salt-laden coastal air, ensuring your door looks and operates like new for years. Backed by a lifetime limited warranty and installed by our certified team, an impact entry door from Florida Impact Windows & Doors is the upgrade your South Florida home deserves.
+                The practical performance of our entry doors matches their visual impact. Insulated cores deliver excellent thermal efficiency, reducing the heat that penetrates your foyer during sweltering South Florida summers. Triple-layer compression weather stripping blocks wind-driven rain and prevents air infiltration, contributing to a tighter building envelope and lower energy bills. Marine-grade hardware and finishes resist the corrosion caused by salt-laden coastal air, ensuring your door looks and operates like new for years. Manufacturer warranties vary by product line. A licensed contractor in your area installs the impact entry door.
               </p>
             </div>
           </div>
@@ -253,7 +253,7 @@ export default function EntryDoorsPage() {
             Impact Entry Door Installation Across South Florida
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto mb-10">
-            Our certified installers bring expert entry door service to homeowners throughout Miami-Dade, Broward, and Palm Beach County.
+            Licensed contractors install impact entry doors for homeowners throughout Miami-Dade, Broward, and Palm Beach County.
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             {["Miami", "Fort Lauderdale", "West Palm Beach", "Boca Raton", "Coral Gables", "Hollywood", "Pembroke Pines", "Aventura", "Doral", "Weston", "Jupiter", "Delray Beach"].map((city) => (

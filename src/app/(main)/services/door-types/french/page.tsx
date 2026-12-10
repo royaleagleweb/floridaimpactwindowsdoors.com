@@ -253,7 +253,7 @@ export default function FrenchDoorsPage() {
             Impact French Door Installation Across South Florida
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto mb-10">
-            From historic estates in Coral Gables to modern waterfront homes in Jupiter, our certified team installs impact French doors throughout the tri-county area.
+            From historic estates in Coral Gables to modern waterfront homes in Jupiter, a licensed contractor installs impact French doors throughout the tri-county area.
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             {["Miami", "Fort Lauderdale", "West Palm Beach", "Boca Raton", "Coral Gables", "Hollywood", "Pembroke Pines", "Aventura", "Doral", "Weston", "Jupiter", "Delray Beach"].map((city) => (
