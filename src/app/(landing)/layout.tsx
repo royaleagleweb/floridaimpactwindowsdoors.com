@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import "../globals.css";
 import ChatBot from "@/components/ChatBot";
+import ClickTracking from "@/components/ClickTracking";
+import GoogleAnalytics from "@/components/GoogleAnalytics";
+import { inter, outfit } from "@/lib/fonts";
 
 export const metadata: Metadata = {
   robots: {
@@ -23,20 +26,10 @@ export default function LandingLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link
-          rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossOrigin="anonymous"
-        />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap"
-          rel="stylesheet"
-        />
-      </head>
+    <html lang="en" className={`${inter.variable} ${outfit.variable}`}>
       <body className="font-sans antialiased">
+        <GoogleAnalytics />
+        <ClickTracking />
         {children}
         <ChatBot />
       </body>
