@@ -5,11 +5,11 @@ import { cities, getCitiesByCounty } from "@/data/cities";
 export const metadata: Metadata = {
   title: "Service Areas | Impact Windows & Doors Across South Florida",
   description:
-    "Florida Impact Windows & Doors serves 88 cities across Miami-Dade, Broward, and Palm Beach counties. Find your city for local service.",
+    "Florida Impact Windows & Doors serves Miami-Dade, Broward, Palm Beach, and St. Lucie counties. Find your city for local service.",
   openGraph: {
     title: "Service Areas | Impact Windows & Doors Across South Florida",
     description:
-      "Florida Impact Windows & Doors serves Miami-Dade, Broward & Palm Beach County with professional impact window and door installation. Find your city and get a free estimate today.",
+      "Impact window and door installation in Miami-Dade, Broward, Palm Beach, and St. Lucie counties. Find your city and get a free estimate.",
   },
   alternates: { canonical: "https://floridaimpactwindowsdoors.com/areas/" },
 };
@@ -20,7 +20,9 @@ const countyDescriptions: Record<string, string> = {
   Broward:
     "Broward County stretches from the Atlantic coast to the Everglades, with diverse communities that all share one thing in common: the need for reliable hurricane protection. We serve every city in Broward with expert impact window installation.",
   "Palm Beach":
-    "Palm Beach County features everything from oceanfront estates to western equestrian communities. Whether you live in Boca Raton or Jupiter, our team delivers premium impact window and door solutions tailored to your home.",
+    "Palm Beach County features everything from oceanfront estates to western equestrian communities. Whether you live in Boca Raton or Jupiter, our team delivers premium impact window and door solutions tailored to your home. Palm Beach County is a wind-borne debris region, not the High-Velocity Hurricane Zone.",
+  "St. Lucie":
+    "St. Lucie County is on the Treasure Coast, north of Palm Beach County. It is not in the High-Velocity Hurricane Zone. Port St. Lucie is the city we list here.",
 };
 
 const countyIcons: Record<string, React.ReactNode> = {
@@ -39,10 +41,16 @@ const countyIcons: Record<string, React.ReactNode> = {
       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
     </svg>
   ),
+  "St. Lucie": (
+    <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+    </svg>
+  ),
 };
 
 export default function AreasPage() {
-  const counties = ["Miami-Dade", "Broward", "Palm Beach"] as const;
+  const counties = ["Miami-Dade", "Broward", "Palm Beach", "St. Lucie"] as const;
 
   return (
     <>
@@ -71,7 +79,7 @@ export default function AreasPage() {
               <span className="gradient-text">Service Areas</span>
             </h1>
             <p className="text-lg text-gray-300 max-w-2xl leading-relaxed">
-              Florida Impact Windows & Doors proudly serves homeowners across Miami-Dade, Broward, and Palm Beach County with professional impact window and door installation. Find your city below and discover how we can protect your home.
+              Florida Impact Windows & Doors serves homeowners across Miami-Dade, Broward, and Palm Beach counties, and Port St. Lucie in St. Lucie County. Find your city below.
             </p>
           </div>
         </div>
@@ -82,7 +90,7 @@ export default function AreasPage() {
         <div className="max-w-5xl mx-auto px-4">
           <div className="bg-white rounded-2xl shadow-2xl border border-gray-100 p-8 grid grid-cols-3 gap-8">
             <div className="text-center">
-              <div className="text-3xl md:text-4xl font-bold font-display gradient-text-green mb-1">3</div>
+              <div className="text-3xl md:text-4xl font-bold font-display gradient-text-green mb-1">4</div>
               <div className="text-sm text-gray-500 font-medium">Counties Served</div>
             </div>
             <div className="text-center">
@@ -162,7 +170,7 @@ export default function AreasPage() {
             Don&apos;t See Your City?
           </h2>
           <p className="text-lg text-gray-300 mb-8 max-w-2xl mx-auto">
-            We serve all of South Florida&apos;s tri-county area. Even if your city isn&apos;t listed above, chances are we can help. Contact us for a free in-home estimate today.
+            We install in Miami-Dade, Broward, and Palm Beach counties, and in Port St. Lucie in St. Lucie County. If your city is not listed, contact us for a free in-home estimate.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link

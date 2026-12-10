@@ -10,7 +10,7 @@ import { inter, outfit } from "@/lib/fonts";
 export const metadata: Metadata = {
   metadataBase: new URL("https://floridaimpactwindowsdoors.com"),
   title: {
-    default: "Impact Windows & Doors Hollywood | Serving South Florida",
+    default: "Impact Windows & Doors in South Florida",
     template: "%s | Florida Impact Windows & Doors",
   },
   description:
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://floridaimpactwindowsdoors.com",
     siteName: "Florida Impact Windows & Doors",
-    title: "Impact Windows & Doors Hollywood | Serving South Florida",
+    title: "Impact Windows & Doors in South Florida",
     description:
-      "South Florida's premier impact window and door installation company. Hurricane-rated protection for Broward & Palm Beach County homes. Free estimates available.",
+      "Impact windows and doors for homes in Miami-Dade, Broward, and Palm Beach. Hurricane-rated installation and free estimates.",
     images: [
       {
         url: "https://floridaimpactwindowsdoors.com/images/og-image.jpg",
@@ -37,9 +37,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Impact Windows & Doors Hollywood | Serving South Florida",
+    title: "Impact Windows & Doors in South Florida",
     description:
-      "Premium impact windows & doors at affordable prices. A+ BBB rating. Free estimates. Call (754) 600-4876.",
+      "Impact windows and doors for homes in Miami-Dade, Broward, and Palm Beach. Free estimates. Call (754) 600-4876.",
     images: ["https://floridaimpactwindowsdoors.com/images/og-image.jpg"],
   },
   icons: {

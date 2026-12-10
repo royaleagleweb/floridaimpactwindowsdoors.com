@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { cities, getCityBySlug, getCitiesByCounty } from "@/data/cities";
+import { cities, getCityBySlug, getCitiesByCounty, isHighVelocityCounty, localServiceAnchors } from "@/data/cities";
 import { getCityPageOverride } from "@/data/cityPageOverrides";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import RelatedGuides from "@/components/RelatedGuides";
@@ -594,7 +594,7 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
                 )}
                 {override ? (
                   <p>{override.codeParagraph}</p>
-                ) : (
+                ) : isHighVelocityCounty(city.county) ? (
                   <p>
                     Like all of {city.county} County, {city.name} is located within
                     the Florida High Velocity Hurricane Zone, meaning homes must
@@ -602,6 +602,15 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
                     Impact windows and doors are the preferred method of hurricane
                     protection for homeowners who want permanent, maintenance-free
                     storm readiness.
+                  </p>
+                ) : (
+                  <p>
+                    {city.name} is in {city.county} County. This county is not in
+                    the High-Velocity Hurricane Zone that covers Miami-Dade and
+                    Broward. It is in the wind-borne debris region, where a current
+                    Florida Product Approval (FL#) is often accepted. The product
+                    still has to match the opening, and the city that inspects the
+                    house still signs the permit.
                   </p>
                 )}
                 <p>
@@ -662,7 +671,10 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
                 <div className="flex justify-between items-center py-3 border-b border-gray-100">
                   <dt className="text-gray-500 font-medium">Hurricane Zone</dt>
                   <dd className="text-gray-900 font-semibold text-right max-w-[60%]">
-                    {override?.hurricaneZone ?? "HVHZ"}
+                    {override?.hurricaneZone ??
+                      (isHighVelocityCounty(city.county)
+                        ? "HVHZ"
+                        : "Wind-borne debris (not HVHZ)")}
                   </dd>
                 </div>
                 <div className="flex justify-between items-center py-3 border-b border-gray-100">
@@ -670,7 +682,10 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
                     Building Code
                   </dt>
                   <dd className="text-gray-900 font-semibold text-right max-w-[60%]">
-                    {override?.buildingCodeNote ?? "Florida Building Code 7th Ed."}
+                    {override?.buildingCodeNote ??
+                      (isHighVelocityCounty(city.county)
+                        ? "Florida Building Code 7th Ed."
+                        : "Florida Building Code · FL# often accepted")}
                   </dd>
                 </div>
                 {city.zipCodes && city.zipCodes.length > 0 && (
@@ -727,7 +742,7 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
                 >
                   <div>
                     <h3 className="font-bold text-gray-900 group-hover:text-palm-600 transition-colors font-display">
-                      {nearby.name}
+                      {localServiceAnchors[nearby.slug] ?? nearby.name}
                     </h3>
                     {nearby.population && (
                       <p className="text-sm text-gray-500">
@@ -754,7 +769,7 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
                     href={`/areas/${nearby.slug}/`}
                     className="text-sm text-palm-700 hover:underline"
                   >
-                    {nearby.name}
+                    {localServiceAnchors[nearby.slug] ?? nearby.name}
                   </Link>
                 ))}
               </div>
