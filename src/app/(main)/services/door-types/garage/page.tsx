@@ -108,11 +108,12 @@ export default function GarageDoorsPage() {
             <div className="hidden lg:block">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl shadow-black/30 border border-white/10">
                 <Image
-                  src="/images/doors.jpg"
+                  src="/images/doors.webp"
                   alt="Impact-rated garage door on a South Florida home"
                   width={600}
                   height={450}
                   className="w-full h-auto object-cover"
+                  fetchPriority="high"
                   priority
                 />
               </div>
@@ -261,6 +262,14 @@ export default function GarageDoorsPage() {
               </span>
             ))}
           </div>
+          <p className="text-gray-600 max-w-2xl mx-auto mt-8 leading-relaxed">
+            Broward and Miami-Dade garage openings are in the HVHZ. Palm Beach openings are not. See{" "}
+            <Link href="/areas/cooper-city/" className="text-palm-700 font-semibold hover:underline">impact windows and doors in Cooper City</Link>,{" "}
+            <Link href="/areas/dania-beach/" className="text-palm-700 font-semibold hover:underline">impact windows and doors in Dania Beach</Link>,{" "}
+            <Link href="/areas/miami-lakes/" className="text-palm-700 font-semibold hover:underline">impact windows and doors in Miami Lakes</Link>,{" "}
+            <Link href="/areas/tequesta/" className="text-palm-700 font-semibold hover:underline">impact windows and doors in Tequesta</Link>, and{" "}
+            <Link href="/areas/loxahatchee/" className="text-palm-700 font-semibold hover:underline">impact windows and doors in Loxahatchee</Link>.
+          </p>
         </div>
       </section>
 
