@@ -30,13 +30,13 @@ const benefits = [
     icon: "🏗️",
     title: "Minimal Business Disruption",
     description:
-      "Our commercial installation crews work around your business schedule, including evenings and weekends, to minimize disruption to your operations, tenants, and customers during the project.",
+      "A licensed contractor can schedule commercial work, including evenings and weekends when the building needs it, to limit disruption to tenants and customers.",
   },
   {
     icon: "📋",
     title: "Full Code Compliance",
     description:
-      "We handle all commercial permitting, engineering requirements, and inspections to ensure your project meets Florida Building Code, ADA accessibility standards, and local municipal regulations.",
+      "The licensed contractor handles commercial permitting, engineering requirements, and inspections to ensure your project meets Florida Building Code, ADA accessibility standards, and local municipal regulations.",
   },
   {
     icon: "🔒",
@@ -88,7 +88,7 @@ const faqs = [
   {
     question: "How do you minimize disruption to business operations?",
     answer:
-      "We develop a custom installation schedule around your business needs. For retail and hospitality properties, we can perform work during off-hours, evenings, or weekends. For multi-family buildings, we coordinate a unit-by-unit schedule with property management. For office buildings, we work floor-by-floor or zone-by-zone to keep the majority of the building operational at all times. We also maintain a clean, safe work area throughout the project and manage all debris removal daily.",
+      "A licensed contractor can schedule installation around the business. For retail and hospitality, that can mean off-hours, evenings, or weekends. For multi-family buildings, we coordinate a unit-by-unit schedule with property management. For office buildings, we work floor-by-floor or zone-by-zone to keep the majority of the building operational at all times. We also maintain a clean, safe work area throughout the project and manage all debris removal daily.",
   },
   {
     question: "Can you work with our HOA or condo association board?",
@@ -108,7 +108,7 @@ const faqs = [
   {
     question: "What warranty do you provide on commercial installations?",
     answer:
-      "All commercial installations carry the full manufacturer product warranty, which typically ranges from 10 years to lifetime depending on the product line. Our installation workmanship warranty covers all labor and installation-related issues. For commercial projects, we also provide an extended service agreement option that includes periodic hardware adjustment, seal inspection, and preventive maintenance to keep your windows and doors performing optimally over the long term.",
+      "All commercial installations carry the full manufacturer product warranty, which typically ranges from 10 years to lifetime depending on the product line. The installing contractor's workmanship warranty, if one is offered, covers labor and installation-related issues. For commercial projects, we also provide an extended service agreement option that includes periodic hardware adjustment, seal inspection, and preventive maintenance to keep your windows and doors performing optimally over the long term.",
   },
 ];
 
@@ -134,7 +134,7 @@ export default function CommercialServicesPage() {
                 <span className="gradient-text">Commercial</span> Impact Windows & Doors
               </h1>
               <p className="text-lg text-gray-300 mb-8 max-w-xl leading-relaxed">
-                Commercial openings are larger, and the permit packet is heavier. Storefronts, offices, and multi-family buildings in Miami-Dade and Broward still need HVHZ-approved assemblies. We install from Hollywood and will not treat a storefront like a bedroom single-hung.
+                Commercial openings are larger, and the permit packet is heavier. Storefronts, offices, and multi-family buildings in Miami-Dade and Broward still need HVHZ-approved assemblies. Licensed contractors install from Hollywood and will not treat a storefront like a bedroom single-hung.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link
@@ -189,7 +189,7 @@ export default function CommercialServicesPage() {
               The commercial impact window market offers a broader range of product solutions than the residential market. In addition to standard window and door types, commercial projects often involve storefront glazing systems, curtain wall sections, fixed panel systems, commercial-grade sliding doors, and ADA-compliant entrance assemblies. We work with architects, engineers, general contractors, and building owners to specify the right products for each application, ensuring that performance requirements, aesthetic goals, budget constraints, and code compliance are all met.
             </p>
             <p>
-              For condominium associations and multi-family property managers, we offer a specialized program that streamlines association-wide window and door replacement. We provide bulk pricing for the entire community, coordinate a phased installation schedule that minimizes disruption to residents, handle all permitting and inspections for every unit, and provide consolidated warranty documentation for the association&apos;s records. Many South Florida condo boards have chosen Florida Impact Windows & Doors as their exclusive impact window vendor after evaluating our product quality, installation expertise, and association-friendly project management approach.
+              For condominium associations and multi-family property managers, we offer a specialized program that streamlines association-wide window and door replacement. We provide bulk pricing for the entire community, coordinate a phased installation schedule that minimizes disruption to residents, handle all permitting and inspections for every unit, and provide consolidated warranty documentation for the association&apos;s records. Many South Florida condo boards have chosen Florida Impact Windows & Doors as their exclusive impact window vendor after looking at product options and how a licensed contractor would run the project around the association.
             </p>
             <p>
               Our commercial project management process ensures that every engagement runs smoothly from start to finish. We assign a dedicated project manager who serves as your single point of contact throughout the project. This manager coordinates site surveys, product specification, engineering documentation, permitting, material delivery, installation scheduling, quality control, inspections, and punch-list completion. For property managers and building owners who need a reliable, experienced commercial partner for impact window and door projects in South Florida, Florida Impact Windows & Doors delivers professional results at competitive prices.
@@ -277,7 +277,7 @@ export default function CommercialServicesPage() {
               {
                 step: "03",
                 title: "Phased Installation",
-                description: "Our crews execute the installation in organized phases to minimize disruption to tenants and business operations. We offer flexible scheduling including evenings and weekends for occupied commercial buildings.",
+                description: "Licensed installers execute the installation in organized phases to minimize disruption to tenants and business operations. We offer flexible scheduling including evenings and weekends for occupied commercial buildings.",
               },
               {
                 step: "04",

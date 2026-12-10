@@ -135,7 +135,7 @@ export default function SlidingGlassDoorsPage() {
                 Impact sliding glass doors are the signature door style of South Florida living. Whether your home overlooks the Atlantic Ocean in Miami Beach, faces the Intracoastal Waterway in Fort Lauderdale, or backs up to a sparkling pool in Boca Raton, sliding glass doors connect you to the outdoor beauty that makes this region so special. Our impact-rated sliding glass doors deliver the wide-open views and effortless operation you want with the hurricane protection you need.
               </p>
               <p className="text-gray-600 leading-relaxed mb-6">
-                Engineered specifically for the demands of coastal Florida, every sliding glass door we install features laminated impact glass bonded to a tough interlayer that holds the panel together even under extreme wind pressure and flying debris. The reinforced aluminum track and frame system is designed to resist the massive pressure differentials created during a Category 5 hurricane, while stainless steel hardware ensures corrosion-free performance in our salt-air environment.
+                Engineered specifically for the demands of coastal Florida, every sliding glass door licensed contractors install features laminated impact glass bonded to a tough interlayer that holds the panel together even under extreme wind pressure and flying debris. The reinforced aluminum track and frame system is designed to resist the massive pressure differentials created during a Category 5 hurricane, while stainless steel hardware ensures corrosion-free performance in our salt-air environment.
               </p>
               <p className="text-gray-600 leading-relaxed mb-6">
                 Beyond storm protection, our sliding glass doors transform how you live in your South Florida home every day. Available in two-panel, three-panel, and four-panel configurations, these doors create openings up to twenty feet wide, erasing the boundary between your air-conditioned interior and your outdoor entertainment area. Imagine hosting a gathering where guests flow freely from your kitchen to your covered patio, or waking up to panoramic water views framed by sleek, minimal profiles.
@@ -253,7 +253,7 @@ export default function SlidingGlassDoorsPage() {
             Impact Sliding Glass Door Installation Across South Florida
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto mb-10">
-            Our certified installers serve homeowners throughout Miami-Dade, Broward, and Palm Beach County with expert sliding glass door installation and replacement.
+            Licensed contractors install and replace sliding glass doors for homeowners throughout Miami-Dade, Broward, and Palm Beach County.
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             {["Miami", "Fort Lauderdale", "West Palm Beach", "Boca Raton", "Coral Gables", "Hollywood", "Pembroke Pines", "Aventura", "Doral", "Weston", "Jupiter", "Delray Beach"].map((city) => (

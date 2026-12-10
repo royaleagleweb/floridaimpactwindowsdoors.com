@@ -6,7 +6,7 @@ import PageFaqSection from "@/components/PageFaqSection";
 export const metadata: Metadata = {
   title: "How Impact Window Installation Works | 6 Steps from Hollywood",
   description:
-    "How we install impact windows: free consult, measure, product pick, permit, install, inspection. Miami-Dade/Broward NOA path; Palm Beach often FL#. (754) 600-4876.",
+    "How an impact window project works: free consult, a licensed contractor measures, product pick, permit, install, inspection. Miami-Dade/Broward NOA path; Palm Beach often FL#. (754) 600-4876.",
   alternates: { canonical: "https://floridaimpactwindowsdoors.com/our-process/" },
 };
 
@@ -19,17 +19,17 @@ const processFaqs = [
   {
     question: "Do you pull the permit?",
     answer:
-      "Yes. We prepare the product-approval packet (Miami-Dade NOA in the HVHZ; often an FL# in Palm Beach) and pull the local permit. Unpermitted glass is a problem at resale and on a wind-mitigation form.",
+      "The licensed contractor matched to your area prepares the product-approval packet (Miami-Dade NOA in the HVHZ; often an FL# in Palm Beach) and pulls the local permit. Florida Impact Windows & Doors does not pull permits. Unpermitted glass is a problem at resale and on a wind-mitigation form.",
   },
   {
     question: "Can I stay in the house during installation?",
     answer:
-      "Yes. We protect floors and furniture, work opening by opening, and clean up each day. You can remain home for a typical residential job.",
+      "Yes. The installing contractor protects floors and furniture, works opening by opening, and cleans up each day. You can remain home for a typical residential job.",
   },
   {
     question: "What happens after the last window is set?",
     answer:
-      "We do an internal quality check, schedule the building-department inspection, walk the operation of each unit, and leave the documents you need for warranty registration and a later OIR-B1-1802 inspection.",
+      "The licensed contractor does a quality check, schedules the building-department inspection, walks the operation of each unit, and leaves the documents you need for warranty registration and a later OIR-B1-1802 inspection.",
   },
 ];
 
@@ -38,10 +38,10 @@ const processSteps = [
     step: "01",
     title: "Free Consultation",
     description:
-      "Your project begins with a free, no-obligation in-home consultation. One of our experienced estimators visits your home to assess your current windows and doors, take preliminary measurements, and discuss your goals, preferences, and budget. We answer every question and never pressure you into a decision.",
+      "Your project begins with a free, no-obligation conversation. A licensed contractor in your area visits your home to look at the windows and doors, take preliminary measurements, and discuss your goals, preferences, and budget. Nobody should pressure you into a decision.",
     details: [
       "Thorough assessment of existing windows and doors",
-      "Discussion of product options across our four authorized brands",
+      "Discussion of PGT, CGI, ES Windows, and Custom Window Systems",
       "Energy efficiency and insurance savings estimates",
       "Budget discussion and financing options reviewed",
       "Detailed written proposal delivered within 48 hours",
@@ -52,7 +52,7 @@ const processSteps = [
     step: "02",
     title: "Custom Measurement",
     description:
-      "Once you decide to move forward, our measurement team visits your home to take precise, laser-accurate measurements of every opening. These custom measurements are critical for manufacturing windows and doors that fit perfectly and perform as designed. Every fraction of an inch matters for proper installation and hurricane protection.",
+      "Once you decide to move forward, the licensed contractor returns to measure every opening. Those measurements are what the factory builds to. Every fraction of an inch matters for fit and hurricane performance.",
     details: [
       "Laser-precise digital measurements of every opening",
       "Structural assessment and framing evaluation",
@@ -68,7 +68,7 @@ const processSteps = [
     description:
       "With measurements in hand, we finalize your product selections. Whether you are choosing PGT WinGuard for its trusted reputation, CGI Sentinel for coastal durability, ES Windows for budget-friendly protection, or Custom Window Systems for architectural distinction, we help you select the right product for every opening in your home.",
     details: [
-      "Select from 4 authorized premium brands",
+      "Choose among PGT, CGI, ES Windows, and Custom Window Systems",
       "Choose frame colors, glass options, and hardware finishes",
       "Review energy efficiency and noise reduction ratings",
       "Finalize grid patterns, screens, and accessories",
@@ -80,7 +80,7 @@ const processSteps = [
     step: "04",
     title: "Permitting",
     description:
-      "Florida Impact Windows & Doors handles the entire permitting process on your behalf. We prepare and submit all required documentation to your local building department, coordinate with your HOA if applicable, and ensure every aspect of your project meets Florida Building Code requirements. You do not have to deal with a single piece of paperwork.",
+      "The licensed contractor matched to your area prepares and submits the permit, coordinates with your HOA when the building requires it, and follows the Florida Building Code. You should not have to assemble that packet yourself.",
     details: [
       "Complete permit application preparation and submission",
       "HOA architectural review package if required",
@@ -94,7 +94,7 @@ const processSteps = [
     step: "05",
     title: "Professional Installation",
     description:
-      "Our factory-trained installation crews arrive on the scheduled date to begin your installation. We protect your home interior with drop cloths and plastic sheeting, carefully remove old windows and doors, prepare openings with proper flashing and waterproofing, and install your new impact products according to manufacturer specifications and Florida Building Code requirements.",
+      "The licensed contractor arrives on the scheduled date. The crew protects floors and furniture, removes the old windows and doors, prepares the openings, and installs the new products to the manufacturer's instructions and the Florida Building Code.",
     details: [
       "Interior protection of furniture, floors, and walls",
       "Careful removal and disposal of old windows and doors",
@@ -108,7 +108,7 @@ const processSteps = [
     step: "06",
     title: "Final Inspection",
     description:
-      "After installation is complete, our lead installer conducts a thorough quality inspection of every window and door. We then schedule the building department final inspection to close your permit. Once passed, we do a complete walk-through with you to demonstrate operation, review maintenance tips, and ensure your complete satisfaction before we consider the project finished.",
+      "After installation, the licensed contractor checks every window and door, then schedules the building department's final inspection to close the permit. You should get a walk-through of how each unit operates.",
     details: [
       "Internal quality inspection by lead installer",
       "Building department final inspection scheduled and passed",
@@ -138,27 +138,27 @@ const expectations = [
   {
     title: "Respect for Your Home",
     description:
-      "Our crews protect your furniture, floors, and landscaping during installation. We clean up thoroughly at the end of each day and leave your home better than we found it.",
+      "The installing contractor protects furniture, floors, and landscaping, and cleans up at the end of each day.",
   },
   {
     title: "Minimal Disruption",
     description:
-      "We work efficiently to minimize the time we spend in your home. Most residential projects are completed in two to five days depending on the number of openings. You can remain in your home during installation.",
+      "Most residential projects take two to five days depending on the number of openings. You can usually remain in the home while the contractor works.",
   },
   {
     title: "No Surprises",
     description:
-      "The price in your written contract is the price you pay. We do not spring hidden fees, change orders, or unexpected charges. If unforeseen conditions arise, we discuss them with you before any additional work begins.",
+      "The price in the contractor's written contract is the price to compare. Ask that any change be in writing before extra work begins.",
   },
   {
     title: "Code Compliance Guaranteed",
     description:
-      "Every installation meets or exceeds Florida Building Code and Miami-Dade County requirements for impact-rated products. We pull proper permits and schedule official inspections for every project without exception.",
+      "The licensed contractor is expected to follow the Florida Building Code, pull the permit, and schedule the official inspection.",
   },
   {
     title: "Post-Installation Support",
     description:
-      "Our relationship does not end at installation. We register your warranties, provide insurance documentation for premium discounts, and are always available if you need service or have questions about your products.",
+      "After installation, the contractor should leave the paperwork you need for the manufacturer warranty and a later wind-mitigation inspection. Call us if you need help finding that contractor again.",
   },
 ];
 
@@ -166,9 +166,9 @@ export default function OurProcessPage() {
   const howToSchema = {
     "@context": "https://schema.org",
     "@type": "HowTo",
-    name: "How Florida Impact Windows & Doors installs impact windows",
+    name: "How an impact window project works when you start with Florida Impact Windows & Doors",
     description:
-      "Six-step impact window installation from the Hollywood shop: consultation, measurement, product selection, permitting, installation, and final inspection.",
+      "Six steps from a free conversation to inspection. A licensed contractor in your area measures, permits, and installs. The office is in Hollywood.",
     step: processSteps.map((step, index) => ({
       "@type": "HowToStep",
       position: index + 1,
@@ -197,7 +197,7 @@ export default function OurProcessPage() {
               How Does <span className="gradient-text">Impact Window Installation</span> Work?
             </h1>
             <p className="text-lg text-gray-300 max-w-2xl leading-relaxed">
-              Six real steps: consult, measure, choose the line, pull the permit, install, inspect. We run them from 3000 Stirling Rd in Hollywood — not a call center and not the factory.
+              Six steps: consult, measure, choose the line, pull the permit, install, inspect. A licensed contractor in your area does the measuring, permitting, and installation. Our office is at 3000 Stirling Rd in Hollywood. We are not the factory and not the installer.
             </p>
           </div>
         </div>
@@ -212,7 +212,7 @@ export default function OurProcessPage() {
               What Are the Six Steps from Estimate to Inspection?
             </h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              We have refined our process over 15 years and 5,000+ installations to make your experience seamless and stress-free.
+              The path from a free estimate to the final inspection is straightforward.
             </p>
           </div>
           <div className="space-y-16">

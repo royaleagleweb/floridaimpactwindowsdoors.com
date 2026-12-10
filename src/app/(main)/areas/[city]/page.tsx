@@ -31,7 +31,7 @@ export async function generateMetadata({
   const title = override?.title ?? `Impact Windows & Doors in ${city.name}, FL`;
   const description =
     override?.description ??
-    `Florida Impact Windows & Doors provides professional impact window and door installation in ${city.name}, ${city.county} County, FL. Hurricane-rated protection, energy savings & free estimates. Call today!`;
+    `Florida Impact Windows & Doors provides impact window and door projects installed by a licensed contractor in ${city.name}, ${city.county} County, FL. Hurricane-rated protection, energy savings & free estimates. Call today!`;
 
   return {
     title,
@@ -246,11 +246,11 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
     },
     {
       question: `How long does impact window installation take in ${city.name}?`,
-      answer: `A typical impact window installation for a ${city.name} home takes 1-3 days, depending on the number and size of openings. Our team handles all ${city.county} County permitting, scheduling inspections, and ensuring the installation meets or exceeds local building codes. We work efficiently to minimize disruption to your daily routine.`,
+      answer: `A typical impact window installation for a ${city.name} home takes 1-3 days, depending on the number and size of openings. The licensed contractor handles ${city.county} County permitting, scheduling inspections, and ensuring the installation meets or exceeds local building codes. We work efficiently to minimize disruption to your daily routine.`,
     },
     {
-      question: `What brands of impact windows do you install in ${city.name}?`,
-      answer: `In ${city.name}, we install premium impact windows from industry-leading manufacturers including PGT, CGI, ES Windows, and Custom Window Systems (CWS). All products meet or exceed Florida Building Code and ${city.county} County requirements. During your free consultation, we'll recommend the best brand and product line for your home and budget.`,
+      question: `What impact window brands are available in ${city.name}?`,
+      answer: `In ${city.name}, licensed contractors install premium impact windows from industry-leading manufacturers including PGT, CGI, ES Windows, and Custom Window Systems (CWS). All products meet or exceed Florida Building Code and ${city.county} County requirements. During your free consultation, we'll recommend the best brand and product line for your home and budget.`,
     },
   ];
 
@@ -271,7 +271,9 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
 
   const localBusinessSchema = {
     "@context": "https://schema.org",
-    "@type": "HomeAndConstructionBusiness",
+    "@type": "ProfessionalService",
+    description:
+      "Florida Impact Windows & Doors is a marketing and referral service. It connects homeowners with independent, state-licensed contractors who measure, permit, and install impact windows and doors. It is not a contractor.",
     name: "Florida Impact Windows & Doors",
     url: `https://floridaimpactwindowsdoors.com/areas/${city.slug}/`,
     telephone: "+1-754-600-4876",
@@ -401,7 +403,7 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
                   </p>
                   <p>
                     At Florida Impact Windows & Doors, we understand the unique needs of {city.name}{" "}
-                    homes. We handle all {city.county} County
+                    homes. The licensed contractor handles {city.county} County
                     permits and inspections so you can enjoy a hassle-free experience
                     from start to finish.
                   </p>
@@ -506,7 +508,7 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
               <p className="text-gray-600 mb-8">
                 Complete your {city.name} home&apos;s hurricane protection with
                 impact-rated doors. From sliding glass to elegant French doors,
-                we install every style with precision.
+                licensed contractors install every style with precision.
               </p>
               <div className="grid grid-cols-2 gap-3">
                 {doorTypes.map((type) => (
@@ -615,7 +617,7 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
                 )}
                 <p>
                   Florida Impact Windows & Doors has been serving {city.name} homeowners with
-                  professional impact window and door installation. Our deep knowledge of{" "}
+                  impact window and door projects installed by a licensed contractor. Our deep knowledge of{" "}
                   {city.county} County building codes,
                   permitting processes, and local architecture ensures every
                   project is completed to the highest standards.

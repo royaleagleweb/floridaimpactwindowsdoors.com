@@ -6,7 +6,7 @@ import { faqPageJsonLd } from "@/lib/faqSchema";
 export const metadata: Metadata = {
   title: "CGI Impact Windows South Florida | Sentinel Dealer-Installer",
   description:
-    "Florida Impact Windows & Doors installs CGI impact windows in South Florida — Sentinel and Estate for coastal, high-rise, and oversized sliders. Dealer-installer, not the Miami factory. Free estimates. (754) 600-4876.",
+    "Licensed contractors install CGI impact windows in South Florida — Sentinel and Estate for coastal, high-rise, and oversized sliders. Referral service, not the Miami factory. Free estimates. (754) 600-4876.",
   alternates: { canonical: "https://floridaimpactwindowsdoors.com/brands/cgi/" },
 };
 
@@ -34,7 +34,7 @@ const cgiFaqs = [
   {
     question: "Do you install CGI in Palm Beach as well as the HVHZ?",
     answer:
-      "Yes. Broward and Miami-Dade HVHZ jobs need the NOA path. Boca Raton and other Palm Beach cities are a wind-borne debris region — FL# is often accepted. CGI publishes the approvals; we pull the local permit from our Hollywood shop and install to that sheet.",
+      "Yes. Broward and Miami-Dade HVHZ jobs need the NOA path. Boca Raton and other Palm Beach cities are a wind-borne debris region — FL# is often accepted. CGI publishes the approvals; the licensed contractor pulls the local permit and installs to that sheet. The office is in Hollywood.",
   },
 ];
 
@@ -100,7 +100,7 @@ const features = [
   {
     title: "Full System Warranty",
     description:
-      "CGI provides a comprehensive limited lifetime warranty covering the frame, glass, hardware, and finish of their impact products when installed by an authorized dealer.",
+      "CGI provides a comprehensive limited lifetime warranty covering the frame, glass, hardware, and finish of their impact products when installed to the manufacturer's instructions by a state-licensed contractor.",
   },
 ];
 
@@ -146,7 +146,7 @@ export default function CGIBrandPage() {
               <span className="gradient-text">for Coastal and High-Load Openings</span>
             </h1>
             <p className="text-lg text-gray-300 mb-8 max-w-2xl leading-relaxed">
-              CGI is the Miami-made line we install when the opening is the problem — ocean fetch, high-rise design pressure, a slider other plants will not stamp. We are the Hollywood dealer-installer, not the factory. If your house is fifteen ordinary single-hungs, start on the PGT or ES pages instead of this one. MITER discontinued most CGI retail lines in late 2025; existing CGI glass still has valid approvals, and new quotes that used to specify Sentinel or Estate are re-specified to a current approved line.
+              CGI is the Miami-made line licensed contractors install when the opening is the problem — ocean fetch, high-rise design pressure, a slider other plants will not stamp. We are the Hollywood referral service, not a dealer or the installer, not the factory. If your house is fifteen ordinary single-hungs, start on the PGT or ES pages instead of this one. MITER discontinued most CGI retail lines in late 2025; existing CGI glass still has valid approvals, and new quotes that used to specify Sentinel or Estate are re-specified to a current approved line.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link
@@ -183,7 +183,7 @@ export default function CGIBrandPage() {
               The company operates a state-of-the-art manufacturing facility in Miami where every unit is fabricated, assembled, and quality-checked before shipping. CGI uses premium aluminum alloys sourced for coastal durability, and their proprietary finishing process provides outstanding resistance to the salt spray, intense UV exposure, and relentless humidity that define the South Florida environment. For homeowners living near the coast or in high-wind velocity zones, CGI offers a level of confidence that is hard to match.
             </p>
             <p>
-              CGI is particularly well known for their ability to manufacture impact products for oversized and architecturally challenging openings. Where other manufacturers reach the limits of their engineering, CGI thrives. Floor-to-ceiling glass walls, extra-wide sliding door systems, and custom geometric shapes are all within CGI&apos;s wheelhouse. If your South Florida home demands large glass expanses with uncompromising hurricane protection, CGI is the brand to consider, and Florida Impact Windows & Doors is the dealer to call.
+              CGI is particularly well known for their ability to manufacture impact products for oversized and architecturally challenging openings. Where other manufacturers reach the limits of their engineering, CGI thrives. Floor-to-ceiling glass walls, extra-wide sliding door systems, and custom geometric shapes are all within CGI&apos;s wheelhouse. If your South Florida home demands large glass expanses with uncompromising hurricane protection, CGI is the brand to consider, and Florida Impact Windows & Doors can connect you with a licensed contractor. We are not a CGI dealer.
             </p>
           </div>
         </div>
@@ -309,7 +309,7 @@ export default function CGIBrandPage() {
               or ES and keep the calendar honest.
             </p>
             <p>
-              Salt is a hardware problem as much as a glass problem. Coastal CGI jobs get the corrosion conversation (finishes, stainless, rinse habits) that a west Miramar shutter-to-glass swap does not. HVHZ still means a Miami-Dade NOA on the exact configuration. Palm Beach still often accepts an FL#. We pull whichever permit the city wants from 3000 Stirling Rd.
+              Salt is a hardware problem as much as a glass problem. Coastal CGI jobs get the corrosion conversation (finishes, stainless, rinse habits) that a west Miramar shutter-to-glass swap does not. HVHZ still means a Miami-Dade NOA on the exact configuration. Palm Beach still often accepts an FL#. The licensed contractor pulls whichever permit the city wants from 3000 Stirling Rd.
             </p>
           </div>
         </div>
@@ -334,7 +334,7 @@ export default function CGIBrandPage() {
             <li>
               <strong className="text-gray-900">If the bottleneck is money and calendar, not engineering</strong> — start on{" "}
               <Link href="/brands/es-windows/" className="text-palm-600 font-semibold hover:text-palm-700 underline underline-offset-2">ES Windows</Link>.
-              Local aluminum, NOA on the units we install, built to glaze the whole house. Mix an ES bedroom with a CGI lanai door when the openings disagree.
+              Local aluminum, NOA on the units licensed contractors install, built to glaze the whole house. Mix an ES bedroom with a CGI lanai door when the openings disagree.
             </li>
           </ol>
           <p className="mt-8 text-gray-600">
@@ -359,7 +359,7 @@ export default function CGIBrandPage() {
               { href: "/services/commercial-services/", label: "Commercial impact glazing" },
               { href: "/blog/pgt-vs-cgi-impact-windows-comparison/", label: "PGT vs CGI comparison" },
               { href: "/blog/best-impact-windows-waterfront-homes-south-florida/", label: "Impact windows for waterfront homes" },
-              { href: "/brands/", label: "All brands we install" },
+              { href: "/brands/", label: "All brands licensed contractors install" },
             ].map((item) => (
               <Link
                 key={item.href}
@@ -388,10 +388,10 @@ export default function CGIBrandPage() {
             Florida Impact Windows & Doors: Your Authorized CGI Dealer
           </h2>
           <p className="text-lg text-gray-600 mb-6 leading-relaxed max-w-3xl mx-auto">
-            As an authorized CGI dealer, Florida Impact Windows & Doors provides access to the complete CGI product portfolio at competitive dealer pricing. Our installation teams are factory-trained in CGI installation techniques and we maintain the certifications needed to preserve your full CGI warranty coverage. From initial measurement to final inspection, we ensure every CGI product is installed to the exacting standards that CGI and the Florida Building Code require.
+            CGI publishes a full catalog. Florida Impact Windows & Doors is not a CGI dealer and does not set CGI prices. A licensed contractor measures and installs to CGI's instructions and the Florida Building Code, which is what keeps the manufacturer warranty in force.
           </p>
           <p className="text-lg text-gray-600 mb-8 leading-relaxed max-w-3xl mx-auto">
-            Whether you are building a new oceanfront residence, renovating a high-rise condo unit, or upgrading the windows in your family home, Florida Impact Windows & Doors pairs CGI&apos;s commercial-grade products with the attentive local service you deserve. We handle permitting, HOA coordination, and scheduling so that your CGI project goes smoothly from start to finish.
+            Whether you are building a new oceanfront residence, renovating a high-rise condo unit, or upgrading the windows in your family home, Florida Impact Windows & Doors pairs CGI&apos;s commercial-grade products with the attentive local service you deserve. A licensed contractor handles permitting and any HOA packet so the CGI project can move from estimate to inspection.
           </p>
         </div>
       </section>

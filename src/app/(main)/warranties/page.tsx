@@ -5,11 +5,11 @@ import { faqPageJsonLd } from "@/lib/faqSchema";
 export const metadata: Metadata = {
   title: { absolute: "Impact Window Warranties: PGT, CGI, ES & Labor" },
   description:
-    "What PGT, CGI, ES Windows, and CWS warranties cover on the glass, frame, and hardware — and what our installation workmanship covers after the permit.",
+    "What PGT, CGI, ES Windows, and CWS warranties cover on the glass, frame, and hardware — and what the installing contractor's workmanship covers after the permit.",
   openGraph: {
     title: "Impact Window Warranties: PGT, CGI, ES & Labor",
     description:
-      "What PGT, CGI, ES Windows, and CWS warranties cover on the glass, frame, and hardware — and what our installation workmanship covers after the permit.",
+      "What PGT, CGI, ES Windows, and CWS warranties cover on the glass, frame, and hardware — and what the installing contractor's workmanship covers after the permit.",
   },
   alternates: { canonical: "https://floridaimpactwindowsdoors.com/warranties/" },
 };
@@ -34,7 +34,7 @@ const manufacturerWarranties = [
       "Includes structural frame integrity and glass seal performance",
       "Hardware and operating mechanisms covered for 10 years",
       "Finish warranty covers fading and corrosion for 10 years",
-      "Must be installed by an authorized dealer to maintain full warranty",
+      "The manufacturer may require installation that follows its instructions for the full warranty to stay in effect",
     ],
   },
   {
@@ -45,7 +45,7 @@ const manufacturerWarranties = [
       "Glass seal failure (insulating glass units) covered for 10 years",
       "Hardware covered for 5 years from date of installation",
       "Frame integrity covered for 10 years against manufacturing defects",
-      "Installation by authorized dealer required for warranty activation",
+      "The manufacturer may require installation that follows its instructions before the warranty is active",
     ],
   },
   {
@@ -65,22 +65,22 @@ const workmanshipCoverage = [
   {
     title: "Installation Labor",
     description:
-      "Our workmanship warranty covers the labor and techniques used during installation. If a window leaks, fails to operate, or shows defects traceable to our installation, we return to correct the issue at no cost.",
+      "The installing contractor's workmanship warranty, if one is offered, covers the labor and techniques used during installation. If a window leaks, fails to operate, or shows defects traceable to that installation, that contractor is who you call to correct it.",
   },
   {
     title: "Waterproofing & Flashing",
     description:
-      "The sealants, flashings, and waterproofing membranes applied during installation are covered under our workmanship guarantee. We stand behind the integrity of our weatherproofing work.",
+      "Sealants, flashings, and waterproofing applied during installation are a workmanship question for the contractor who installed them.",
   },
   {
     title: "Structural Anchoring",
     description:
-      "All anchoring and fastening of windows and doors to the building structure is covered. If an anchor point fails under normal conditions, we will repair it at our expense.",
+      "Anchoring and fastening are part of the installing contractor's work. Ask that contractor what the workmanship warranty covers if an anchor fails under normal conditions.",
   },
   {
     title: "Finish & Trim Work",
     description:
-      "Interior and exterior trim, caulking, and finish work performed by our crews is covered. If trim separates, caulk fails, or finish work deteriorates prematurely, we make it right.",
+      "Interior and exterior trim, caulking, and finish work are part of the installation. The contractor who did that work is the one who stands behind it.",
   },
 ];
 
@@ -94,9 +94,9 @@ const coveredItems = [
       "Finish fading or corrosion beyond normal weathering (per manufacturer terms)",
       "Structural frame integrity failure under normal use",
       "Installation labor defects including water intrusion",
-      "Flashing, waterproofing, and sealant failure from our installation",
-      "Anchoring and fastening defects traceable to our workmanship",
-      "Interior and exterior trim and caulking applied by our crews",
+      "Flashing, waterproofing, and sealant failure from the installation",
+      "Anchoring and fastening defects traceable to the installing contractor's workmanship",
+      "Interior and exterior trim and caulking applied by the installing contractor",
     ],
   },
   {
@@ -122,11 +122,11 @@ const warrantyFaqs = [
   },
   {
     q: "What voids the manufacturer warranty?",
-    a: "Common exclusions include improper installation (which is why using an authorized dealer like Florida Impact Windows & Doors matters), physical damage from misuse or acts of nature, failure to perform routine maintenance, and modifications made by unauthorized parties.",
+    a: "Common exclusions include improper installation (which is why the licensed contractor should follow the manufacturer's installation instructions. Florida Impact Windows & Doors is not an authorized dealer), physical damage from misuse or acts of nature, failure to perform routine maintenance, and modifications made by unauthorized parties.",
   },
   {
     q: "How do I file a warranty claim?",
-    a: "Contact Florida Impact Windows & Doors directly at (754) 600-4876 and we will determine whether the issue falls under the manufacturer product warranty or our workmanship guarantee. We handle the entire claim process on your behalf.",
+    a: "Call (754) 600-4876 and we can help you tell a product question from a workmanship question. The manufacturer handles product claims. The contractor who installed the unit handles workmanship claims.",
   },
   {
     q: "Is hurricane damage covered by the warranty?",
@@ -155,7 +155,7 @@ export default function WarrantiesPage() {
               What Warranty Comes with <span className="gradient-text">Impact Windows</span>?
             </h1>
             <p className="text-lg text-gray-300 max-w-2xl leading-relaxed">
-              Two documents matter: the manufacturer&apos;s product warranty (PGT, CGI, ES Windows, or CWS) and our workmanship on the install. Hurricane damage is usually an insurance claim, not a factory warranty. We register the product and stand behind the labor from Hollywood.
+              Two documents matter: the manufacturer's product warranty (PGT, CGI, ES Windows, or CWS) and the workmanship warranty from the contractor who installs. Hurricane damage is usually an insurance claim, not a factory warranty. Florida Impact Windows & Doors does not install the products.
             </p>
           </div>
         </div>
@@ -176,8 +176,8 @@ export default function WarrantiesPage() {
               <div className="w-14 h-14 mx-auto rounded-xl bg-gradient-to-br from-ocean-50 to-palm-50 flex items-center justify-center text-ocean-600 mb-4">
                 <svg className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" /></svg>
               </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-2 font-display">Florida Impact Windows & Doors Workmanship Guarantee</h3>
-              <p className="text-gray-600 text-sm">Covers our installation labor, waterproofing, anchoring, and finish work. Provided directly by Florida Impact Windows & Doors.</p>
+              <h3 className="text-xl font-bold text-gray-900 mb-2 font-display">Installer Workmanship Warranty</h3>
+              <p className="text-gray-600 text-sm">Covers installation labor, waterproofing, anchoring, and finish work when the installing contractor offers that coverage. It is not provided by Florida Impact Windows & Doors.</p>
             </div>
           </div>
         </div>
@@ -192,7 +192,7 @@ export default function WarrantiesPage() {
               Manufacturer Warranty Coverage by Brand
             </h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              Each of our authorized brands provides their own product warranty. As an authorized dealer, Florida Impact Windows & Doors ensures your warranty is fully valid and properly registered.
+              Each of these product lines provides their own product warranty. Florida Impact Windows & Doors is not an authorized dealer. The licensed contractor can tell you how a manufacturer registers the warranty.
             </p>
           </div>
           <div className="grid md:grid-cols-2 gap-8">
@@ -222,10 +222,10 @@ export default function WarrantiesPage() {
           <div className="text-center mb-16">
             <span className="inline-block text-sm font-semibold text-ocean-600 uppercase tracking-wider mb-3">Our Guarantee</span>
             <h2 className="text-3xl md:text-4xl font-bold font-display text-gray-900 mb-4">
-              Florida Impact Windows & Doors Workmanship Guarantee
+              Installer Workmanship Warranty
             </h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              Beyond the manufacturer warranty, Florida Impact Windows & Doors stands behind our installation work with our own workmanship guarantee. If our work is not right, we make it right.
+              Beyond the manufacturer warranty, workmanship coverage comes from the independent contractor who installs. If that work is not right, that contractor is who makes it right.
             </p>
           </div>
           <div className="grid md:grid-cols-2 gap-8">
@@ -312,7 +312,7 @@ export default function WarrantiesPage() {
             Invest with Confidence
           </h2>
           <p className="text-lg text-white/80 mb-8 max-w-2xl mx-auto">
-            With manufacturer warranties and our own workmanship guarantee, your impact window investment is fully protected. Schedule your free estimate today.
+            Manufacturer warranties cover the product. Workmanship coverage, if any, comes from the contractor who installs. Schedule your free estimate today.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link

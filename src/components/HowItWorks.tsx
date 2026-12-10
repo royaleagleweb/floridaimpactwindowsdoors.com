@@ -5,25 +5,25 @@ const steps = [
     number: "01",
     title: "Call Us",
     description:
-      "Call (754) 600-4876 or fill out our online form for a free consultation. We'll discuss your needs and schedule a convenient time for Abe to visit.",
+      "Call (754) 600-4876 or fill out our online form. We'll discuss your needs and connect you with a licensed contractor in your area.",
   },
   {
     number: "02",
     title: "Free Estimate",
     description:
-      "Abe visits your home, assesses your needs, takes measurements, and provides a detailed written estimate — a custom proposal with product recommendations, financing options, and a realistic timeline. No pressure, no surprises.",
+      "A licensed contractor visits your home, measures the openings, and provides a written estimate with product recommendations and a timeline. No pressure, no surprises.",
   },
   {
     number: "03",
     title: "Expert Installation",
     description:
-      "We handle all permits and paperwork. Our own crew installs your impact windows and doors — led by one of our owners on-site for every project, ensuring consistent quality.",
+      "A licensed contractor in your area handles the permits and installs your impact windows and doors.",
   },
   {
     number: "04",
     title: "Final Inspection",
     description:
-      "We schedule your city/county inspection. Once passed, we walk you through everything and make sure you're 100% satisfied.",
+      "The licensed contractor schedules the city or county inspection and walks the job with you when it is done.",
   },
 ];
 

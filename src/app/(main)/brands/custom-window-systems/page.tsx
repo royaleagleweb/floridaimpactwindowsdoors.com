@@ -7,24 +7,24 @@ const cwsFaqs = [
   {
     question: "When should I choose CWS instead of PGT?",
     answer:
-      "Choose CWS when the opening is custom: a geometric lite, a multi-slide, or a sightline an architect already drew. PGT WinGuard is the usual whole-house catalog. We install both from Hollywood.",
+      "Choose CWS when the opening is custom: a geometric lite, a multi-slide, or a sightline an architect already drew. PGT WinGuard is the usual whole-house catalog. Licensed contractors install both from Hollywood.",
   },
   {
     question: "Does CWS meet Miami-Dade NOA / HVHZ rules?",
     answer:
-      "CWS publishes Miami-Dade NOA and Florida Product Approval documents on the lines we install. We put the matching approval on the permit. Palm Beach jobs often accept an FL#; Miami-Dade and Broward generally need the NOA path.",
+      "CWS publishes Miami-Dade NOA and Florida Product Approval documents on the lines licensed contractors install. We put the matching approval on the permit. Palm Beach jobs often accept an FL#; Miami-Dade and Broward generally need the NOA path.",
   },
   {
     question: "Are you the CWS factory?",
     answer:
-      "No. Florida Impact Windows & Doors is the dealer-installer at 3000 Stirling Rd, Hollywood. CWS manufactures. We measure, permit, and set the unit. Call (754) 600-4876.",
+      "No. Florida Impact Windows & Doors is a referral service, not the installer at 3000 Stirling Rd, Hollywood. CWS manufactures. A licensed contractor in your area measures, permits, and sets the unit. Call (754) 600-4876.",
   },
 ];
 
 export const metadata: Metadata = {
   title: "CWS Impact Windows | Custom Shapes & Multi-Slides | Hollywood",
   description:
-    "Custom Window Systems (CWS) dealer-installer in Hollywood. Narrow sightlines, custom shapes, and multi-slide doors when a catalog single-hung will not fit. Free estimates. (754) 600-4876.",
+    "Custom Window Systems (CWS) referral service in Hollywood. Narrow sightlines, custom shapes, and multi-slide doors when a catalog single-hung will not fit. Free estimates. (754) 600-4876.",
   alternates: { canonical: "https://floridaimpactwindowsdoors.com/brands/custom-window-systems/" },
 };
 
@@ -136,7 +136,7 @@ export default function CWSBrandPage() {
               <span className="gradient-text">Authorized Dealer</span>
             </h1>
             <p className="text-lg text-gray-300 mb-8 max-w-2xl leading-relaxed">
-              CWS is the line we quote when the opening is not a catalog single-hung: a custom shape, a narrow-sightline wall, or a multi-slide that other plants will not stamp. We are the Hollywood installer — CWS manufactures; we measure, permit, and set the unit.
+              CWS is the line we quote when the opening is not a catalog single-hung: a custom shape, a narrow-sightline wall, or a multi-slide that other plants will not stamp. We are the Hollywood office — CWS manufactures; a licensed contractor in your area measures, permits, and sets the unit.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link
@@ -173,7 +173,7 @@ export default function CWSBrandPage() {
               What distinguishes CWS from the rest of the field is their willingness to push design boundaries. Where traditional impact window manufacturers stick to standard rectangular shapes and conventional frame profiles, CWS embraces custom geometry, ultra-narrow sightlines, and large-format door systems that blur the line between indoor and outdoor living. Their multi-slide doors, oversized pivot entries, and custom geometric fixed windows give architects tools that previously were only available in non-impact configurations, unlocking design possibilities for hurricane-zone homes that were difficult or impossible to achieve a decade ago.
             </p>
             <p>
-              CWS manufactures their products in Florida and maintains the Miami-Dade NOA certifications and Florida Product Approvals that are non-negotiable for any impact product sold in South Florida. When you choose CWS through Florida Impact Windows & Doors, you are getting a manufacturer that treats design and performance as equally important priorities, paired with a local dealer that knows how to install these innovative products correctly. If your vision for your home goes beyond standard windows and doors, CWS is a brand worth exploring.
+              CWS manufactures their products in Florida and maintains the Miami-Dade NOA certifications and Florida Product Approvals that are non-negotiable for any impact product sold in South Florida. When you choose CWS through Florida Impact Windows & Doors, you are getting a manufacturer that treats design and performance as equally important priorities, installed by a licensed contractor who follows the manufacturer's instructions. If your vision for your home goes beyond standard windows and doors, CWS is a brand worth exploring.
             </p>
           </div>
         </div>
@@ -288,7 +288,7 @@ export default function CWSBrandPage() {
             Florida Impact Windows & Doors: Your Authorized CWS Dealer
           </h2>
           <p className="text-lg text-gray-600 mb-6 leading-relaxed max-w-3xl mx-auto">
-            As an authorized CWS dealer, Florida Impact Windows & Doors gives you direct access to the complete CWS product portfolio including their most innovative and custom-fabricated items. Our installation crews understand the precision required to install CWS products correctly, especially the large-format doors and custom geometric windows that demand exacting technique to maintain performance and warranty integrity.
+            CWS publishes a full catalog, including custom-fabricated items. Florida Impact Windows & Doors is not an authorized CWS dealer. A licensed contractor installs those products, including large doors and custom shapes, to the manufacturer's instructions.
           </p>
           <p className="text-lg text-gray-600 mb-8 leading-relaxed max-w-3xl mx-auto">
             If you are working with an architect or builder on a custom home or a major renovation, our team can collaborate directly with your design professionals to specify the right CWS products, confirm structural requirements, and coordinate installation scheduling. We bring the local knowledge and hands-on expertise that turns architectural drawings into a finished home protected by some of the most design-forward impact products available.
@@ -298,7 +298,7 @@ export default function CWSBrandPage() {
             <Link href="/blog/custom-impact-windows-unique-designs/" className="text-palm-600 font-semibold hover:text-palm-700">custom impact windows</Link>,{" "}
             <Link href="/blog/matching-impact-windows-architectural-style/" className="text-palm-600 font-semibold hover:text-palm-700">matching an architectural style</Link>,{" "}
             <Link href="/brands/pgt/" className="text-palm-600 font-semibold hover:text-palm-700">PGT</Link>, and{" "}
-            <Link href="/brands/" className="text-palm-600 font-semibold hover:text-palm-700">all four brands we install</Link>.
+            <Link href="/brands/" className="text-palm-600 font-semibold hover:text-palm-700">all four brands licensed contractors install</Link>.
           </p>
         </div>
       </section>

@@ -99,12 +99,12 @@ const faqs = [
   {
     question: "How long do hurricane shutters last in South Florida's climate?",
     answer:
-      "Quality aluminum hurricane shutters last 15 to 25 years or more in South Florida when properly maintained. The salt air, humidity, and UV exposure common in coastal areas can affect lower-grade products, which is why we only install commercial-grade aluminum shutters with marine-quality finishes designed specifically for the South Florida environment. Annual lubrication and occasional rinsing extend their lifespan significantly.",
+      "Quality aluminum hurricane shutters last 15 to 25 years or more in South Florida when properly maintained. The salt air, humidity, and UV exposure common in coastal areas can affect lower-grade products, which is why the shutters on these projects are commercial-grade aluminum shutters with marine-quality finishes designed specifically for the South Florida environment. Annual lubrication and occasional rinsing extend their lifespan significantly.",
   },
   {
     question: "Can I install hurricane shutters on my condo or HOA-managed property?",
     answer:
-      "Yes, but you will typically need approval from your condo association or HOA before installation. Most South Florida associations have established guidelines for acceptable shutter types, colors, and installation methods. We work directly with your association to ensure our product selection and installation plan meet their requirements. We provide all necessary documentation including engineering specifications and product approvals.",
+      "Yes, but you will typically need approval from your condo association or HOA before installation. Most South Florida associations have established guidelines for acceptable shutter types, colors, and installation methods. The licensed contractor works with the association so the product and installation plan meet their requirements, and provides the documentation including engineering specifications and product approvals.",
   },
 ];
 
@@ -130,7 +130,7 @@ export default function HurricaneShuttersPage() {
               <span className="gradient-text">Hurricane Shutters</span> When Glass Is Not the Job
             </h1>
             <p className="text-lg text-gray-300 mb-8 max-w-xl leading-relaxed">
-              Approved shutters are legal opening protection in Florida if you actually close them. They do not cut daily noise or FPL heat the way laminated glass does, and they do not help if they stay in the garage. We install accordion, roll-down, and panels from Hollywood — or we replace those openings with impact windows instead.
+              Approved shutters are legal opening protection in Florida if you actually close them. They do not cut daily noise or FPL heat the way laminated glass does, and they do not help if they stay in the garage. Licensed contractors install accordion, roll-down, and panels from Hollywood — or those openings can be replaced with impact windows instead.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link
@@ -176,16 +176,16 @@ export default function HurricaneShuttersPage() {
 
           <div className="prose prose-lg max-w-none text-gray-600 space-y-6">
             <p>
-              Hurricane shutters have been a cornerstone of storm protection in South Florida for decades. As one of the most proven and cost-effective methods for safeguarding windows, doors, and other openings against hurricane-force winds and debris, shutters remain a popular choice among homeowners throughout Miami-Dade, Broward, and Palm Beach counties. At Florida Impact Windows & Doors, we install every major type of hurricane shutter and help you choose the right product based on your home, budget, and protection needs.
+              Hurricane shutters have been a cornerstone of storm protection in South Florida for decades. As one of the most proven and cost-effective methods for safeguarding windows, doors, and other openings against hurricane-force winds and debris, shutters remain a popular choice among homeowners throughout Miami-Dade, Broward, and Palm Beach counties. At Florida Impact Windows & Doors, licensed contractors install every major type of hurricane shutter and help you choose the right product based on your home, budget, and protection needs.
             </p>
             <p>
-              The most important factor in hurricane shutter performance is proper installation. Shutters must be anchored into the structural framing of your home using approved fasteners and mounting hardware. Incorrect installation can cause shutters to fail during a storm, leaving your home vulnerable to wind and water intrusion. Our installation crews are trained specifically in South Florida building requirements and follow manufacturer specifications precisely for every project, ensuring your shutters will perform when it matters most.
+              The most important factor in hurricane shutter performance is proper installation. Shutters must be anchored into the structural framing of your home using approved fasteners and mounting hardware. Incorrect installation can cause shutters to fail during a storm, leaving your home vulnerable to wind and water intrusion. Licensed installers are trained specifically in South Florida building requirements and follow manufacturer specifications precisely for every project, ensuring your shutters will perform when it matters most.
             </p>
             <p>
               For homeowners who want a budget-friendly path to full hurricane protection, shutters offer an excellent starting point. Protecting every opening in your home with approved shutters qualifies you for wind mitigation insurance discounts that can offset a meaningful portion of the investment over time. Many of our clients begin with hurricane shutters to secure immediate protection and insurance savings, then gradually transition to impact windows and doors as their budget allows.
             </p>
             <p>
-              South Florida&apos;s unique climate demands shutter products built from corrosion-resistant materials. We exclusively install commercial-grade extruded aluminum shutters with powder-coat or anodized finishes designed to resist the salt air, humidity, and intense UV exposure that characterize life along the coast from Key Biscayne to Jupiter. Whether your home faces the Atlantic, sits on an Intracoastal lot in Fort Lauderdale, or is nestled in a western Broward suburb like Weston or Coral Springs, our shutter products are engineered for lasting performance in every South Florida environment.
+              South Florida&apos;s unique climate demands shutter products built from corrosion-resistant materials. The shutters installed on these projects are commercial-grade extruded aluminum shutters with powder-coat or anodized finishes designed to resist the salt air, humidity, and intense UV exposure that characterize life along the coast from Key Biscayne to Jupiter. Whether your home faces the Atlantic, sits on an Intracoastal lot in Fort Lauderdale, or is nestled in a western Broward suburb like Weston or Coral Springs, our shutter products are engineered for lasting performance in every South Florida environment.
             </p>
           </div>
         </div>
@@ -197,7 +197,7 @@ export default function HurricaneShuttersPage() {
           <div className="text-center mb-16">
             <span className="inline-block text-sm font-semibold text-palm-600 uppercase tracking-wider mb-3">Shutter Types</span>
             <h2 className="text-3xl md:text-4xl font-bold font-display text-gray-900 mb-4">
-              Hurricane Shutter Styles We Install
+              Hurricane Shutter Styles
             </h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
               We offer the full range of hurricane shutter types to match every budget, aesthetic, and operational preference.

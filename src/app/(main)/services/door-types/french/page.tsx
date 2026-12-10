@@ -135,7 +135,7 @@ export default function FrenchDoorsPage() {
                 French doors have been a hallmark of refined architecture for centuries, and in South Florida they take on a special significance. The gracious double-swing design invites the warm tropical air, frames your garden views, and lends an unmistakable sense of elegance to homes from Coral Gables to Palm Beach. At Florida Impact Windows & Doors, our impact-rated French doors preserve every bit of that classic beauty while incorporating the advanced hurricane engineering that coastal living demands.
               </p>
               <p className="text-gray-600 leading-relaxed mb-6">
-                Each pair of French doors we install is built with laminated impact glass that meets or exceeds the Miami-Dade County Notice of Acceptance requirements. The glass is bonded to a resilient PVB interlayer that prevents shattering under flying debris, while the reinforced frame system resists the enormous pressure differentials of a Category 5 hurricane. Multi-point locking hardware secures both panels at multiple engagement points, creating a seal that is both weather-tight and intrusion-resistant.
+                Each pair of French doors licensed contractors install is built with laminated impact glass that meets or exceeds the Miami-Dade County Notice of Acceptance requirements. The glass is bonded to a resilient PVB interlayer that prevents shattering under flying debris, while the reinforced frame system resists the enormous pressure differentials of a Category 5 hurricane. Multi-point locking hardware secures both panels at multiple engagement points, creating a seal that is both weather-tight and intrusion-resistant.
               </p>
               <p className="text-gray-600 leading-relaxed mb-6">
                 French doors from Florida Impact Windows & Doors are available in a wide variety of configurations to suit your South Florida home. Choose from single-panel fixed with one operating panel, double-active where both panels swing, inswing or outswing operation, and a range of decorative grid patterns including colonial, prairie, and custom designs. Frame options include thermally broken aluminum, fiberglass composite, and premium vinyl, each with marine-grade finishes designed to resist the corrosive salt air that is a reality of coastal Florida living.
@@ -208,7 +208,7 @@ export default function FrenchDoorsPage() {
                 Best For
               </h2>
               <p className="text-gray-600 leading-relaxed mb-8">
-                Impact French doors excel in settings where classic architectural style and wide-opening functionality are priorities. They are one of the most versatile door types we install across South Florida.
+                Impact French doors excel in settings where classic architectural style and wide-opening functionality are priorities. They are one of the most versatile door types licensed contractors install across South Florida.
               </p>
               <ul className="space-y-4">
                 {bestFor.map((item) => (
@@ -253,7 +253,7 @@ export default function FrenchDoorsPage() {
             Impact French Door Installation Across South Florida
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto mb-10">
-            From historic estates in Coral Gables to modern waterfront homes in Jupiter, our certified team installs impact French doors throughout the tri-county area.
+            From historic estates in Coral Gables to modern waterfront homes in Jupiter, a licensed contractor installs impact French doors throughout the tri-county area.
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             {["Miami", "Fort Lauderdale", "West Palm Beach", "Boca Raton", "Coral Gables", "Hollywood", "Pembroke Pines", "Aventura", "Doral", "Weston", "Jupiter", "Delray Beach"].map((city) => (

@@ -28,7 +28,7 @@ const testimonials = [
   {
     name: "Verified Customer",
     location: "Google Review",
-    text: "By far this was the best overall experience I have ever had with a contractor. From the initial consult appointment to permitting process to the install, everything went flawless. Thank you to both Abe for an exceptional buying experience.",
+    text: "By far this was the best overall experience I have ever had. From the first conversation through installation, everything went smoothly. Thank you to both Abe for an exceptional experience.",
     rating: 5,
   },
   {
@@ -46,7 +46,7 @@ const testimonials = [
   {
     name: "Verified Customer",
     location: "Google Review",
-    text: "This is the company you want to do your impact windows and sliding glass doors. I got 5 quotes. Three were crazy high. Florida Impact and the other were way less. The other company had no reviews so I went with Florida Impact due to great reviews.",
+    text: "This is the company you want to call about impact windows and sliding glass doors. I got 5 quotes. Three were crazy high. Florida Impact and the other were way less. The other company had no reviews so I went with Florida Impact due to great reviews.",
     rating: 5,
   },
   {
@@ -173,21 +173,21 @@ export default function HomePage() {
                 <span className="text-[#e8930f]">Affordable Prices</span>
               </h1>
               <p className="hero-description text-lg md:text-xl text-white/90 mb-5 max-w-xl leading-relaxed" data-speakable="true">
-                Protect your home with high-quality impact windows installed by HVHZ experts. We measure, permit, and install from 3000 Stirling Rd and serve Miami-Dade, Broward, and Palm Beach. For the city itself, see{" "}
+                Protect your home with high-quality impact windows. A licensed contractor in your area measures, permits, and installs. Our office is at 3000 Stirling Rd, and we serve Miami-Dade, Broward, and Palm Beach. For the city itself, see{" "}
                 <Link href="/areas/hollywood/" className="underline underline-offset-4 decoration-white/40 hover:decoration-[#e8930f]">
                   impact windows in Hollywood
                 </Link>
                 .
               </p>
               <p className="text-base text-white/75 mb-10 max-w-xl leading-relaxed">
-                Every project installed by our own team, led by one of our owners &mdash; no shortcuts. Florida&apos;s most trusted brands for impact windows and doors.
+                A licensed contractor in your area does the installation. You can ask about products from PGT, CGI, ES Windows, and Custom Window Systems.
               </p>
 
               <p className="text-sm text-white/80 tracking-wide">
-                A+ BBB &nbsp;&middot;&nbsp; Top 4% FL Contractors &nbsp;&middot;&nbsp; 111 BuildZoom
+                A+ BBB &nbsp;&middot;&nbsp; Licensed contractors &nbsp;&middot;&nbsp; In your area
               </p>
               <p className="text-sm text-white/65 mt-3 tracking-wide">
-                HVHZ Certified &nbsp;&middot;&nbsp; Fully Insured &nbsp;&middot;&nbsp; Owner-Installed
+                HVHZ counties &nbsp;&middot;&nbsp; Insured contractors &nbsp;&middot;&nbsp; Licensed contractors
               </p>
             </div>
 
@@ -205,10 +205,10 @@ export default function HomePage() {
           </h2>
           <div className="grid lg:grid-cols-3 gap-12 lg:gap-16 mt-14">
             <div>
-              <h3 className="text-white/50 font-semibold text-xs uppercase tracking-[0.18em] mb-5">Hollywood installer</h3>
+              <h3 className="text-white/50 font-semibold text-xs uppercase tracking-[0.18em] mb-5">Hollywood office</h3>
               <ul className="space-y-5 text-white/80 leading-relaxed text-[17px]">
-                <li>Florida Impact Windows &amp; Doors is the installer at 3000 Stirling Rd, Hollywood, FL 33021 — (754) 600-4876.</li>
-                <li>We are not PGT, CGI, ES Windows, or CWS. Those factories make the units; we measure, permit, and set them in Miami-Dade, Broward, and Palm Beach.</li>
+                <li>Florida Impact Windows &amp; Doors is a referral service at 3000 Stirling Rd, Hollywood, FL 33021 — (754) 600-4876. We are not the installer.</li>
+                <li>We are not PGT, CGI, ES Windows, or CWS, and we are not an authorized dealer. Those factories make the units. A licensed contractor in your area measures, permits, and sets them in Miami-Dade, Broward, and Palm Beach.</li>
               </ul>
             </div>
             <div>
@@ -222,8 +222,8 @@ export default function HomePage() {
               {[
                 { title: "5-Star Google", sub: "Google & Yelp" },
                 { title: "A+ BBB Rated", sub: "Better Business Bureau" },
-                { title: "HVHZ Certified", sub: "Miami-Dade & Broward" },
-                { title: "Licensed & Insured", sub: "Florida contractor" },
+                { title: "HVHZ counties", sub: "Miami-Dade & Broward" },
+                { title: "Licensed & insured contractors", sub: "Matched to your area" },
               ].map((item) => (
                 <div key={item.title} className="home-card-dark p-5">
                   <div className="text-sm font-semibold">{item.title}</div>
@@ -369,7 +369,7 @@ export default function HomePage() {
               Why Work With Us?
             </h2>
             <p className="text-gray-600 mt-5 text-lg leading-relaxed">
-              From beachfront condos to luxury estates, we deliver expert impact window and door installations tailored to every property type across South Florida.
+              From beachfront condos to luxury estates, we connect South Florida homeowners with a licensed contractor for impact windows and doors.
             </p>
           </div>
 
@@ -385,7 +385,7 @@ export default function HomePage() {
                   </p>
                   <h3 className="text-2xl md:text-[1.7rem] font-bold text-[#0d1b33] font-display mb-4 tracking-tight">Local Experts Who Know South Florida</h3>
                   <p className="text-gray-600 leading-relaxed mb-6">
-                    With over 20 years of experience serving South Florida, we understand the unique challenges our climate presents. From hurricane-force winds to year-round UV exposure, we install products engineered specifically for our region.
+                    With over 20 years of experience serving South Florida, we understand the unique challenges our climate presents. From hurricane-force winds to year-round UV exposure, the products installed here are engineered for this region.
                   </p>
                   <Link href="/get-estimate/" className="inline-flex items-center gap-2 text-[#0d1b33] font-semibold border-b border-[#0d1b33]/20 pb-0.5 w-fit hover:border-[#e8930f] hover:text-[#e8930f] transition-colors">
                     Protect Your Home Now
@@ -399,16 +399,16 @@ export default function HomePage() {
               <div className="grid sm:grid-cols-2 gap-6">
                 {[
                   {
-                    title: "Licensed & Insured",
-                    desc: "Fully licensed Florida contractor with comprehensive insurance coverage. Every installation meets or exceeds Florida Building Code.",
+                    title: "Licensed & insured contractors",
+                    desc: "Installation is performed by independent, state-licensed and insured contractors. The license number is on your estimate.",
                   },
                   {
                     title: "Premium Products",
-                    desc: "We partner with industry leaders like PGT, CGI, ES Windows, and Custom Window Systems (CWS) to deliver top-tier impact windows and doors built for Florida. We are the dealer-installer, not the factory.",
+                    desc: "Homeowners can choose products from PGT, CGI, ES Windows, and Custom Window Systems (CWS). We are not the factory and not an authorized dealer.",
                   },
                   {
                     title: "Expert Installation",
-                    desc: "Our certified installation crews deliver precision craftsmanship on every project, from single-family homes to high-rise condos.",
+                    desc: "An independent, state-licensed contractor matched to your area does the installation, from single-family homes to high-rise condos.",
                   },
                   {
                     title: "Financing Available",
@@ -458,7 +458,7 @@ export default function HomePage() {
               Recent Projects
             </h2>
             <p className="text-gray-600 mt-5 text-lg leading-relaxed">
-              From single-family homes to large estates, see the quality of our impact window and door installations across South Florida.
+              From single-family homes to large estates, see impact window and door projects across South Florida.
             </p>
           </div>
           <div className="grid grid-cols-12 gap-4 md:gap-5">
@@ -666,7 +666,7 @@ export default function HomePage() {
               <p className="text-6xl md:text-7xl font-bold font-display tracking-tight mb-2">$10,000</p>
               <p className="text-gray-500 mb-8">For qualifying Florida homeowners</p>
               <div className="space-y-3.5 text-left mb-8">
-                {["Impact-rated windows & doors", "Professional installation included", "All permits handled by our team", "Full warranty coverage", "Code compliance guaranteed"].map((item) => (
+                {["Impact-rated windows & doors", "Professional installation included", "Permits handled by the licensed contractor", "Full warranty coverage", "Installed to the Florida Building Code"].map((item) => (
                   <div key={item} className="flex items-center gap-3">
                     <CheckIcon className="w-5 h-5 text-[#e8930f] flex-shrink-0" />
                     <span className="text-[15px] text-gray-700">{item}</span>
@@ -693,7 +693,7 @@ export default function HomePage() {
                 We&apos;ve built our reputation on honesty, integrity, and customer service. This commitment has helped us maintain 5-star reviews on Google, Yelp, and the Better Business Bureau, where we proudly hold an A+ Rating.
               </p>
               <p className="text-gray-600 leading-relaxed mb-5 text-[17px]">
-                Our company has earned a score of 111 on BuildZoom, placing us in the <span className="text-[#0d1b33] font-semibold">top 4% of 191,428 licensed contractors in the State of Florida</span>. No shortcuts &mdash; every project is installed by our own team, led by one of our owners.
+                Installation is done by an independent, state-licensed contractor matched to your area. The license number is included with your estimate.
               </p>
               <p className="text-[#0d1b33] font-medium italic text-lg mb-10 leading-relaxed">
                 &ldquo;Even if you buy the best impact windows, they will not perform as well as they should if they are not installed properly.&rdquo;
@@ -703,7 +703,7 @@ export default function HomePage() {
                   { label: "Google", value: "5 Stars" },
                   { label: "Yelp", value: "5 Stars" },
                   { label: "BBB", value: "A+ Rating" },
-                  { label: "BuildZoom", value: "Score: 111" },
+                  { label: "License", value: "On your estimate" },
                 ].map((item) => (
                   <div key={item.label} className="home-card p-5 text-center">
                     <div className="text-lg font-bold text-[#0d1b33] font-display">{item.value}</div>
@@ -715,7 +715,7 @@ export default function HomePage() {
             <div className="relative h-80 lg:h-[540px] rounded-[1.25rem] overflow-hidden">
               <Image
                 src="/images/doors-3.webp"
-                alt="Florida Impact Windows and Doors professional installation team installing hurricane rated impact doors in Fort Lauderdale home"
+                alt="Hurricane-rated impact doors on a Fort Lauderdale home"
                 width={1168}
                 height={784}
                 loading="lazy"
@@ -723,7 +723,7 @@ export default function HomePage() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#0d1b33]/50 to-transparent" />
               <div className="absolute bottom-6 left-6 right-6">
-                <p className="text-white text-sm font-medium tracking-wide">Owner-led installations &mdash; Abe on every project</p>
+                <p className="text-white text-sm font-medium tracking-wide">The contractor's license number comes with your estimate</p>
               </div>
             </div>
           </div>
@@ -783,14 +783,14 @@ export default function HomePage() {
               We Serve These Counties
             </h2>
             <p className="text-gray-600 text-lg leading-relaxed">
-              We install from 3000 Stirling Rd in Hollywood. Miami-Dade and Broward are HVHZ. Palm Beach is a wind-borne debris region — Fort Lauderdale is a service city, not our headquarters.
+              Our office is at 3000 Stirling Rd in Hollywood. Miami-Dade and Broward are HVHZ. Palm Beach is a wind-borne debris region — Fort Lauderdale is a service city, not our headquarters.
             </p>
           </div>
           <div className="grid md:grid-cols-3 gap-7">
             {[
               {
                 county: "Broward County",
-                note: "HVHZ Certified",
+                note: "HVHZ counties",
                 cities: [
                   { name: "Fort Lauderdale", href: "/areas/fort-lauderdale/" },
                   { name: "Hollywood", href: "/areas/hollywood/" },
@@ -819,7 +819,7 @@ export default function HomePage() {
               },
               {
                 county: "Miami-Dade County",
-                note: "HVHZ Certified",
+                note: "HVHZ counties",
                 cities: [
                   { name: "Miami", href: "/areas/miami/" },
                   { name: "Miami Beach", href: "/areas/miami-beach/" },
@@ -884,7 +884,7 @@ export default function HomePage() {
                 Ready to Protect Your Home?
               </h2>
               <p className="text-lg text-white/65 leading-relaxed">
-                Get a free, no-obligation estimate from one of our owners. Premium impact windows &amp; doors at affordable prices, installed by HVHZ experts.
+                Get a free, no-obligation estimate. Premium impact windows and doors, installed by a licensed contractor in your area.
               </p>
             </div>
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0">

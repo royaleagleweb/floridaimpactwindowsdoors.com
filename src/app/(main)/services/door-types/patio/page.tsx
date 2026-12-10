@@ -253,7 +253,7 @@ export default function PatioDoorsPage() {
             Impact Patio Door Installation Across South Florida
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto mb-10">
-            Our certified team installs impact patio doors for homeowners throughout Miami-Dade, Broward, and Palm Beach County, from coastal condos to inland estates.
+            Licensed contractors install impact patio doors for homeowners throughout Miami-Dade, Broward, and Palm Beach County, from coastal condos to inland estates.
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             {["Miami", "Fort Lauderdale", "West Palm Beach", "Boca Raton", "Coral Gables", "Hollywood", "Pembroke Pines", "Aventura", "Doral", "Weston", "Jupiter", "Delray Beach"].map((city) => (

@@ -4,9 +4,9 @@ import RelatedGuides from "@/components/RelatedGuides";
 import { pgtGuides } from "@/lib/guideLinks";
 
 export const metadata: Metadata = {
-  title: "Impact Window Brands We Install | PGT, CGI, ES & CWS",
+  title: "Impact Window Brands | PGT, CGI, ES & CWS",
   description:
-    "Florida Impact Windows & Doors installs PGT, CGI, ES Windows, and Custom Window Systems from Hollywood. HVHZ/NOA in Miami-Dade and Broward. Palm Beach often accepts an FL#.",
+    "Licensed contractors install PGT, CGI, ES Windows, and Custom Window Systems from Hollywood. HVHZ/NOA in Miami-Dade and Broward. Palm Beach often accepts an FL#.",
   alternates: { canonical: "https://floridaimpactwindowsdoors.com/brands/" },
 };
 
@@ -15,7 +15,7 @@ const brands = [
     name: "PGT WinGuard",
     href: "/brands/pgt/",
     summary:
-      "The usual whole-house catalog when a Broward or Palm Beach home needs vinyl and aluminum, windows and doors, on one permit set. We are the Hollywood installer — PGT manufactures in Venice.",
+      "The usual whole-house catalog when a Broward or Palm Beach home needs vinyl and aluminum, windows and doors, on one permit set. We are the Hollywood office — PGT manufactures in Venice.",
   },
   {
     name: "CGI",
@@ -62,12 +62,12 @@ export default function BrandsPage() {
           </nav>
           <div className="max-w-3xl">
             <h1 className="text-4xl md:text-5xl font-bold font-display text-white leading-tight mb-6">
-              Impact window brands we install in South Florida
+              Impact window brands licensed contractors install in South Florida
             </h1>
             <p className="text-lg text-gray-300 leading-relaxed">
-              Florida Impact Windows & Doors is the dealer-installer at 3000 Stirling Rd, Hollywood.
-              PGT, CGI, ES Windows, and Custom Window Systems make the units. We measure, pull the
-              permit, and set them in Miami-Dade, Broward, and Palm Beach.
+              Florida Impact Windows & Doors is a referral service, not the installer at 3000 Stirling Rd, Hollywood.
+              PGT, CGI, ES Windows, and Custom Window Systems make the units. A licensed contractor measures, pulls the
+              permit, and sets them in Miami-Dade, Broward, and Palm Beach.
             </p>
           </div>
         </div>
@@ -150,7 +150,7 @@ export default function BrandsPage() {
         <div className="max-w-3xl mx-auto px-4 text-center">
           <h2 className="text-3xl font-bold font-display text-white mb-4">Price more than one line on the same openings</h2>
           <p className="text-gray-300 mb-8">
-            Call (754) 600-4876 or request an estimate. We measure from Hollywood and write the permit for the county the house is actually in.
+            Call (754) 600-4876 or request an estimate. A licensed contractor measures from Hollywood and writes the permit for the county the house is actually in.
           </p>
           <Link href="/get-estimate/" className="inline-flex items-center gap-2 bg-gradient-to-r from-palm-500 to-palm-600 text-white px-8 py-4 rounded-full font-bold hover:from-palm-600 hover:to-palm-700 transition-all">
             Get a free estimate

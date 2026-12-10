@@ -42,13 +42,13 @@ export const ANSWERS = {
   greeting:
     "Hi — I can answer a few questions about impact windows and doors in Miami-Dade, Broward, and Palm Beach. When you are ready, get a free estimate here or call (754) 600-4876.",
   windows:
-    "Impact windows use laminated glass, two panes bonded with an interlayer, so if debris cracks the glass it stays in the frame. The units we install are tested to the Florida Building Code and Miami-Dade NOA standards, and Low-E glass, noise reduction, and UV blocking come with them. Miami-Dade and Broward are the High Velocity Hurricane Zone; Palm Beach often accepts a Florida Product Approval (FL#).",
+    "Impact windows use laminated glass, two panes bonded with an interlayer, so if debris cracks the glass it stays in the frame. Units a licensed contractor installs are tested to the Florida Building Code and Miami-Dade NOA standards, and Low-E glass, noise reduction, and UV blocking come with them. Miami-Dade and Broward are the High Velocity Hurricane Zone; Palm Beach often accepts a Florida Product Approval (FL#).",
   doors:
-    "We install impact-rated sliding glass, French, entry, patio, pivot, and garage doors with laminated glass and reinforced frames. They follow the Florida Building Code, with Miami-Dade NOA products in the HVHZ and an FL# often accepted in Palm Beach.",
+    "Licensed contractors install impact-rated sliding glass, French, entry, patio, pivot, and garage doors with laminated glass and reinforced frames. They follow the Florida Building Code, with Miami-Dade NOA products in the HVHZ and an FL# often accepted in Palm Beach.",
   both:
-    "We install impact windows and impact doors, including sliding glass, French, entry, patio, pivot, and garage doors, from our Hollywood shop. Miami-Dade and Broward work uses NOA products, and Palm Beach often accepts an FL#.",
+    "We connect you with a licensed contractor in your area for impact windows and doors, including sliding glass, French, entry, patio, pivot, and garage doors. Miami-Dade and Broward work uses NOA products, and Palm Beach often accepts an FL#.",
   cost:
-    "Our FAQ lists impact windows at about $40 to $100+ per square foot installed, roughly $500 to $1,500 for a standard window, and about $10,000 to $30,000 for a typical home with 15 to 20 windows. Financing options include promotional 0% plans for 12 to 18 months, longer terms from 4.99% APR, $0-down same-as-cash, and PACE with no credit-score requirement. A free estimate is how we price your openings and match a plan.",
+    "Our FAQ lists impact windows at about $40 to $100+ per square foot installed, roughly $500 to $1,500 for a standard window, and about $10,000 to $30,000 for a typical home with 15 to 20 windows. Financing options include promotional 0% plans for 12 to 18 months, longer terms from 4.99% APR, $0-down same-as-cash, and PACE with no credit-score requirement. A free estimate is how a licensed contractor prices your openings.",
   doorCost:
     "On our impact doors page, installed sliding glass doors are typically about $1,500 to $4,000, entry doors about $2,000 to $6,000, and French doors about $2,500 to $5,500, depending on size, glass, and hardware. A free in-home estimate is the exact figure for your opening.",
   financing:
@@ -56,41 +56,41 @@ export const ANSWERS = {
   code:
     "Miami-Dade and Broward are the High Velocity Hurricane Zone, so replacement openings there generally need a Miami-Dade NOA, while Palm Beach is a wind-borne debris region where an FL# is often accepted. Florida Statute §627.0629 requires insurers to offer wind-mitigation credits for impact openings, and the percentage is set by your carrier after an OIR-B1-1802 inspection.",
   insurance:
-    "Florida Statute §627.0629 requires residential insurers to offer discounts for impact-resistant openings. The credit is not a fixed percentage: a wind-mitigation inspection on form OIR-B1-1802 documents the openings, and your carrier applies its own factors. We provide the product approvals after installation so the inspector can complete the form.",
+    "Florida Statute §627.0629 requires residential insurers to offer discounts for impact-resistant openings. The credit is not a fixed percentage: a wind-mitigation inspection on form OIR-B1-1802 documents the openings, and your carrier applies its own factors. The installing contractor can provide the product approvals after installation so the inspector can complete the form.",
   areas:
-    "We measure, permit, and install from 3000 Stirling Rd in Hollywood and serve homeowners across Miami-Dade, Broward, and Palm Beach counties. Your city is on our service areas list, and a free estimate starts with your ZIP or city.",
+    "We connect homeowners across Miami-Dade, Broward, and Palm Beach with independent, state-licensed contractors who measure, permit, and install. The office is at 3000 Stirling Rd in Hollywood, and a free estimate starts with your ZIP or city.",
   talk:
     "Call (754) 600-4876 Monday through Friday, 8:00 AM to 6:00 PM, or Saturday, 9:00 AM to 3:00 PM. We are closed Sunday. You can also email info@floridaimpactwindowsdoors.com or visit the showroom at 3000 Stirling Rd, Hollywood, FL 33021.",
   estimate:
-    "A free in-home estimate is how we measure your openings and prepare a written proposal, with no obligation. Share a few details in this chat, or call (754) 600-4876.",
+    "A free in-home estimate is how a licensed contractor in your area measures your openings and prepares a written proposal, with no obligation. Share a few details in this chat, or call (754) 600-4876.",
   brands:
-    "We install PGT, CGI, ES Windows, and Custom Window Systems. We are the Hollywood installer, not the factory: we measure, permit, and set the units in Miami-Dade, Broward, and Palm Beach.",
+    "PGT, CGI, ES Windows, and Custom Window Systems make the units. We are not the factory and not a dealer: a licensed contractor in your area measures, permits, and sets them in Miami-Dade, Broward, and Palm Beach.",
   warranty:
-    "Manufacturer coverage depends on the brand — PGT, CGI, ES Windows, and Custom Window Systems — and we also cover installation workmanship such as sealing, flashing, and anchoring. The warranties page lists what each brand includes.",
+    "Manufacturer coverage depends on the brand — PGT, CGI, ES Windows, and Custom Window Systems — and the licensed contractor who installs covers workmanship such as sealing, flashing, and anchoring. The warranties page lists what each brand includes.",
   shutters:
-    "Properly rated impact windows are approved as standalone hurricane protection, so shutters are not required on those openings. We also install accordion, roll-down, Bahama, and panel shutters when that is the product you want.",
+    "Properly rated impact windows are approved as standalone hurricane protection, so shutters are not required on those openings. Licensed contractors also install accordion, roll-down, Bahama, and panel shutters when that is the product you want.",
   install:
-    "Most homes are installed in one to three days once the products arrive, and manufacturing is often four to eight weeks. Permits are required in Miami-Dade, Broward, and Palm Beach, and we file the application and schedule the inspection.",
+    "Most homes are installed in one to three days once the products arrive, and manufacturing is often four to eight weeks. Permits are required in Miami-Dade, Broward, and Palm Beach, and the licensed contractor files the application and schedules the inspection.",
   permits:
-    "Yes. A building permit is required for impact window installation in Miami-Dade, Broward, and Palm Beach, including the High Velocity Hurricane Zone. We prepare the paperwork and schedule the inspection.",
+    "Yes. A building permit is required for impact window installation in Miami-Dade, Broward, and Palm Beach, including the High Velocity Hurricane Zone. The licensed contractor matched to your area prepares the paperwork and schedules the inspection.",
   lifespan:
     "Our FAQ says high-quality impact windows are built to last 25 to 30 years or more in South Florida when they are installed correctly and maintained. Cleaning the tracks and lubricating the hardware is the routine care the maintenance FAQ describes.",
   energy:
-    "Low-E impact glass is meant to cut solar heat gain so the air conditioner works less, while the laminated glass still provides hurricane protection. A free estimate is how we match the glass to your openings.",
+    "Low-E impact glass is meant to cut solar heat gain so the air conditioner works less, while the laminated glass still provides hurricane protection. A free estimate is how the glass is matched to your openings.",
   noise:
     "Laminated impact glass and tighter seals reduce outside noise from traffic, construction, and nearby activity. Noise reduction is one of the everyday benefits listed with our impact windows, along with UV blocking.",
   commercial:
-    "We install impact windows and doors for businesses, storefronts, condos, and HOA communities across Miami-Dade, Broward, and Palm Beach. A free estimate is the way to scope a commercial opening.",
+    "We connect businesses, storefronts, condos, and HOA communities across Miami-Dade, Broward, and Palm Beach with a licensed contractor for impact windows and doors. A free estimate is the way to scope a commercial opening.",
   careers:
-    "The careers page lists roles such as project manager, installation technician, and sales consultant, along with health coverage and a 401(k) match. Call (754) 600-4876 or use the contact form if you want to apply.",
+    "The careers page lists roles such as project coordinator, sales consultant, and office coordinator. Call (754) 600-4876 or use the contact form if you want to apply.",
   roof:
-    "Impact windows change the opening-protection line on a wind-mitigation form. They do not fix a roof or a roof-to-wall connection, and we do not reroof as part of a glass quote. Tell us what is going on in a free estimate, or call (754) 600-4876.",
+    "Impact windows change the opening-protection line on a wind-mitigation form. They do not fix a roof or a roof-to-wall connection, and a glass quote does not include reroofing. Tell us what is going on in a free estimate, or call (754) 600-4876.",
   msfh:
     "Our site says most homes built before 2002 do not have impact windows, and My Safe Florida Home offers a free wind-mitigation inspection that can help determine whether a home qualifies for the $10,000 grant. Eligibility depends on the inspection and the current program rules.",
   cracked:
-    "Cracked impact glass usually has to be replaced, because the laminated unit needs its full layers for hurricane protection. The interlayer holds the pieces in place in the meantime, and we can replace glass even if we did not do the original installation.",
+    "Cracked impact glass usually has to be replaced, because the laminated unit needs its full layers for hurricane protection. The interlayer holds the pieces in place in the meantime, and a licensed contractor can replace the glass even if they did not do the original installation.",
   older:
-    "Yes. Impact windows can be installed in older South Florida homes, including openings that are not perfectly square and concrete-block or stucco walls. A free estimate is how we look at your specific openings.",
+    "Yes. Impact windows can be installed in older South Florida homes, including openings that are not perfectly square and concrete-block or stucco walls. A free estimate is how a licensed contractor looks at your specific openings.",
   maintenance:
     "Clean the glass with mild soap or a standard glass cleaner and a soft cloth, and skip abrasives, steel wool, and razor blades. Vacuum the tracks every few months and lubricate the hardware with silicone spray twice a year.",
   reviews:

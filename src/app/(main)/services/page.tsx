@@ -291,7 +291,7 @@ export default function ServicesPage() {
 
       <RelatedGuides
         heading="Start with these guides"
-        intro="Style, ratings, shutters, and waterfront exposure — written for homes we measure from Hollywood."
+        intro="Style, ratings, shutters, and waterfront exposure — written for homes a licensed contractor measures from Hollywood."
         guides={serviceIndexGuides}
       />
 

@@ -151,7 +151,7 @@ export default function BayPage() {
               In South Florida, bay impact windows serve both aesthetic and practical purposes. Architecturally, they break up the flat plane of a wall, adding visual depth and character to your home&apos;s exterior. From the inside, the projecting design makes a room feel noticeably larger and more open. The angled side panels capture light from directions that a flat window cannot reach, brightening corners and adding warmth throughout the day. For homes on waterfront lots, canal-front properties, or landscaped gardens, bay windows provide an immersive viewing experience that draws the outdoors into your living space.
             </p>
             <p className="text-gray-600 leading-relaxed mb-6">
-              Every panel in a Florida Impact Windows & Doors bay impact installation features Miami-Dade County approved laminated impact glass. The structural frame system is engineered to support the projection weight while resisting the extreme wind loads encountered during hurricanes. The head board and seat board assemblies include integrated flashing and weatherproofing to prevent water infiltration at the roof and sill junctions, which are critical detailing points unique to projecting window installations. Our experienced installers understand these details and ensure every bay window is properly supported, sealed, and finished.
+              Every panel in a Florida Impact Windows & Doors bay impact installation features Miami-Dade County approved laminated impact glass. The structural frame system is engineered to support the projection weight while resisting the extreme wind loads encountered during hurricanes. The head board and seat board assemblies include integrated flashing and weatherproofing to prevent water infiltration at the roof and sill junctions, which are critical detailing points unique to projecting window installations. A licensed contractor has to get those details right so the bay window is supported, sealed, and finished.
             </p>
             <p className="text-gray-600 leading-relaxed">
               The operable side panels in a bay impact window can be configured as casement, single hung, or double hung style, depending on your preference for ventilation control and aesthetic. Casement side panels provide the widest opening and tightest seal, while hung-style panels offer a more traditional appearance. All configurations include multi-point locking hardware, Low-E glass options, and argon gas fill for energy efficiency. Bay impact windows are a premium upgrade that adds measurable value to your South Florida home while delivering the hurricane protection, energy savings, and noise reduction benefits of all impact window products.
@@ -338,7 +338,7 @@ export default function BayPage() {
       <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 text-center">
           <p className="text-gray-600">
-            Florida Impact Windows & Doors installs bay impact windows throughout{" "}
+            Licensed contractors install bay impact windows throughout{" "}
             <span className="font-semibold text-gray-900">Miami-Dade County</span>,{" "}
             <span className="font-semibold text-gray-900">Broward County</span>, and{" "}
             <span className="font-semibold text-gray-900">Palm Beach County</span>.
