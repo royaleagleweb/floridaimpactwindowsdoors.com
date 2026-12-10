@@ -45,6 +45,7 @@ const footerLinks = {
     { name: "Our Process", href: "/our-process/" },
     { name: "Warranties", href: "/warranties/" },
     { name: "Hurricane Tips", href: "/hurricane-tips/" },
+    { name: "HVHZ & Permits", href: "/hvhz-window-door-permits/" },
     { name: "Contractor Checklist", href: "/contractor-checklist/" },
     { name: "Careers", href: "/careers/" },
     { name: "Contact", href: "/contact/" },

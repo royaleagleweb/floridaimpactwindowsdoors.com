@@ -234,23 +234,30 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
 
   const services = getServices();
   const override = getCityPageOverride(city.slug);
+  const jurisdiction =
+    city.slug === "port-st-lucie" ? "St. Lucie" : city.slug === "dania-beach" ? "Broward" : city.county;
 
   const defaultFaqs = [
     {
       question: `How much do impact windows cost in ${city.name}?`,
-      answer: `Impact window prices in ${city.name} typically range from $400 to $1,500 per window installed, depending on the window size, style, and glass specifications. Factors such as your home's architecture, the number of openings, and specific ${city.county} County building code requirements all influence the final cost. We provide free in-home estimates so you can get an accurate price for your ${city.name} property.`,
+      answer: `Impact window prices in ${city.name} typically range from $400 to $1,500 per window installed, depending on the window size, style, and glass specifications. Factors such as your home's architecture, the number of openings, and the building-code requirements for the address all influence the final cost. We provide free in-home estimates so you can get an accurate price for your ${city.name} property.`,
     },
     {
       question: `Are impact windows required by code in ${city.name}, Florida?`,
-      answer: `In ${city.name} and throughout ${city.county} County, Florida Building Code requires that all new construction and major renovations include impact-rated windows and doors, or an approved hurricane protection system. Even if not currently required for your existing home, installing impact windows brings your property up to the latest code standards, increases safety, and can significantly reduce insurance premiums.`,
+      answer:
+        city.slug === "port-st-lucie"
+          ? "Port St. Lucie is in St. Lucie County, which is not in the High-Velocity Hurricane Zone. Glazed openings have to be impact-rated or protected with an approved covering only where the address is in the wind-borne debris region. Replacing an exterior window or door still goes through the City of Port St. Lucie. The permit guide explains the difference and links the building department."
+          : city.county === "Palm Beach"
+            ? `${city.name} is in Palm Beach County, which is not in the High-Velocity Hurricane Zone. Glazed openings have to be impact-rated or protected with an approved covering where the address is in the wind-borne debris region. Replacing an exterior window or door is still permit work. The permit guide explains how that line is drawn and links the building departments.`
+            : `${city.name} is in ${city.slug === "dania-beach" ? "Broward" : city.county} County, which is entirely inside the High-Velocity Hurricane Zone. Permitted window and door work has to meet that zone's product-approval rules. An approved impact covering can meet the opening-protection requirement instead of impact glass. The permit guide explains Notices of Acceptance, Florida Product Approval, and who issues the permit.`,
     },
     {
       question: `How long does impact window installation take in ${city.name}?`,
-      answer: `A typical impact window installation for a ${city.name} home takes 1-3 days, depending on the number and size of openings. Our team handles all ${city.county} County permitting, scheduling inspections, and ensuring the installation meets or exceeds local building codes. We work efficiently to minimize disruption to your daily routine.`,
+      answer: `A typical impact window installation for a ${city.name} home takes 1-3 days, depending on the number and size of openings. Our team handles permitting with the building department for the address, scheduling inspections, and ensuring the installation meets or exceeds local building codes. We work efficiently to minimize disruption to your daily routine.`,
     },
     {
       question: `What brands of impact windows do you install in ${city.name}?`,
-      answer: `In ${city.name}, we install premium impact windows from industry-leading manufacturers including PGT, CGI, ES Windows, and Custom Window Systems (CWS). All products meet or exceed Florida Building Code and ${city.county} County requirements. During your free consultation, we'll recommend the best brand and product line for your home and budget.`,
+      answer: `In ${city.name}, we install premium impact windows from industry-leading manufacturers including PGT, CGI, ES Windows, and Custom Window Systems (CWS). All products meet or exceed Florida Building Code requirements for the address. During your free consultation, we'll recommend the best brand and product line for your home and budget.`,
     },
   ];
 
@@ -289,7 +296,7 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
       name: city.name,
       containedIn: {
         "@type": "County",
-        name: `${city.county} County`,
+        name: `${jurisdiction} County`,
         containedIn: { "@type": "State", name: "Florida" },
       },
     },
@@ -594,20 +601,33 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
                 )}
                 {override ? (
                   <p>{override.codeParagraph}</p>
+                ) : city.slug === "port-st-lucie" ? (
+                  <p>
+                    Port St. Lucie is in St. Lucie County, which is outside the High-Velocity Hurricane Zone. The HVHZ is Broward and Miami-Dade only. Whether a lot is in the wind-borne debris region depends on the code wind map for that address, and the City of Port St. Lucie building department is who permits work inside the city.
+                  </p>
+                ) : city.slug === "dania-beach" ? (
+                  <p>
+                    Dania Beach is in Broward County, so the whole city is inside the High-Velocity Hurricane Zone. Exterior windows and doors permitted here need an approval that covers HVHZ use, and the city building department issues the permit.
+                  </p>
+                ) : city.county === "Palm Beach" ? (
+                  <p>
+                    {city.name} is in Palm Beach County, which is outside the High-Velocity Hurricane Zone. The HVHZ is Broward and Miami-Dade only. Coastal and higher-wind parts of Palm Beach County are in the wind-borne debris region, and some inland addresses are not. The building department for the address confirms which rule applies.
+                  </p>
                 ) : (
                   <p>
-                    Like all of {city.county} County, {city.name} is located within
-                    the Florida High Velocity Hurricane Zone, meaning homes must
-                    meet the strictest wind resistance standards in the nation.
-                    Impact windows and doors are the preferred method of hurricane
-                    protection for homeowners who want permanent, maintenance-free
-                    storm readiness.
+                    {city.name} is in {city.county} County, which is inside the High-Velocity Hurricane Zone under the Florida Building Code. Exterior windows and doors in this zone need an approval that covers HVHZ use, and the permit comes from the building department for the address.
                   </p>
                 )}
                 <p>
+                  <Link href="/hvhz-window-door-permits/" className="text-palm-700 font-semibold underline underline-offset-2 hover:text-palm-800">
+                    Window and door permits and the HVHZ
+                  </Link>{" "}
+                  explains which counties are in the zone, how a Miami-Dade Notice of Acceptance differs from a Florida Product Approval, and which office issues the permit.
+                </p>
+                <p>
                   Florida Impact Windows & Doors has been serving {city.name} homeowners with
                   professional impact window and door installation. Our deep knowledge of{" "}
-                  {city.county} County building codes,
+                  {jurisdiction} County building codes,
                   permitting processes, and local architecture ensures every
                   project is completed to the highest standards.
                 </p>
@@ -698,7 +718,7 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
 
       <RelatedGuides
         heading={`Guides for ${city.name} homeowners`}
-        intro={`Code, insurance paperwork, and product choices we use on ${city.county} County jobs measured from our Hollywood shop.`}
+        intro={`Code, insurance paperwork, and product choices we use on ${jurisdiction} County jobs measured from our Hollywood shop.`}
         guides={guidesForCity(cityIndex)}
       />
 
@@ -711,11 +731,21 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
                 Nearby Service Areas
               </span>
               <h2 className="text-3xl md:text-4xl font-bold font-display text-gray-900 mb-4">
-                Other Cities We Serve in {city.county} County
+                {jurisdiction === city.county
+                  ? `Other Cities We Serve in ${city.county} County`
+                  : "Other South Florida cities we serve"}
               </h2>
               <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-                In addition to {city.name}, Florida Impact Windows & Doors provides impact window
-                and door installation throughout {city.county} County.
+                {jurisdiction === city.county ? (
+                  <>
+                    In addition to {city.name}, Florida Impact Windows & Doors provides impact window
+                    and door installation throughout {city.county} County.
+                  </>
+                ) : (
+                  <>
+                    {city.name} is in {jurisdiction} County. The cities below are other places we install.
+                  </>
+                )}
               </p>
             </div>
             <div className="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">

@@ -73,6 +73,7 @@ const navigation = [
       { name: "Blog", href: "/blog/" },
       { name: "FAQ", href: "/faq/" },
       { name: "Hurricane Tips", href: "/hurricane-tips/" },
+      { name: "HVHZ & Permits", href: "/hvhz-window-door-permits/" },
       { name: "Contractor Checklist", href: "/contractor-checklist/" },
       { name: "Our Process", href: "/our-process/" },
       { name: "Financing", href: "/financing/" },

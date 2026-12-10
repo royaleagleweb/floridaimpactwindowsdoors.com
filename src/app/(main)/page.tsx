@@ -242,6 +242,10 @@ export default function HomePage() {
             <Link href="/blog/high-velocity-hurricane-zone-miami-dade-broward/" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-[#e8930f]">
               HVHZ rules
             </Link>
+            , and the{" "}
+            <Link href="/hvhz-window-door-permits/" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-[#e8930f]">
+              county permit guide
+            </Link>
             .
           </p>
         </div>

@@ -71,7 +71,11 @@ export default function AreasPage() {
               <span className="gradient-text">Service Areas</span>
             </h1>
             <p className="text-lg text-gray-300 max-w-2xl leading-relaxed">
-              Florida Impact Windows & Doors proudly serves homeowners across Miami-Dade, Broward, and Palm Beach County with professional impact window and door installation. Find your city below and discover how we can protect your home.
+              Florida Impact Windows & Doors proudly serves homeowners across Miami-Dade, Broward, and Palm Beach County with professional impact window and door installation. Find your city below and discover how we can protect your home. County permit rules, including which counties are in the High-Velocity Hurricane Zone, are in the{" "}
+              <Link href="/hvhz-window-door-permits/" className="text-palm-300 underline underline-offset-4 hover:text-white">
+                window and door permit guide
+              </Link>
+              .
             </p>
           </div>
         </div>
