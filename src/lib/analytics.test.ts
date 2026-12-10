@@ -33,11 +33,13 @@ test("trackGenerateLead sends generate_lead with form_name and page path", () =>
   });
 
   trackGenerateLead("get_estimate");
+  trackGenerateLead("chatbot");
   trackEvent("phone_click", { page_path: "/get-estimate/" });
   trackEvent("text_click", { page_path: "/get-estimate/", unused: undefined });
 
   assert.deepEqual(calls, [
     ["event", "generate_lead", { form_name: "get_estimate", page_path: "/get-estimate/" }],
+    ["event", "generate_lead", { form_name: "chatbot", page_path: "/get-estimate/" }],
     ["event", "phone_click", { page_path: "/get-estimate/" }],
     ["event", "text_click", { page_path: "/get-estimate/" }],
   ]);

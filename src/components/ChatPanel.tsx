@@ -19,6 +19,7 @@ import {
   type NeedId,
   type QuickReplyId,
 } from "@/lib/chatKnowledge";
+import { trackGenerateLead } from "@/lib/analytics";
 import { deliverLeadResult } from "@/lib/notifyLead";
 
 type Phase =
@@ -97,6 +98,8 @@ export default function ChatPanel({
   const draftRef = useRef<Draft>({ name: "", phone: "", location: "", need: "windows" });
   const submittedRef = useRef<ChatLeadDraft | null>(null);
   const sendingRef = useRef(false);
+  const leadSeqRef = useRef(0);
+  const trackedLeadSeqRef = useRef(0);
 
   const [phase, setPhaseState] = useState<Phase>({ name: "chat" });
   const [input, setInput] = useState("");
@@ -197,6 +200,7 @@ export default function ChatPanel({
       need: draft.need,
       note,
     };
+    const leadSeq = leadSeqRef.current;
     submittedRef.current = payload;
     sendingRef.current = true;
     setPending(true);
@@ -209,6 +213,11 @@ export default function ChatPanel({
     setPending(false);
     setPhase({ name: "chat" });
     if (ok) {
+      // One generate_lead per estimate. Try again resubmits the same id.
+      if (trackedLeadSeqRef.current !== leadSeq) {
+        trackedLeadSeqRef.current = leadSeq;
+        trackGenerateLead("chatbot");
+      }
       push({
         role: "assistant",
         text: `Thanks, ${firstName(payload.name)}. Your request has been received, and a specialist will contact you within 24 hours. If you need us sooner, call ${PHONE_DISPLAY}.`,
@@ -232,6 +241,7 @@ export default function ChatPanel({
     const cleaned = /^(skip|no|none|n\/a)$/i.test(note.trim()) ? "" : note.trim();
     if (cleaned) push({ role: "user", text: cleaned });
     else push({ role: "user", text: "Skip" });
+    leadSeqRef.current += 1;
     void submit(cleaned);
   }
 
