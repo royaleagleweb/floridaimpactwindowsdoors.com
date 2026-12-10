@@ -503,9 +503,9 @@ export default function HvhzWindowDoorPermitsPage() {
       <section className="py-20 bg-ocean-950 relative overflow-hidden">
         <div className="absolute inset-0 bg-grid opacity-30" />
         <div className="relative z-10 max-w-3xl mx-auto px-4 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold font-display text-white mb-4">If you want the permit pulled with the job</h2>
+          <h2 className="text-3xl md:text-4xl font-bold font-display text-white mb-4">If you want a contractor to pull the permit</h2>
           <p className="text-lg text-gray-300 mb-8">
-            Florida Impact Windows &amp; Doors measures, submits the product approval the jurisdiction asks for, and installs from 3000 Stirling Rd in Hollywood. The estimate is the place to match a product to the address. The building department still has the last word on the form.
+            Florida Impact Windows &amp; Doors is a marketing and referral service and is not a contractor. A form or a call connects you with an independent, state-licensed contractor in your area. That contractor measures, submits the product approval the jurisdiction asks for, and installs. The office is at 3000 Stirling Rd in Hollywood. The building department still has the last word on the form.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

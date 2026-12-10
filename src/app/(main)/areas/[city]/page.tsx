@@ -240,7 +240,7 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
   const defaultFaqs = [
     {
       question: `How much do impact windows cost in ${city.name}?`,
-      answer: `Impact window prices in ${city.name} typically range from $400 to $1,500 per window installed, depending on the window size, style, and glass specifications. Factors such as your home's architecture, the number of openings, and the building-code requirements for the address all influence the final cost. We provide free in-home estimates so you can get an accurate price for your ${city.name} property.`,
+      answer: `Impact window prices in ${city.name} typically range from $400 to $1,500 per window installed, depending on the window size, style, and glass specifications. Factors such as your home's architecture, the number of openings, and the building-code requirements for the address all influence the final cost. A free estimate connects you with a licensed contractor who can price the ${city.name} property.`,
     },
     {
       question: `Are impact windows required by code in ${city.name}, Florida?`,
@@ -253,11 +253,11 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
     },
     {
       question: `How long does impact window installation take in ${city.name}?`,
-      answer: `A typical impact window installation for a ${city.name} home takes 1-3 days, depending on the number and size of openings. Our team handles permitting with the building department for the address, scheduling inspections, and ensuring the installation meets or exceeds local building codes. We work efficiently to minimize disruption to your daily routine.`,
+      answer: `A typical impact window installation for a ${city.name} home takes 1-3 days, depending on the number and size of openings. The licensed contractor matched to your area handles permitting with the building department for the address, schedules the inspections, and installs to the local building code. Florida Impact Windows & Doors connects you with that contractor.`,
     },
     {
-      question: `What brands of impact windows do you install in ${city.name}?`,
-      answer: `In ${city.name}, we install premium impact windows from industry-leading manufacturers including PGT, CGI, ES Windows, and Custom Window Systems (CWS). All products meet or exceed Florida Building Code requirements for the address. During your free consultation, we'll recommend the best brand and product line for your home and budget.`,
+      question: `What impact window brands are available in ${city.name}?`,
+      answer: `In ${city.name}, licensed contractors install impact windows from manufacturers including PGT, CGI, ES Windows, and Custom Window Systems (CWS). All products have to meet Florida Building Code requirements for the address. During a free consultation, the contractor can recommend a brand and product line for the home and the budget.`,
     },
   ];
 
@@ -625,11 +625,8 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
                   explains which counties are in the zone, how a Miami-Dade Notice of Acceptance differs from a Florida Product Approval, and which office issues the permit.
                 </p>
                 <p>
-                  Florida Impact Windows & Doors has been serving {city.name} homeowners with
-                  professional impact window and door installation. Our deep knowledge of{" "}
-                  {jurisdiction} County building codes,
-                  permitting processes, and local architecture ensures every
-                  project is completed to the highest standards.
+                  Florida Impact Windows & Doors connects {city.name} homeowners with a licensed contractor for impact window and door projects. That contractor measures, permits, and installs to{" "}
+                  {jurisdiction} County building codes.
                 </p>
               </div>
               {city.neighborhoods && city.neighborhoods.length > 0 && (
@@ -718,7 +715,7 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
 
       <RelatedGuides
         heading={`Guides for ${city.name} homeowners`}
-        intro={`Code, insurance paperwork, and product choices we use on ${jurisdiction} County jobs measured from our Hollywood shop.`}
+        intro={`Code, insurance paperwork, and product choices for ${jurisdiction} County. A licensed contractor in your area does the measure.`}
         guides={guidesForCity(cityIndex)}
       />
 
@@ -738,12 +735,11 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
               <p className="text-lg text-gray-600 max-w-2xl mx-auto">
                 {jurisdiction === city.county ? (
                   <>
-                    In addition to {city.name}, Florida Impact Windows & Doors provides impact window
-                    and door installation throughout {city.county} County.
+                    In addition to {city.name}, a licensed contractor matched to the homeowner&apos;s area installs impact windows and doors throughout {city.county} County. Florida Impact Windows & Doors connects homeowners with that contractor.
                   </>
                 ) : (
                   <>
-                    {city.name} is in {jurisdiction} County. The cities below are other places we install.
+                    {city.name} is in {jurisdiction} County. The cities below are other places a licensed contractor can install. Florida Impact Windows & Doors connects homeowners with a contractor in the area.
                   </>
                 )}
               </p>
