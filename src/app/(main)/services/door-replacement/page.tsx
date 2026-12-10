@@ -75,7 +75,7 @@ const faqs = [
   {
     question: "Can you replace a standard sliding door with a wider impact sliding door?",
     answer:
-      "Yes. If you want to widen an existing door opening to install a larger impact sliding glass door, our team can modify the structural opening to accommodate the new size. This involves header and framing modifications, which we handle as part of the project. We also install multi-panel sliding door systems that provide extra-wide openings for homes that want to maximize their connection to outdoor living spaces.",
+      "Yes. If you want to widen an existing door opening to install a larger impact sliding glass door, a licensed contractor can modify the structural opening to accommodate the new size. This involves header and framing modifications, which we handle as part of the project. We also install multi-panel sliding door systems that provide extra-wide openings for homes that want to maximize their connection to outdoor living spaces.",
   },
   {
     question: "How long does door replacement take?",
@@ -111,7 +111,7 @@ export default function DoorReplacementPage() {
               <span className="gradient-text">Door Replacement</span> with Impact-Rated Units
             </h1>
             <p className="text-lg text-gray-300 mb-8 max-w-xl leading-relaxed">
-              Replacing a slider or entry door is usually the largest single opening on the job — and the one that fails a wind-mitigation credit if it stays unprotected. We install permitted impact doors from Hollywood.
+              Replacing a slider or entry door is usually the largest single opening on the job — and the one that fails a wind-mitigation credit if it stays unprotected. Licensed contractors install permitted impact doors from Hollywood.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link
@@ -163,7 +163,7 @@ export default function DoorReplacementPage() {
               At Florida Impact Windows & Doors, we specialize in door replacement projects of every size, from a single entry door upgrade to a complete replacement of every door in the home. Our most common project is sliding glass door replacement, which is in high demand across South Florida because so many homes built from the 1960s through the 1990s still have their original non-impact aluminum sliders. These aging doors are typically difficult to operate, poorly insulated, noisy, and provide zero hurricane protection. Replacing them with modern impact sliding glass doors is one of the best improvements a South Florida homeowner can make.
             </p>
             <p>
-              Every door replacement project begins with a detailed assessment at your home. Our project manager evaluates the condition of your existing doors, measures each opening precisely, and discusses your preferences for style, color, hardware, and glass options. We then prepare a comprehensive proposal that includes product specifications, pricing, a timeline, and financing options. Once you approve the project, we handle all permitting, order your custom doors, and schedule installation at a date that works for your family.
+              Every door replacement project begins with a detailed assessment at your home. Our project manager evaluates the condition of your existing doors, measures each opening precisely, and discusses your preferences for style, color, hardware, and glass options. We then prepare a comprehensive proposal that includes product specifications, pricing, a timeline, and financing options. Once you approve the project, the licensed contractor handles permitting, order your custom doors, and schedule installation at a date that works for your family.
             </p>
             <p>
               Installation quality is critical for doors because they must withstand both daily use and extreme storm conditions. Our certified crews use manufacturer-approved installation methods including proper structural anchoring, threshold waterproofing, and multi-point lock alignment. We set and adjust every door for smooth operation, ensure all weatherstripping creates a proper seal, and finish both the interior and exterior trim to a clean, professional standard. After installation, we coordinate the required building inspection and provide you with all warranty documentation.
@@ -268,7 +268,7 @@ export default function DoorReplacementPage() {
               {
                 step: "01",
                 title: "Free Consultation",
-                description: "We visit your home, assess your existing doors, take precise measurements, and discuss your style preferences, performance needs, and budget. You receive a detailed written estimate the same day.",
+                description: "A licensed contractor visits, looks at your existing doors, measures, and discusses style, performance, and budget. You should receive a written estimate.",
               },
               {
                 step: "02",
@@ -305,7 +305,7 @@ export default function DoorReplacementPage() {
               Premium Impact Door Brands We Carry
             </h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              We are authorized dealers for the top impact door manufacturers in the industry. Each brand offers distinct advantages in design, durability, and warranty coverage.
+              We are not an authorized dealer for the top impact door manufacturers in the industry. Each brand offers distinct advantages in design, durability, and warranty coverage.
             </p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">

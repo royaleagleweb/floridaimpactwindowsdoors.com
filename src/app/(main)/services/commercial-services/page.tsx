@@ -30,13 +30,13 @@ const benefits = [
     icon: "🏗️",
     title: "Minimal Business Disruption",
     description:
-      "Our commercial installation crews work around your business schedule, including evenings and weekends, to minimize disruption to your operations, tenants, and customers during the project.",
+      "A licensed contractor can schedule commercial work, including evenings and weekends when the building needs it, to limit disruption to tenants and customers.",
   },
   {
     icon: "📋",
     title: "Full Code Compliance",
     description:
-      "We handle all commercial permitting, engineering requirements, and inspections to ensure your project meets Florida Building Code, ADA accessibility standards, and local municipal regulations.",
+      "The licensed contractor handles commercial permitting, engineering requirements, and inspections to ensure your project meets Florida Building Code, ADA accessibility standards, and local municipal regulations.",
   },
   {
     icon: "🔒",
@@ -134,7 +134,7 @@ export default function CommercialServicesPage() {
                 <span className="gradient-text">Commercial</span> Impact Windows & Doors
               </h1>
               <p className="text-lg text-gray-300 mb-8 max-w-xl leading-relaxed">
-                Commercial openings are larger, and the permit packet is heavier. Storefronts, offices, and multi-family buildings in Miami-Dade and Broward still need HVHZ-approved assemblies. We install from Hollywood and will not treat a storefront like a bedroom single-hung.
+                Commercial openings are larger, and the permit packet is heavier. Storefronts, offices, and multi-family buildings in Miami-Dade and Broward still need HVHZ-approved assemblies. Licensed contractors install from Hollywood and will not treat a storefront like a bedroom single-hung.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link
@@ -277,7 +277,7 @@ export default function CommercialServicesPage() {
               {
                 step: "03",
                 title: "Phased Installation",
-                description: "Our crews execute the installation in organized phases to minimize disruption to tenants and business operations. We offer flexible scheduling including evenings and weekends for occupied commercial buildings.",
+                description: "Licensed installers execute the installation in organized phases to minimize disruption to tenants and business operations. We offer flexible scheduling including evenings and weekends for occupied commercial buildings.",
               },
               {
                 step: "04",

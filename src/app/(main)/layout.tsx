@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     template: "%s | Florida Impact Windows & Doors",
   },
   description:
-    "South Florida's premier impact window and door installation company. Hurricane-rated protection for homes in Broward & Palm Beach County. A+ BBB rated. Call (754) 600-4876 for a free estimate.",
+    "South Florida marketing and referral service for impact windows and doors. We connect homeowners with independent, state-licensed contractors in Miami-Dade, Broward, and Palm Beach. Call (754) 600-4876 for a free estimate.",
   authors: [{ name: "Florida Impact Windows & Doors" }],
   creator: "Florida Impact Windows & Doors",
   publisher: "Florida Impact Windows & Doors",
@@ -25,13 +25,13 @@ export const metadata: Metadata = {
     siteName: "Florida Impact Windows & Doors",
     title: "Impact Windows & Doors in South Florida",
     description:
-      "Impact windows and doors for homes in Miami-Dade, Broward, and Palm Beach. Hurricane-rated installation and free estimates.",
+      "Impact windows and doors for homes in Miami-Dade, Broward, and Palm Beach. We connect you with a licensed contractor. Free estimates.",
     images: [
       {
         url: "https://floridaimpactwindowsdoors.com/images/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Florida Impact Windows & Doors - Professional Impact Window Installation in South Florida",
+        alt: "Florida Impact Windows & Doors - South Florida impact window and door referral service",
       },
     ],
   },
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
 function LocalBusinessJsonLd() {
   const schema = {
     "@context": "https://schema.org",
-    "@type": "HomeAndConstructionBusiness",
+    "@type": "ProfessionalService",
     "@id": "https://floridaimpactwindowsdoors.com/#organization",
     name: "Florida Impact Windows & Doors",
     alternateName: "Florida Impact Windows and Doors",
@@ -73,7 +73,7 @@ function LocalBusinessJsonLd() {
     logo: "https://floridaimpactwindowsdoors.com/images/logo.png",
     image: "https://floridaimpactwindowsdoors.com/images/logo.png",
     description:
-      "South Florida's premier impact window and door installation company. Hurricane-rated protection for homes in Broward & Palm Beach County.",
+      "South Florida marketing and referral service that connects homeowners with independent, state-licensed contractors for impact windows and doors.",
     telephone: "+1-754-600-4876",
     email: "info@floridaimpactwindowsdoors.com",
     address: {
@@ -149,7 +149,7 @@ function LocalBusinessJsonLd() {
                 "@type": "Service",
                 name: "Impact Window Installation",
                 description:
-                  "Professional hurricane-rated impact window installation for South Florida homes.",
+                  "Help choosing hurricane-rated impact windows. Measuring, permitting, and installation are done by an independent, state-licensed contractor in your area.",
               },
             },
           ],
@@ -164,7 +164,7 @@ function LocalBusinessJsonLd() {
                 "@type": "Service",
                 name: "Impact Door Installation",
                 description:
-                  "Hurricane-rated impact door installation including sliding glass, French, and entry doors.",
+                  "Help choosing hurricane-rated impact doors, including sliding glass, French, and entry doors. A licensed contractor in your area does the installation.",
               },
             },
           ],
@@ -179,7 +179,7 @@ function LocalBusinessJsonLd() {
                 "@type": "Service",
                 name: "Hurricane Shutter Installation",
                 description:
-                  "Accordion, roll-down, Bahama, and panel hurricane shutter installation.",
+                  "Help choosing accordion, roll-down, Bahama, and panel hurricane shutters. A licensed contractor in your area does the installation.",
               },
             },
           ],

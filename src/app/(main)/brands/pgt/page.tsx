@@ -6,7 +6,7 @@ import { faqPageJsonLd } from "@/lib/faqSchema";
 export const metadata: Metadata = {
   title: "PGT Impact Windows South Florida | Authorized Dealer-Installer",
   description:
-    "Florida Impact Windows & Doors installs PGT impact windows in South Florida — WinGuard dealer-installer, not the manufacturer. Permits pulled, Hollywood shop. Free estimates. (754) 600-4876.",
+    "Licensed contractors install PGT impact windows in South Florida — not a WinGuard dealer, not the manufacturer. Permits pulled, Hollywood shop. Free estimates. (754) 600-4876.",
   alternates: { canonical: "https://floridaimpactwindowsdoors.com/brands/pgt/" },
 };
 
@@ -14,7 +14,7 @@ const pgtFaqs = [
   {
     question: "Are you the PGT factory, or a South Florida installer?",
     answer:
-      "We are a dealer-installer. PGT manufactures in Venice, Florida. Florida Impact Windows & Doors measures, permits, and installs PGT impact windows and doors from our Hollywood shop at 3000 Stirling Rd. Factory warranties stay valid when the unit is installed to PGT specifications.",
+      "We are a referral service. PGT manufactures in Venice, Florida. A licensed contractor in your area measures, permits, and installs PGT impact windows and doors from our Hollywood shop at 3000 Stirling Rd. Factory warranties stay valid when the unit is installed to PGT specifications.",
   },
   {
     question: "Who should choose PGT WinGuard instead of ES Windows or CGI?",
@@ -34,7 +34,7 @@ const pgtFaqs = [
   {
     question: "Can I finance a PGT installation?",
     answer:
-      "Yes. Ask about financing on your free estimate. We pull the permit and install; lending is a separate application. Call (754) 600-4876 or start from the financing page.",
+      "Yes. Ask about financing on your free estimate. The licensed contractor pulls the permit and installs; lending is a separate application. Call (754) 600-4876 or start from the financing page.",
   },
 ];
 
@@ -146,7 +146,7 @@ export default function PGTBrandPage() {
               <span className="gradient-text">Installed in South Florida</span>
             </h1>
             <p className="text-lg text-gray-300 mb-8 max-w-2xl leading-relaxed">
-              We are a Hollywood-based PGT dealer-installer — not the Venice factory. If you want WinGuard impact windows and doors set, permitted, and inspected in Broward or Miami-Dade HVHZ (or an FL# path in Palm Beach), the crew that shows up is ours.
+              We are not the Venice factory and not a PGT dealer. If you want WinGuard impact windows and doors set, permitted, and inspected in Broward or Miami-Dade HVHZ (or an FL# path in Palm Beach), a licensed contractor in your area does that work.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link
@@ -307,7 +307,7 @@ export default function PGTBrandPage() {
               on the same list so you can see why the heavier assembly costs more.
             </p>
             <p>
-              HVHZ (Broward and Miami-Dade) jobs need a current Miami-Dade NOA that matches glass and anchors. Palm Beach jobs, including Boca Raton, often run on a Florida Product Approval instead. PGT publishes both. We pull the permit either way from 3000 Stirling Rd, Hollywood.
+              HVHZ (Broward and Miami-Dade) jobs need a current Miami-Dade NOA that matches glass and anchors. Palm Beach jobs, including Boca Raton, often run on a Florida Product Approval instead. PGT publishes both. The licensed contractor pulls the permit either way from 3000 Stirling Rd, Hollywood.
             </p>
           </div>
         </div>
@@ -322,7 +322,7 @@ export default function PGTBrandPage() {
               Why we still stock ES and CGI if PGT covers so much
             </h2>
             <p className="text-lg text-gray-600 leading-relaxed">
-              A dealer with one logo has to make every opening look like that logo&apos;s problem. We install three impact makers so the catalog, the lead time, and the coastal spec can disagree. This comparison is from the PGT chair — the other brand pages argue the same facts from their side.
+              A dealer with one logo has to make every opening look like that logo&apos;s problem. Licensed contractors install three impact makers so the catalog, the lead time, and the coastal spec can disagree. This comparison is from the PGT chair — the other brand pages argue the same facts from their side.
             </p>
           </div>
           <div className="overflow-x-auto rounded-2xl border border-gray-100 bg-white shadow-sm">
@@ -385,7 +385,7 @@ export default function PGTBrandPage() {
               { href: "/blog/pgt-vs-cgi-impact-windows-comparison/", label: "PGT vs CGI comparison" },
               { href: "/blog/impact-windows-cost-south-florida-2026/", label: "What impact windows cost in South Florida" },
               { href: "/blog/high-velocity-hurricane-zone-miami-dade-broward/", label: "HVHZ rules in Miami-Dade and Broward" },
-              { href: "/brands/", label: "All brands we install" },
+              { href: "/brands/", label: "All brands licensed contractors install" },
             ].map((item) => (
               <Link
                 key={item.href}
@@ -413,10 +413,10 @@ export default function PGTBrandPage() {
             Florida Impact Windows & Doors: Your Authorized PGT Dealer in South Florida
           </h2>
           <p className="text-lg text-gray-600 mb-6 leading-relaxed max-w-3xl mx-auto">
-            As an authorized PGT dealer, Florida Impact Windows & Doors has direct access to the full PGT product catalog at dealer-direct pricing. Our installation crews are factory-trained on PGT specifications, and we carry the certifications required to maintain your PGT warranty in full effect. When you buy PGT through Florida Impact Windows & Doors, you get manufacturer-backed quality combined with local expertise, personalized service, and competitive pricing that big-box retailers simply cannot match.
+            PGT publishes a wide catalog. Florida Impact Windows & Doors is not an authorized PGT dealer and does not set dealer pricing. A licensed contractor in your area installs to PGT's instructions, which is what keeps a PGT warranty in force. You still get a local introduction and a written estimate.
           </p>
           <p className="text-lg text-gray-600 mb-8 leading-relaxed max-w-3xl mx-auto">
-            We handle every step of your PGT project from initial consultation and measurement through permitting, installation, and final inspection. Our team knows the South Florida building code inside and out, and we ensure every PGT product is installed to factory specifications so your warranty remains intact for the life of your home.
+            A licensed contractor measures, pulls the permit, installs, and meets the inspector. Installation to PGT's instructions is what keeps the PGT warranty in force. Florida Impact Windows & Doors makes the introduction and is not a PGT dealer.
           </p>
         </div>
       </section>

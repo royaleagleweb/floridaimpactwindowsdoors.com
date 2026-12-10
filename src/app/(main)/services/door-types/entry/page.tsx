@@ -6,7 +6,7 @@ import RelatedDoorTypes from "@/components/RelatedDoorTypes";
 export const metadata: Metadata = {
   title: "Impact Entry Doors | Front Door That Counts on the 1802",
   description:
-    "Impact entry doors are a glazed opening on the OIR-B1-1802 form. We install permitted units from Hollywood. Free estimates. (754) 600-4876.",
+    "Impact entry doors are a glazed opening on the OIR-B1-1802 form. Licensed contractors install permitted units from Hollywood. Free estimates. (754) 600-4876.",
   alternates: {
     canonical: "https://floridaimpactwindowsdoors.com/services/door-types/entry/",
   },
@@ -135,7 +135,7 @@ export default function EntryDoorsPage() {
                 Your entry door is the centerpiece of your home&apos;s facade. It sets the tone for everything inside and serves as the primary barrier between your family and the elements. In South Florida, where hurricane season brings the threat of Category 5 winds every year, your front door must be more than beautiful. It must be engineered to protect. Florida Impact Windows & Doors delivers impact entry doors that accomplish both, combining head-turning design with the serious structural performance required by Florida Building Code.
               </p>
               <p className="text-gray-600 leading-relaxed mb-6">
-                Our impact entry doors are constructed with reinforced fiberglass or solid-core steel, fitted with laminated impact glass inserts that meet Miami-Dade County Notice of Acceptance standards. Every door is tested to resist large missile impact at the speeds specified for the High Velocity Hurricane Zone, ensuring that your home remains sealed against wind and debris when it matters most. The multi-point locking systems we install engage at three or more points in the frame, making these doors among the most forced-entry resistant products on the market.
+                Our impact entry doors are constructed with reinforced fiberglass or solid-core steel, fitted with laminated impact glass inserts that meet Miami-Dade County Notice of Acceptance standards. Every door is tested to resist large missile impact at the speeds specified for the High Velocity Hurricane Zone, ensuring that your home remains sealed against wind and debris when it matters most. The multi-point locking systems licensed contractors install engage at three or more points in the frame, making these doors among the most forced-entry resistant products on the market.
               </p>
               <p className="text-gray-600 leading-relaxed mb-6">
                 Design possibilities with our entry doors are virtually limitless. Choose from sleek modern slabs with full-lite impact glass to traditional raised-panel designs with ornate decorative inserts. We offer dozens of glass options including frosted, textured, reed, rain, and custom art glass, all in impact-rated laminated construction. Standard and oversized heights are available, with eight-foot doors creating the kind of grand entrance that luxury South Florida homes demand. Add matching impact sidelites and transoms to frame your entryway in light and style.

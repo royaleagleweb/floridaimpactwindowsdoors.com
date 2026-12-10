@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import ReferralNotice from "@/components/ReferralNotice";
 
 const footerLinks = {
   services: [
@@ -125,7 +126,7 @@ export default function Footer() {
                 </div>
               </Link>
               <p className="text-sm text-gray-500 mb-2">
-                Premium Impact Windows &amp; Doors At Affordable Prices. Owner-installed.
+                Premium Impact Windows &amp; Doors At Affordable Prices. We connect you with a licensed contractor.
               </p>
               <p className="text-xs text-gray-600 mb-4">
                 3000 Stirling Rd, Hollywood, FL 33021
@@ -211,6 +212,12 @@ export default function Footer() {
         </div>
       </div>
 
+      <div className="border-t border-white/5">
+        <div className="max-w-7xl mx-auto px-4 py-8">
+          <ReferralNotice />
+        </div>
+      </div>
+
       {/* Bottom Bar */}
       <div className="border-t border-white/5">
         <div className="max-w-7xl mx-auto px-4 py-6 flex flex-col md:flex-row items-center justify-between gap-4">
@@ -220,7 +227,7 @@ export default function Footer() {
             <Link href="/terms-of-service/" className="hover:text-gray-300 transition-colors">Terms of Service</Link>
           </div>
           <div className="flex items-center gap-2 text-sm text-gray-600">
-            <span>Licensed &amp; Insured</span>
+            <span>Licensed &amp; insured contractors</span>
           </div>
         </div>
       </div>

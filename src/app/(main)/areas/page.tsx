@@ -98,8 +98,8 @@ export default function AreasPage() {
               <div className="text-sm text-gray-500 font-medium">Cities & Towns</div>
             </div>
             <div className="text-center">
-              <div className="text-3xl md:text-4xl font-bold font-display gradient-text-green mb-1">5,000+</div>
-              <div className="text-sm text-gray-500 font-medium">Projects Completed</div>
+              <div className="text-3xl md:text-4xl font-bold font-display gradient-text-green mb-1">Free</div>
+              <div className="text-sm text-gray-500 font-medium">Estimates</div>
             </div>
           </div>
         </div>
@@ -170,7 +170,7 @@ export default function AreasPage() {
             Don&apos;t See Your City?
           </h2>
           <p className="text-lg text-gray-300 mb-8 max-w-2xl mx-auto">
-            We install in Miami-Dade, Broward, and Palm Beach counties, and in Port St. Lucie in St. Lucie County. If your city is not listed, contact us for a free in-home estimate.
+            Licensed contractors install in Miami-Dade, Broward, and Palm Beach counties, and in Port St. Lucie in St. Lucie County. If your city is not listed, contact us for a free in-home estimate.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link

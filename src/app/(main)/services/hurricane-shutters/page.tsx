@@ -130,7 +130,7 @@ export default function HurricaneShuttersPage() {
               <span className="gradient-text">Hurricane Shutters</span> When Glass Is Not the Job
             </h1>
             <p className="text-lg text-gray-300 mb-8 max-w-xl leading-relaxed">
-              Approved shutters are legal opening protection in Florida if you actually close them. They do not cut daily noise or FPL heat the way laminated glass does, and they do not help if they stay in the garage. We install accordion, roll-down, and panels from Hollywood — or we replace those openings with impact windows instead.
+              Approved shutters are legal opening protection in Florida if you actually close them. They do not cut daily noise or FPL heat the way laminated glass does, and they do not help if they stay in the garage. Licensed contractors install accordion, roll-down, and panels from Hollywood — or we replace those openings with impact windows instead.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link
@@ -176,10 +176,10 @@ export default function HurricaneShuttersPage() {
 
           <div className="prose prose-lg max-w-none text-gray-600 space-y-6">
             <p>
-              Hurricane shutters have been a cornerstone of storm protection in South Florida for decades. As one of the most proven and cost-effective methods for safeguarding windows, doors, and other openings against hurricane-force winds and debris, shutters remain a popular choice among homeowners throughout Miami-Dade, Broward, and Palm Beach counties. At Florida Impact Windows & Doors, we install every major type of hurricane shutter and help you choose the right product based on your home, budget, and protection needs.
+              Hurricane shutters have been a cornerstone of storm protection in South Florida for decades. As one of the most proven and cost-effective methods for safeguarding windows, doors, and other openings against hurricane-force winds and debris, shutters remain a popular choice among homeowners throughout Miami-Dade, Broward, and Palm Beach counties. At Florida Impact Windows & Doors, licensed contractors install every major type of hurricane shutter and help you choose the right product based on your home, budget, and protection needs.
             </p>
             <p>
-              The most important factor in hurricane shutter performance is proper installation. Shutters must be anchored into the structural framing of your home using approved fasteners and mounting hardware. Incorrect installation can cause shutters to fail during a storm, leaving your home vulnerable to wind and water intrusion. Our installation crews are trained specifically in South Florida building requirements and follow manufacturer specifications precisely for every project, ensuring your shutters will perform when it matters most.
+              The most important factor in hurricane shutter performance is proper installation. Shutters must be anchored into the structural framing of your home using approved fasteners and mounting hardware. Incorrect installation can cause shutters to fail during a storm, leaving your home vulnerable to wind and water intrusion. Licensed installers are trained specifically in South Florida building requirements and follow manufacturer specifications precisely for every project, ensuring your shutters will perform when it matters most.
             </p>
             <p>
               For homeowners who want a budget-friendly path to full hurricane protection, shutters offer an excellent starting point. Protecting every opening in your home with approved shutters qualifies you for wind mitigation insurance discounts that can offset a meaningful portion of the investment over time. Many of our clients begin with hurricane shutters to secure immediate protection and insurance savings, then gradually transition to impact windows and doors as their budget allows.

@@ -80,7 +80,7 @@ const faqs = [
   {
     question: "Are energy efficient windows the same as impact windows?",
     answer:
-      "Not necessarily. Standard energy efficient windows sold in northern climates focus on insulation but are not impact-rated. In South Florida, you need windows that are both energy efficient and hurricane rated. At Florida Impact Windows & Doors, every energy efficient window we install is also a certified impact window, giving you the dual benefits of energy savings and Category 5 storm protection in a single product. This is especially important since Miami-Dade and Broward counties require impact-rated glazing.",
+      "Not necessarily. Standard energy efficient windows sold in northern climates focus on insulation but are not impact-rated. In South Florida, you need windows that are both energy efficient and hurricane rated. At Florida Impact Windows & Doors, every energy efficient window licensed contractors install is also a certified impact window, giving you the dual benefits of energy savings and Category 5 storm protection in a single product. This is especially important since Miami-Dade and Broward counties require impact-rated glazing.",
   },
   {
     question: "Do energy efficient impact windows qualify for any rebates or incentives?",
@@ -169,7 +169,7 @@ export default function EnergyEfficientWindowsPage() {
               Another often-overlooked benefit of energy efficient glass in South Florida is UV protection. The same Low-E coatings that block heat also block up to 99% of harmful ultraviolet radiation. For homeowners with hardwood floors, leather furniture, fine rugs, or artwork, this UV blocking prevents the gradual fading and deterioration caused by the region&apos;s intense tropical sun. The interior of your home stays vibrant and well-preserved for years longer than it would with standard clear glass.
             </p>
             <p>
-              Because every energy efficient window we install is also a certified impact window, you receive the full spectrum of benefits in a single product: hurricane protection that meets Miami-Dade HVHZ standards, energy savings that lower your monthly bills, noise reduction for quieter living, UV blocking to preserve your interiors, and enhanced security against break-ins. There is no other home improvement in South Florida that delivers this combination of value, and our flexible financing makes the investment accessible to homeowners at every budget level.
+              Because every energy efficient window licensed contractors install is also a certified impact window, you receive the full spectrum of benefits in a single product: hurricane protection that meets Miami-Dade HVHZ standards, energy savings that lower your monthly bills, noise reduction for quieter living, UV blocking to preserve your interiors, and enhanced security against break-ins. There is no other home improvement in South Florida that delivers this combination of value, and our flexible financing makes the investment accessible to homeowners at every budget level.
             </p>
           </div>
         </div>

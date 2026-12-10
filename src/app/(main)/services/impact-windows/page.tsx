@@ -83,7 +83,7 @@ const faqs = [
   {
     question: "How long does impact window installation take?",
     answer:
-      "A typical whole-home impact window installation in South Florida takes 1 to 3 days depending on the number of windows and the complexity of the project. Our experienced crews usually complete an average-sized home (10 to 15 windows) in about two days. We handle all permits, inspections, and cleanup so you can enjoy your new windows with no hassle.",
+      "A typical whole-home impact window installation in South Florida takes 1 to 3 days depending on the number of windows and the complexity of the project. Our experienced crews usually complete an average-sized home (10 to 15 windows) in about two days. The licensed contractor handles permits, inspections, and cleanup so you can enjoy your new windows with no hassle.",
   },
   {
     question: "Are impact windows required by Florida building code?",
@@ -91,9 +91,9 @@ const faqs = [
       "Florida Building Code requires that all new construction and major renovations in the High Velocity Hurricane Zone (HVHZ), which includes Miami-Dade and Broward counties, use impact-rated windows or an approved alternative. Even outside the HVHZ, most South Florida municipalities require some form of hurricane protection on all glazed openings for new permits.",
   },
   {
-    question: "What brands of impact windows do you install?",
+    question: "What impact window brands are available?",
     answer:
-      "We are authorized dealers for the top impact window manufacturers including PGT, CGI, ES Windows, and Custom Window Systems (CWS). Each brand offers unique advantages in terms of design, performance, and warranty coverage. During your free consultation, we help you choose the best brand and product line for your home and budget.",
+      "We are not an authorized dealer for the top impact window manufacturers including PGT, CGI, ES Windows, and Custom Window Systems (CWS). Each brand offers unique advantages in terms of design, performance, and warranty coverage. During your free consultation, we help you choose the best brand and product line for your home and budget.",
   },
 ];
 
@@ -120,7 +120,7 @@ export default function ImpactWindowsPage() {
               <span className="gradient-text">Impact Windows</span> Installed from Hollywood
             </h1>
             <p className="text-lg text-gray-300 mb-8 max-w-xl leading-relaxed">
-              Impact windows are laminated glass in a tested frame — they stay in the opening after a debris hit so wind and water do not enter the house. We install PGT, CGI, ES Windows, and CWS from 3000 Stirling Rd, Hollywood, and pull the permit for Miami-Dade, Broward, and Palm Beach addresses.
+              Impact windows are laminated glass in a tested frame — they stay in the opening after a debris hit so wind and water do not enter the house. Licensed contractors install PGT, CGI, ES Windows, and CWS from 3000 Stirling Rd, Hollywood, and pull the permit for Miami-Dade, Broward, and Palm Beach addresses.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link
@@ -175,7 +175,7 @@ export default function ImpactWindowsPage() {
               Insurance credit is not automatic. Florida Statute §627.0629 requires carriers to offer wind-mitigation discounts. A licensed inspector documents openings on form OIR-B1-1802 (the April 1, 2026 revision is required for new inspections). Opening protection is all-or-nothing: one leftover unprotected window can zero the credit. The form is typically good for five years if the house is unchanged.
             </p>
             <p>
-              We are the dealer-installer at 3000 Stirling Rd, Hollywood — not PGT, CGI, ES, or CWS. Those factories make the units. We measure, permit, set the anchors on the approval, and leave the paperwork you need for the inspector and, later, the wind-mitigation inspector. See{" "}
+              We are a referral service at 3000 Stirling Rd, Hollywood — not the manufacturer and not the installer. PGT, CGI, ES, and CWS make the units. A licensed contractor measures, permits, sets the anchors on the approval, and leaves the paperwork you need for the inspector and, later, the wind-mitigation inspector. See{" "}
               <a href="/faq/how-much-do-impact-windows-cost-in-south-florida/">what impact windows cost</a>,{" "}
               <a href="/financing/">financing</a>, and{" "}
               <a href="/brands/pgt/">PGT</a> if you are still choosing a line.
@@ -227,7 +227,7 @@ export default function ImpactWindowsPage() {
               </p>
               <ul className="space-y-4">
                 {[
-                  "Authorized dealer for PGT, CGI, ES Windows, and CWS",
+                  "Products from PGT, CGI, ES Windows, and CWS",
                   "Licensed, insured, and Florida-certified contractor",
                   "Owner-led crews that measure, permit, and install",
                   "Full permit handling and building department inspections",
@@ -246,7 +246,7 @@ export default function ImpactWindowsPage() {
             <div className="bg-white/5 backdrop-blur-sm rounded-2xl p-10 border border-white/10">
               <h3 className="text-2xl font-bold text-white mb-6 font-display">Request Your Free Estimate</h3>
               <p className="text-gray-400 mb-8">
-                Get a detailed, no-obligation quote for impact windows tailored to your home. Our expert will visit, take measurements, and provide product recommendations on the spot.
+                Get a detailed, no-obligation quote for impact windows tailored to your home. A licensed contractor will visit, take measurements, and provide product recommendations.
               </p>
               <Link
                 href="/get-estimate/"
@@ -304,7 +304,7 @@ export default function ImpactWindowsPage() {
       {/* Service Areas */}
       <ServiceAreaLinks
         title="Impact Window Installation Across South Florida"
-        subtitle="We install impact windows throughout the tri-county area, from the Florida Keys to Jupiter."
+        subtitle="Licensed contractors install impact windows throughout the tri-county area, from the Florida Keys to Jupiter."
         counties={[
           { county: "Miami-Dade County", cities: ["Miami", "Miami Beach", "Coral Gables", "Hialeah", "Doral", "Aventura", "Homestead", "Key Biscayne", "Pinecrest", "Kendall"], href: "/areas/miami/" },
           { county: "Broward County", cities: ["Fort Lauderdale", "Hollywood", "Pembroke Pines", "Miramar", "Coral Springs", "Plantation", "Weston", "Davie", "Sunrise", "Pompano Beach"], href: "/areas/fort-lauderdale/" },

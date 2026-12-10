@@ -4,6 +4,7 @@ import { useRef, useState, useEffect } from "react";
 import { trackGenerateLead } from "@/lib/analytics";
 import { deliverLeadResult } from "@/lib/notifyLead";
 import Image from "next/image";
+import ReferralNotice from "@/components/ReferralNotice";
 
 /* ───────────────────── tiny SVG icons ───────────────────── */
 const CheckCircle = () => (
@@ -257,7 +258,7 @@ export default function LandingPage() {
               </h1>
 
               <p className="text-lg md:text-xl text-ocean-200 mb-8 max-w-xl leading-relaxed">
-                South Florida&apos;s top-rated impact window &amp; door installer. Hurricane-rated
+                We connect South Florida homeowners with a licensed impact-window contractor. Hurricane-rated
                 protection, expert installation, and financing available &mdash; get your{" "}
                 <strong className="text-white">free estimate today</strong>.
               </p>
@@ -267,8 +268,8 @@ export default function LandingPage() {
                 <div className="flex items-center gap-2 text-white/80 text-sm">
                   <Shield />
                   <div>
-                    <div className="font-bold text-white">Licensed &amp; Insured</div>
-                    <div className="text-ocean-300 text-xs">FL State License</div>
+                    <div className="font-bold text-white">Licensed &amp; insured contractors</div>
+                    <div className="text-ocean-300 text-xs">In your area</div>
                   </div>
                 </div>
                 <div className="flex items-center gap-2 text-white/80 text-sm">
@@ -403,7 +404,7 @@ export default function LandingPage() {
       <section className="bg-gray-50 border-b border-gray-200">
         <div className="max-w-5xl mx-auto px-4 py-10 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
           {[
-            { value: `${counter1.count.toLocaleString()}+`, label: "Projects Completed" },
+            { value: "Free", label: "Estimates" },
             { value: `${counter2.count}+`, label: "Years Experience" },
             { value: `${counter3.count}%`, label: "Customer Satisfaction" },
             { value: "A+", label: "BBB Rating" },
@@ -434,11 +435,11 @@ export default function LandingPage() {
           </h2>
           <p className="text-lg text-ocean-200 max-w-2xl mx-auto mb-8">
             Florida homeowners can receive grants up to $10,000 for hurricane-hardening improvements
-            including impact windows and doors. We handle all the paperwork for&nbsp;you.
+            including impact windows and doors. We can walk you through the grant application.
           </p>
           <div className="grid sm:grid-cols-3 gap-6 max-w-3xl mx-auto mb-10">
             {[
-              { step: "1", title: "Free Inspection", desc: "We assess your home and eligibility" },
+              { step: "1", title: "See If You May Qualify", desc: "We explain the program. A licensed contractor does any installation." },
               { step: "2", title: "We Handle Paperwork", desc: "Our team manages the application" },
               { step: "3", title: "Get Your Grant", desc: "Receive up to $10,000 back" },
             ].map((s) => (
@@ -557,10 +558,10 @@ export default function LandingPage() {
             {/* Connecting line */}
             <div className="hidden md:block absolute top-10 left-[12.5%] right-[12.5%] h-0.5 bg-gradient-to-r from-palm-300 via-ocean-300 to-palm-300" />
             {[
-              { step: "1", title: "Free Consultation", desc: "We visit your home, measure everything, and give you a free, no-pressure quote." },
+              { step: "1", title: "Free Consultation", desc: "A licensed contractor visits, measures, and gives you a written estimate." },
               { step: "2", title: "Custom Design", desc: "Choose your windows, frames, and finishes. We help with grant paperwork too." },
-              { step: "3", title: "Expert Install", desc: "Our licensed crew installs everything — clean, fast, and up to code." },
-              { step: "4", title: "Final Inspection", desc: "We handle the county inspection and make sure you're 100% satisfied." },
+              { step: "3", title: "Expert Install", desc: "A licensed contractor installs the products, cleans up, and follows the code." },
+              { step: "4", title: "Final Inspection", desc: "The licensed contractor schedules the county inspection." },
             ].map((s, i) => (
               <div key={i} className="text-center relative">
                 <div className="w-20 h-20 bg-gradient-to-br from-palm-500 to-ocean-600 rounded-full flex items-center justify-center text-white font-black text-2xl font-display mx-auto mb-4 shadow-lg relative z-10">
@@ -641,7 +642,7 @@ export default function LandingPage() {
       <section className="py-14 bg-white border-b border-gray-100">
         <div className="max-w-5xl mx-auto px-4 text-center">
           <p className="text-sm text-gray-400 uppercase tracking-wider font-semibold mb-6">
-            Trusted Brands We Install
+            Product lines you can ask about
           </p>
           <div className="flex flex-wrap items-center justify-center gap-10 md:gap-16 text-2xl font-black font-display text-gray-300">
             {["PGT", "CGI", "ES Windows", "Custom Window Systems"].map((b) => (
@@ -715,11 +716,11 @@ export default function LandingPage() {
 
               <div className="space-y-4 mb-8">
                 {[
-                  "Free in-home consultation & measurement",
+                  "Free introduction and in-home estimate",
                   "We handle My Safe Florida Home grant paperwork",
                   "0% financing available on approved credit",
-                  "Licensed, insured & locally owned",
-                  "Lifetime warranty on all installations",
+                  "Licensed & insured contractors",
+                  "Workmanship terms come from the installing contractor",
                 ].map((item) => (
                   <div key={item} className="flex items-start gap-3">
                     <CheckCircle />
@@ -858,8 +859,11 @@ export default function LandingPage() {
             </span>
           </div>
           <p className="text-ocean-400 text-sm mb-3">
-            Serving Broward County &amp; Palm Beach County &bull; Licensed &amp; Insured
+            Serving Broward County &amp; Palm Beach County &bull; Licensed &amp; insured contractors
           </p>
+          <div className="text-left max-w-3xl mx-auto mb-4">
+            <ReferralNotice />
+          </div>
           <a href="tel:+17546004876" className="text-palm-400 hover:text-palm-300 font-semibold transition-colors">
             (754) 600-4876
           </a>

@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Careers at Florida Impact Windows & Doors | Join Our Team in South Florida",
   description:
-    "Join the Florida Impact Windows & Doors team. We are hiring Project Managers, Installation Technicians, Sales Consultants, and more. Competitive pay, benefits, and growth opportunities in South Florida.",
+    "Join the Florida Impact Windows & Doors team. We are hiring project coordinators, sales consultants, and office coordinators. Competitive pay, benefits, and growth opportunities in South Florida.",
   alternates: { canonical: "https://floridaimpactwindowsdoors.com/careers/" },
 };
 
@@ -17,12 +17,12 @@ const cultureValues = [
   {
     title: "Respect & Teamwork",
     description:
-      "We treat each other, our customers, and their homes with respect. Our success depends on collaboration between our sales, operations, and installation teams working together seamlessly.",
+      "We treat each other, our customers, and their homes with respect. Our team introduces homeowners to the licensed contractors who do the installation.",
   },
   {
     title: "Growth & Learning",
     description:
-      "We invest in our people through ongoing training, manufacturer certifications, and clear career advancement pathways. Many of our current leaders started in entry-level roles and grew with the company.",
+      "We invest in our people through ongoing product training and clear career advancement pathways. Many of our current leaders started in entry-level roles and grew with the company.",
   },
   {
     title: "Community Roots",
@@ -37,21 +37,20 @@ const benefits = [
   "Paid time off and paid holidays",
   "401(k) retirement plan with company match",
   "Company vehicle for field positions",
-  "Ongoing training and manufacturer certifications",
+  "Ongoing product training",
   "Career growth opportunities in a growing company",
   "Supportive, family-oriented work culture",
-  "Tool allowance for installation positions",
   "Employee referral bonus program",
 ];
 
 const openPositions = [
   {
-    title: "Project Manager",
+    title: "Project Coordinator",
     department: "Operations",
     type: "Full-Time",
     location: "Doral, FL (Office + Field)",
     description:
-      "Manage multiple impact window and door installation projects from contract signing through final inspection. Oversee scheduling, permitting, material ordering, crew coordination, and customer communication. Ensure every project is delivered on time, on budget, and to Florida Impact Windows & Doors quality standards.",
+      "Help homeowners move from the first call to a written estimate with an independent, state-licensed contractor in their area. Coordinate scheduling and keep the homeowner updated. Florida Impact Windows & Doors does not pull permits or employ installation crews.",
     requirements: [
       "3+ years experience in construction project management",
       "Strong organizational and multitasking abilities",
@@ -62,33 +61,17 @@ const openPositions = [
     ],
   },
   {
-    title: "Installation Technician",
-    department: "Installation",
-    type: "Full-Time",
-    location: "South Florida (Field)",
-    description:
-      "Join our installation team as an impact window and door installation technician. You will work on residential and commercial projects across Miami-Dade, Broward, and Palm Beach County, installing products from PGT, CGI, ES Windows, and Custom Window Systems following manufacturer specifications and Florida Building Code requirements.",
-    requirements: [
-      "2+ years experience installing impact windows and doors",
-      "Familiarity with Florida Building Code installation requirements",
-      "Ability to read architectural drawings and specifications",
-      "Physical ability to lift 75+ pounds and work on ladders",
-      "Valid Florida driver license and reliable transportation",
-      "Factory training certifications preferred (PGT, CGI, etc.)",
-    ],
-  },
-  {
     title: "Sales Consultant",
     department: "Sales",
     type: "Full-Time",
     location: "South Florida (Field + Office)",
     description:
-      "Conduct in-home consultations with homeowners, assess their needs, take measurements, present product options, and prepare detailed proposals. Our sales approach is consultative and no-pressure, focused on helping customers find the right impact products for their needs and budget.",
+      "Talk with homeowners about impact windows and doors, explain product options, and schedule a licensed contractor in their area to measure and prepare the written estimate. The approach is consultative and no-pressure.",
     requirements: [
       "2+ years experience in home improvement or window/door sales",
       "Strong product knowledge of impact windows and the Florida market",
       "Excellent communication and presentation skills",
-      "Ability to take accurate field measurements",
+      "Comfort explaining product options without pressure",
       "Valid Florida driver license and professional appearance",
       "Base salary plus commission with uncapped earning potential",
     ],
@@ -99,7 +82,7 @@ const openPositions = [
     type: "Full-Time",
     location: "Doral, FL (Office)",
     description:
-      "Support the day-to-day operations of our Doral headquarters. Manage incoming calls and estimate requests, coordinate scheduling between customers and field teams, process permit applications, maintain project files, and provide administrative support to our sales and operations teams.",
+      "Support the Doral office. Manage incoming calls and estimate requests, schedule conversations between homeowners and the licensed contractors in their area, keep project files, and support the sales team. This role does not pull building permits.",
     requirements: [
       "2+ years experience in office administration or customer service",
       "Excellent phone manner and interpersonal skills",
@@ -130,7 +113,7 @@ export default function CareersPage() {
               Careers at <span className="gradient-text">Florida Impact Windows & Doors</span>
             </h1>
             <p className="text-lg text-gray-300 max-w-2xl leading-relaxed">
-              We are growing and looking for talented professionals who share our commitment to quality, integrity, and protecting South Florida homes. Explore our open positions and build your career with a team that values craftsmanship and customer satisfaction.
+              We are a marketing and referral service, and we are growing. Explore open roles if you want to help South Florida homeowners find a licensed contractor.
             </p>
           </div>
         </div>
@@ -166,10 +149,10 @@ export default function CareersPage() {
             <div>
               <span className="inline-block text-sm font-semibold text-palm-600 uppercase tracking-wider mb-3">Why Florida Impact Windows & Doors?</span>
               <h2 className="text-3xl font-bold font-display text-gray-900 mb-6">
-                Build Your Career with South Florida&apos;s Top Impact Window Company
+                Build Your Career Helping South Florida Homeowners
               </h2>
               <p className="text-gray-600 leading-relaxed mb-6">
-                Florida Impact Windows & Doors is a rapidly growing company with a reputation for quality and integrity. We invest in our people with competitive compensation, comprehensive benefits, and genuine opportunities for career advancement. Whether you are an experienced installer, a skilled salesperson, or an operations professional, we offer a supportive work environment where your contributions are valued.
+                Florida Impact Windows & Doors is a marketing and referral service. We introduce homeowners to independent, state-licensed contractors who measure, permit, and install. We invest in our people with competitive compensation, comprehensive benefits, and room to grow. Whether you like talking with homeowners or keeping the office moving, there is a place to contribute.
               </p>
               <p className="text-gray-600 leading-relaxed">
                 Many of our current managers and team leads started in entry-level positions and advanced through demonstrated skill and dedication. When you grow, we grow.

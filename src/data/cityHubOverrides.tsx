@@ -37,7 +37,7 @@ export const fortLauderdale: CityPageOverride = {
   heroIntro: (
     <>
       Fort Lauderdale is a service city, not our headquarters. Florida Impact Windows & Doors is based at
-      3000 Stirling Rd in Hollywood. We install impact windows and doors on Las Olas Isles, Victoria Park,
+      3000 Stirling Rd in Hollywood. Licensed contractors install impact windows and doors on Las Olas Isles, Victoria Park,
       Rio Vista, Coral Ridge, and the beach high-rises — all inside Broward&apos;s High-Velocity Hurricane
       Zone, so the glass needs a current Miami-Dade NOA and a City of Fort Lauderdale permit.
     </>
@@ -64,7 +64,7 @@ export const fortLauderdale: CityPageOverride = {
       <p>
         Opening protection for insurance is all-or-nothing on the{" "}
         <InlineLink href="/faq/do-impact-windows-lower-insurance-in-florida/">OIR-B1-1802</InlineLink>{" "}
-        form. One leftover jalousie on a garage can kill the credit. We pull the City of Fort Lauderdale
+        form. One leftover jalousie on a garage can kill the credit. The licensed contractor pulls the City of Fort Lauderdale
         permit and install to the NOA.{" "}
         <InlineLink href="/get-estimate/">Get a Fort Lauderdale estimate</InlineLink> — (754) 600-4876.
       </p>
@@ -85,17 +85,17 @@ export const fortLauderdale: CityPageOverride = {
     {
       question: "Is Florida Impact Windows & Doors based in Fort Lauderdale?",
       answer:
-        "No. The shop and office is at 3000 Stirling Rd, Hollywood, FL 33021. Fort Lauderdale is a core Broward service city — we pull City of Fort Lauderdale permits and install there regularly. Call (754) 600-4876.",
+        "No. The shop and office is at 3000 Stirling Rd, Hollywood, FL 33021. Fort Lauderdale is a core Broward service city — the licensed contractor pulls City of Fort Lauderdale permits and installs there regularly. Call (754) 600-4876.",
     },
     {
       question: "Does Fort Lauderdale require Miami-Dade NOA impact windows?",
       answer:
-        "Fort Lauderdale is in Broward HVHZ, so replacement impact windows and doors generally need HVHZ-approved assemblies. In practice that is a current Miami-Dade NOA that matches the model, glass, and anchors. We pull the city permit and keep the approval with the job.",
+        "Fort Lauderdale is in Broward HVHZ, so replacement impact windows and doors generally need HVHZ-approved assemblies. In practice that is a current Miami-Dade NOA that matches the model, glass, and anchors. The licensed contractor pulls the city permit and keep the approval with the job.",
     },
     {
       question: "Do you install impact windows in Las Olas and the beach high-rises?",
       answer:
-        "Yes. We install throughout Fort Lauderdale, including Las Olas Isles, Victoria Park, Rio Vista, Coral Ridge, Harbor Beach, and beach condominiums. High-rise and association jobs add board approval and often a heavier slider spec; the wind zone is still Broward HVHZ.",
+        "Yes. Licensed contractors install throughout Fort Lauderdale, including Las Olas Isles, Victoria Park, Rio Vista, Coral Ridge, Harbor Beach, and beach condominiums. High-rise and association jobs add board approval and often a heavier slider spec; the wind zone is still Broward HVHZ.",
     },
   ],
 };
@@ -162,12 +162,12 @@ export const miami: CityPageOverride = {
     {
       question: "Do you pull Miami-Dade permits from Hollywood?",
       answer:
-        "Yes. Florida Impact Windows & Doors is based at 3000 Stirling Rd, Hollywood, FL 33021, and Miami is a regular service city. We prepare the NOA packet and pull the permit for the address. Call (754) 600-4876.",
+        "Yes. Florida Impact Windows & Doors is based at 3000 Stirling Rd, Hollywood, FL 33021, and Miami is a regular service city. A licensed contractor prepares the NOA packet and pulls the permit for the address. Call (754) 600-4876.",
     },
     {
-      question: "Which Miami neighborhoods do you install in?",
+      question: "Which Miami neighborhoods can a licensed contractor install in?",
       answer:
-        "We install throughout Miami, including Brickell, Coconut Grove, Little Havana, Coral Way, Wynwood, Edgewater, and Allapattah. High-rise associations add board rules; older neighborhoods add out-of-square openings. The code path is still Miami-Dade HVHZ.",
+        "Licensed contractors install throughout Miami, including Brickell, Coconut Grove, Little Havana, Coral Way, Wynwood, Edgewater, and Allapattah. High-rise associations add board rules; older neighborhoods add out-of-square openings. The code path is still Miami-Dade HVHZ.",
     },
   ],
 };
@@ -185,7 +185,7 @@ export const weston: CityPageOverride = {
     <>
       Weston sits on the western edge of Broward with open Everglades fetch. That is why Wilma tore
       roofs and sent tile through glass here in 2005. It is still HVHZ — Miami-Dade NOA products and a
-      City of Weston permit — but it is not a beach-salt job. We install from Hollywood.
+      City of Weston permit — but it is not a beach-salt job. Licensed contractors install from Hollywood.
     </>
   ),
   countyBadge: "Weston · Broward HVHZ",
@@ -236,7 +236,7 @@ export const weston: CityPageOverride = {
     {
       question: "PGT or ES Windows for a typical Weston two-story?",
       answer:
-        "PGT WinGuard is the usual whole-house spec. ES Windows is the usual value spec when every opening needs to be covered. We install both from Hollywood and will price them on the same opening list.",
+        "PGT WinGuard is the usual whole-house spec. ES Windows is the usual value spec when every opening needs to be covered. Licensed contractors install both from Hollywood and will price them on the same opening list.",
     },
   ],
 };
@@ -254,7 +254,7 @@ export const pembrokePines: CityPageOverride = {
     <>
       Pembroke Pines is Broward HVHZ: Chapel Trail, Silver Lakes, Pembroke Falls, and Century Village.
       Many houses already have shutters from the 1990s–2000s build cycle. Owners shopping impact glass
-      are usually done climbing a two-story gable before every cone. We install from Hollywood and pull
+      are usually done climbing a two-story gable before every cone. Licensed contractors install from Hollywood and pull
       the City of Pembroke Pines permit.
     </>
   ),
@@ -365,7 +365,7 @@ export const coralSprings: CityPageOverride = {
     {
       question: "Do you pull City of Coral Springs permits?",
       answer:
-        "Yes. Florida Impact Windows & Doors pulls the City of Coral Springs / Broward permit and installs to the NOA from our Hollywood shop. Call (754) 600-4876.",
+        "Yes. The licensed contractor pulls the City of Coral Springs / Broward permit and installs to the NOA from our Hollywood shop. Call (754) 600-4876.",
     },
   ],
 };
@@ -382,7 +382,7 @@ export const plantation: CityPageOverride = {
   heroIntro: (
     <>
       Plantation is mid-Broward HVHZ: Jacaranda oaks, Plantation Acres acreage, and Central Park
-      streets. Wilma dropped trees through glass here. We install from Hollywood and pull the City of
+      streets. Wilma dropped trees through glass here. Licensed contractors install from Hollywood and pull the City of
       Plantation permit — not a Fort Lauderdale HQ story.
     </>
   ),
@@ -439,7 +439,7 @@ export const davie: CityPageOverride = {
   heroIntro: (
     <>
       Davie mixes horse-country acreage with HOA subdivisions west of University. It is still Broward
-      HVHZ. Open lots saw Wilma and Irma debris that suburban streets did not. We pull the Town of
+      HVHZ. Open lots saw Wilma and Irma debris that suburban streets did not. The licensed contractor pulls the Town of
       Davie permit from the Hollywood shop.
     </>
   ),
@@ -474,7 +474,7 @@ export const davie: CityPageOverride = {
     {
       question: "Do you install impact windows on Davie horse properties?",
       answer:
-        "Yes. Larger ranch openings and custom shapes are a regular Davie conversation. We measure those openings instead of copying a subdivision price list. Call (754) 600-4876.",
+        "Yes. Larger ranch openings and custom shapes are a regular Davie conversation. A licensed contractor measures those openings instead of copying a subdivision price list. Call (754) 600-4876.",
     },
     {
       question: "Davie vs Weston — same code?",
@@ -497,7 +497,7 @@ export const aventura: CityPageOverride = {
     <>
       Aventura is Miami-Dade HVHZ and mostly towers: Turnberry, Williams Island, Mystic Pointe, plus
       Aventura Lakes low-rises. Irma showed what aging 1980s–90s glass does on Biscayne Boulevard.
-      We install from Hollywood. The bottleneck is usually the association, not the wind zone label.
+      Licensed contractors install from Hollywood. The bottleneck is usually the association, not the wind zone label.
     </>
   ),
   countyBadge: "Aventura · Miami-Dade HVHZ",
@@ -596,7 +596,7 @@ export const delrayBeach: CityPageOverride = {
     {
       question: "Will Delray accept an FL# instead of a Miami-Dade NOA?",
       answer:
-        "Often yes. The City of Delray Beach still decides what goes on the permit for your address and product. We pull the permit and submit the approval that matches the unit — we do not copy a Broward NOA packet by default.",
+        "Often yes. The City of Delray Beach still decides what goes on the permit for your address and product. The licensed contractor pulls the permit and submit the approval that matches the unit — we do not copy a Broward NOA packet by default.",
     },
     {
       question: "Do you install downtown and in High Point?",
@@ -619,7 +619,7 @@ export const westPalmBeach: CityPageOverride = {
     <>
       West Palm Beach is the Palm Beach County seat and it is not in the High-Velocity Hurricane
       Zone. El Cid and Flamingo Park still need permits and approved glass — often an FL#. Downtown
-      towers and Northwood are different openings. We install from Hollywood.
+      towers and Northwood are different openings. Licensed contractors install from Hollywood.
     </>
   ),
   countyBadge: "West Palm Beach · Palm Beach · not HVHZ",

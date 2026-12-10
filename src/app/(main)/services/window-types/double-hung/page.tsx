@@ -338,7 +338,7 @@ export default function DoubleHungPage() {
       <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 text-center">
           <p className="text-gray-600">
-            Florida Impact Windows & Doors installs double hung impact windows throughout{" "}
+            Licensed contractors install double hung impact windows throughout{" "}
             <span className="font-semibold text-gray-900">Miami-Dade County</span>,{" "}
             <span className="font-semibold text-gray-900">Broward County</span>, and{" "}
             <span className="font-semibold text-gray-900">Palm Beach County</span>.

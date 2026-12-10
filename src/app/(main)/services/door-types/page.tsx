@@ -82,7 +82,7 @@ export default function DoorTypesPage() {
               Homes
             </h1>
             <p className="text-lg text-gray-300 mb-8 max-w-2xl leading-relaxed">
-              Sliding glass doors are the opening most South Florida houses leave unprotected. Entry, French, garage, and storm doors count on the same wind-mitigation form. We install the type that fits the opening — from Hollywood.
+              Sliding glass doors are the opening most South Florida houses leave unprotected. Entry, French, garage, and storm doors count on the same wind-mitigation form. Licensed contractors install the type that fits the opening — from Hollywood.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link
@@ -170,7 +170,7 @@ export default function DoorTypesPage() {
                 Hurricane Protection Meets Everyday Performance
               </h2>
               <p className="text-gray-600 leading-relaxed mb-6">
-                Every impact door we install is engineered with laminated glass and reinforced frames that meet or exceed Florida Building Code and Miami-Dade County requirements. But the benefits extend far beyond hurricane season.
+                Every impact door licensed contractors install is engineered with laminated glass and reinforced frames that meet or exceed Florida Building Code and Miami-Dade County requirements. But the benefits extend far beyond hurricane season.
               </p>
               <p className="text-gray-600 leading-relaxed mb-8">
                 Impact doors reduce outside noise by up to 60%, block 99% of UV rays, improve energy efficiency, and provide 24/7 security against break-ins. Combined with beautiful aesthetics, they are the smartest upgrade for any South Florida home.
@@ -222,7 +222,7 @@ export default function DoorTypesPage() {
             Serving All of South Florida
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto mb-12">
-            We install impact doors throughout Miami-Dade, Broward, and Palm Beach County. From Miami Beach to Boca Raton, our certified installers deliver expert service to every community.
+            Licensed contractors install impact doors throughout Miami-Dade, Broward, and Palm Beach County. From Miami Beach to Boca Raton, a licensed contractor does the installation in each of those communities.
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             {["Miami", "Fort Lauderdale", "West Palm Beach", "Boca Raton", "Coral Gables", "Hollywood", "Pembroke Pines", "Aventura", "Doral", "Weston", "Jupiter", "Delray Beach"].map((city) => (

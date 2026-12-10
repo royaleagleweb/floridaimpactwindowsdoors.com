@@ -44,7 +44,7 @@ const benefits = [
   {
     title: "Hurricane Rated",
     description:
-      "Every single hung impact window we install is tested and certified to withstand Category 5 hurricane winds and large missile impact per Miami-Dade protocols.",
+      "Every single hung impact window licensed contractors install is tested and certified to withstand Category 5 hurricane winds and large missile impact per Miami-Dade protocols.",
   },
   {
     title: "Noise Reduction",
@@ -338,7 +338,7 @@ export default function SingleHungPage() {
       <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 text-center">
           <p className="text-gray-600">
-            Florida Impact Windows & Doors installs single hung impact windows throughout{" "}
+            Licensed contractors install single hung impact windows throughout{" "}
             <span className="font-semibold text-gray-900">Miami-Dade County</span>,{" "}
             <span className="font-semibold text-gray-900">Broward County</span>, and{" "}
             <span className="font-semibold text-gray-900">Palm Beach County</span>.
@@ -358,7 +358,7 @@ export default function SingleHungPage() {
             Ready for Single Hung Impact Windows?
           </h2>
           <p className="text-lg text-gray-300 mb-8 max-w-2xl mx-auto">
-            Get a free in-home estimate for single hung impact windows. Our experts will measure, recommend, and provide a competitive quote tailored to your South Florida home.
+            Get a free in-home estimate for single hung impact windows. A licensed contractor will measure, recommend, and provide a written estimate tailored to your South Florida home.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link

@@ -38,9 +38,9 @@ function InlineLink({ href, children }: { href: string; children: ReactNode }) {
 }
 
 const hollywood: CityPageOverride = {
-  title: "Impact Windows in Hollywood, FL | Stirling Rd Installer",
+  title: "Impact Windows in Hollywood, FL | Stirling Rd Office",
   description:
-    "Florida Impact Windows & Doors installs impact windows in Hollywood, FL from our shop at 3000 Stirling Rd. Broward HVHZ / Miami-Dade NOA products, permits pulled, free estimates. Call (754) 600-4876.",
+    "Licensed contractors install impact windows in Hollywood, FL from our shop at 3000 Stirling Rd. Broward HVHZ / Miami-Dade NOA products, permits pulled, free estimates. Call (754) 600-4876.",
   h1: (
     <>
       Impact Windows in <span className="gradient-text">Hollywood</span>, FL — Installed from Stirling Road
@@ -48,7 +48,7 @@ const hollywood: CityPageOverride = {
   ),
   heroIntro: (
     <>
-      Hollywood is our home base. Florida Impact Windows & Doors measures, permits, and installs impact windows
+      Hollywood is our home base. A licensed contractor in your area measures, permits, and installs impact windows
       and doors from our shop and office at 3000 Stirling Rd, Hollywood, FL 33021 — not a remote call center.
       Beach condos along the Broadwalk, 1920s homes in Hollywood Lakes, and CBS ranches in Hollywood Hills all
       sit in Broward&apos;s High-Velocity Hurricane Zone, so the glass we set has to carry a current Miami-Dade
@@ -56,12 +56,12 @@ const hollywood: CityPageOverride = {
     </>
   ),
   countyBadge: "Hollywood HQ · Broward HVHZ",
-  uniqueHeading: "A Hollywood installer, not a brand catalog with the city name swapped in",
+  uniqueHeading: "A Hollywood office, not a brand catalog with the city name swapped in",
   uniqueBody: (
     <>
       <p>
         Most &quot;impact windows Hollywood&quot; pages could be Fort Lauderdale with a find-replace. This one
-        should not. We stage product and dispatch crews from 3000 Stirling Road — just west of I-95, a short
+        should not. The office is at 3000 Stirling Road — just west of I-95, a short
         run to Hollywood Beach, Hollywood Lakes, Emerald Hills, Oakridge, and the 33021 neighborhoods around
         the shop. If you want to walk a{" "}
         <InlineLink href="/brands/pgt/">PGT WinGuard</InlineLink> sample or compare an{" "}
@@ -74,7 +74,7 @@ const hollywood: CityPageOverride = {
         and raise design pressure on Broadwalk condos and low-rise buildings along A1A. West toward Hollywood
         Hills and Emerald Hills, the threat is less salt and more neighbor debris — roof tile, oaks, and the
         same Wilma-style missiles that punched inland glass in 2005. The permit path is the same either way:
-        City of Hollywood / Broward HVHZ. We pull the permit, match anchors to the NOA, and meet the inspector.
+        City of Hollywood / Broward HVHZ. The licensed contractor pulls the permit, match anchors to the NOA, and meet the inspector.
       </p>
       <p>
         Airport-adjacent streets (FLL sits on Hollywood&apos;s north edge) are why a lot of 33021 and 33019
@@ -100,7 +100,7 @@ const hollywood: CityPageOverride = {
         CGI is the conversation when a beach condo or a wide water-view slider needs a heavier coastal
         assembly. ES Windows is the conversation when you want every opening protected without stretching
         the budget, and you can wait for a South Florida-made aluminum line. We also install CWS when the
-        opening calls for it. We are the dealer-installer — PGT, CGI, and ES manufacture; we measure, permit,
+        opening calls for it. We are a referral service, not the manufacturer and not the installer — PGT, CGI, and ES manufacture; a licensed contractor in your area measures, permits,
         and set the units.
       </p>
       <p>
@@ -131,22 +131,22 @@ const hollywood: CityPageOverride = {
     {
       question: "Where is Florida Impact Windows & Doors in Hollywood?",
       answer:
-        "Our shop and office is at 3000 Stirling Rd, Hollywood, FL 33021. Hollywood is the home base — estimates, product staging, and installation crews run from this address, not from a virtual storefront. Call (754) 600-4876.",
+        "Our shop and office is at 3000 Stirling Rd, Hollywood, FL 33021. Hollywood is the office — not a virtual storefront. Measuring, permitting, and installation are done by a licensed contractor in your area. Call (754) 600-4876.",
     },
     {
       question: "Are impact windows in Hollywood required to be Miami-Dade NOA products?",
       answer:
-        "Hollywood is in Broward County’s High-Velocity Hurricane Zone, so replacement impact windows and doors generally need HVHZ-approved assemblies. In practice that means a current Miami-Dade NOA that matches the model, glass, and anchor schedule the inspector will see. We pull the City of Hollywood permit and keep the approval documents with the job.",
+        "Hollywood is in Broward County’s High-Velocity Hurricane Zone, so replacement impact windows and doors generally need HVHZ-approved assemblies. In practice that means a current Miami-Dade NOA that matches the model, glass, and anchor schedule the inspector will see. The licensed contractor pulls the City of Hollywood permit and keep the approval documents with the job.",
     },
     {
       question: "Which impact window brand fits Hollywood Beach vs Hollywood Hills?",
       answer:
-        "Beach and A1A condos often need higher design-pressure, corrosion-resistant assemblies — CGI Sentinel is a common conversation for large sliders and salt exposure. Typical Hollywood Hills and Emerald Hills houses usually land on PGT WinGuard for a whole-house mix of single-hungs and sliders. ES Windows is the value path when you want every opening protected on a tighter budget. We install all three from Stirling Road and will not push a coastal series on an inland ranch just because it costs more.",
+        "Beach and A1A condos often need higher design-pressure, corrosion-resistant assemblies — CGI Sentinel is a common conversation for large sliders and salt exposure. Typical Hollywood Hills and Emerald Hills houses usually land on PGT WinGuard for a whole-house mix of single-hungs and sliders. ES Windows is the value path when you want every opening protected on a tighter budget. Licensed contractors install all three from Stirling Road and will not push a coastal series on an inland ranch just because it costs more.",
     },
     {
       question: "Do you pull the permit for Hollywood impact window replacement?",
       answer:
-        "Yes. Florida Impact Windows & Doors pulls the City of Hollywood / Broward permit, schedules inspection, and installs to the product approval. Unpermitted glass is a problem at resale and on a wind-mitigation form. Permits are part of the job, not a homeowner homework assignment.",
+        "Yes. The licensed contractor pulls the City of Hollywood / Broward permit, schedules inspection, and installs to the product approval. Unpermitted glass is a problem at resale and on a wind-mitigation form. Permits are part of the job, not a homeowner homework assignment.",
     },
     {
       question: "How do I get a free impact window estimate in Hollywood?",
@@ -183,7 +183,7 @@ const bocaRaton: CityPageOverride = {
         approval that matches the opening and the Florida Building Code wind-borne debris rules for this
         municipality — often an FL# — rather than requiring a Miami-Dade NOA on every unit the way Broward
         typically does. If someone quotes you &quot;HVHZ-only&quot; glass for a West Boca CBS house without
-        explaining the difference, they are recycling a Broward script. We pull the City of Boca Raton
+        explaining the difference, they are recycling a Broward script. The licensed contractor pulls the City of Boca Raton
         permit and submit the approval the building department actually wants.
       </p>
       <p>
@@ -241,7 +241,7 @@ const bocaRaton: CityPageOverride = {
     {
       question: "Will Boca Raton accept an FL# instead of a Miami-Dade NOA?",
       answer:
-        "Often yes. Palm Beach municipalities commonly accept current Florida Product Approvals that meet local wind-borne debris rules. The City of Boca Raton still decides what goes on the permit for your address, elevation, and product. We pull the permit and submit the approval that matches the unit we will install — we do not assume a Broward NOA package is required, or that any FL# will pass without checking the model.",
+        "Often yes. Palm Beach municipalities commonly accept current Florida Product Approvals that meet local wind-borne debris rules. The City of Boca Raton still decides what goes on the permit for your address, elevation, and product. The licensed contractor pulls the permit and submit the approval that matches the unit we will install — we do not assume a Broward NOA package is required, or that any FL# will pass without checking the model.",
     },
     {
       question: "Do Boca country clubs and HOAs approve impact windows?",
@@ -256,7 +256,7 @@ const bocaRaton: CityPageOverride = {
     {
       question: "Do you install impact windows in Boca Raton from the Hollywood shop?",
       answer:
-        "Yes. Florida Impact Windows & Doors is based at 3000 Stirling Rd, Hollywood, FL 33021, and Boca Raton is a regular Palm Beach service city. We handle City of Boca Raton permitting, not a Broward form with the city name changed. Call (754) 600-4876 for a free estimate.",
+        "Yes. Florida Impact Windows & Doors is based at 3000 Stirling Rd, Hollywood, FL 33021, and Boca Raton is a regular Palm Beach service city. A licensed contractor handles City of Boca Raton permitting, not a Broward form with the city name changed. Call (754) 600-4876 for a free estimate.",
     },
   ],
 };
@@ -275,7 +275,7 @@ const miramar: CityPageOverride = {
       Miramar homeowners searching for hurricane windows are usually not shopping a beach condo. They are
       in Sunset Lakes, Riviera Isles, Vizcaya, or west toward the Everglades, looking at two-story CBS homes
       that already &quot;meet code&quot; with shutters — and they want glass that is on the house every day
-      of hurricane season. Miramar is Broward HVHZ. We install PGT, CGI, and ES Windows from our Hollywood
+      of hurricane season. Miramar is Broward HVHZ. Licensed contractors install PGT, CGI, and ES Windows from our Hollywood
       shop and pull the City of Miramar permit.
     </>
   ),
@@ -327,7 +327,7 @@ const miramar: CityPageOverride = {
     <>
       Miramar is in Broward County&apos;s High-Velocity Hurricane Zone, same band as Hollywood — not the
       Palm Beach wind-borne debris path used in Boca Raton. Impact window replacement here needs
-      HVHZ-approved assemblies (typically a current Miami-Dade NOA) and a City of Miramar permit. We pull
+      HVHZ-approved assemblies (typically a current Miami-Dade NOA) and a City of Miramar permit. The licensed contractor pulls
       that permit and install to the approval. Shutters already on the house can be a legal starting
       point; they are not a reason to skip the permit when you switch those openings to impact glass.
     </>
@@ -347,19 +347,19 @@ const miramar: CityPageOverride = {
         "Yes. Miramar is in Broward County’s High-Velocity Hurricane Zone. Replacement impact windows and doors generally need HVHZ-approved products — typically a current Miami-Dade NOA — and a City of Miramar permit. That is the same zone family as Hollywood, and a different permit story than Boca Raton in Palm Beach County.",
     },
     {
-      question: "Which Miramar neighborhoods do you install hurricane windows in?",
+      question: "Which Miramar neighborhoods can a licensed contractor install hurricane windows in?",
       answer:
-        "We install throughout Miramar, including Sunset Lakes, Sunset Falls, Riviera Isles, Vizcaya, Island Reserve, Miramar Park, the Town Center area, and the Miramar Parkway corridor. West Miramar openings are specified for Everglades fetch and neighbor-tile debris, not for ocean salt. Town Center mixed-use openings are a commercial conversation.",
+        "Licensed contractors install throughout Miramar, including Sunset Lakes, Sunset Falls, Riviera Isles, Vizcaya, Island Reserve, Miramar Park, the Town Center area, and the Miramar Parkway corridor. West Miramar openings are specified for Everglades fetch and neighbor-tile debris, not for ocean salt. Town Center mixed-use openings are a commercial conversation.",
     },
     {
       question: "PGT or ES Windows for a typical Miramar two-story home?",
       answer:
-        "PGT WinGuard is the usual whole-house specification when you want vinyl or aluminum from a large Florida catalog and familiar Broward inspections. ES Windows is the usual specification when lead time and covering every opening on a budget matter more than a broader options list. CGI enters when a lanai slider or tall unit needs a higher design pressure. We install all three and will price them on the same opening list.",
+        "PGT WinGuard is the usual whole-house specification when you want vinyl or aluminum from a large Florida catalog and familiar Broward inspections. ES Windows is the usual specification when lead time and covering every opening on a budget matter more than a broader options list. CGI enters when a lanai slider or tall unit needs a higher design pressure. Licensed contractors install all three and will price them on the same opening list.",
     },
     {
       question: "Do you pull City of Miramar permits for impact windows?",
       answer:
-        "Yes. Florida Impact Windows & Doors pulls the City of Miramar / Broward permit, meets the inspector, and installs to the NOA. The company is based at 3000 Stirling Rd, Hollywood, FL 33021 — close enough that Miramar is a core service city. Call (754) 600-4876 for a free estimate.",
+        "Yes. The licensed contractor pulls the City of Miramar / Broward permit, meets the inspector, and installs to the NOA. The company is based at 3000 Stirling Rd, Hollywood, FL 33021 — close enough that Miramar is a core service city. Call (754) 600-4876 for a free estimate.",
     },
   ],
 };
@@ -395,7 +395,7 @@ const daniaBeach: CityPageOverride = {
       <p>
         Because the city is Broward, the permit path is the HVHZ path: a current Miami-Dade Notice of
         Acceptance that matches the opening, and a City of Dania Beach permit. A Florida Product Approval
-        that a Palm Beach city might accept is not the packet we copy onto a Dania Beach job. We pull
+        that a Palm Beach city might accept is not the packet we copy onto a Dania Beach job. The licensed contractor pulls
         the permit from the Hollywood shop on Stirling Road, a short drive south.
       </p>
       <p>
@@ -442,7 +442,7 @@ const daniaBeach: CityPageOverride = {
     {
       question: "Do you install impact doors in Dania Beach, or only windows?",
       answer:
-        "Both. Entry doors and sliding glass doors are openings on the same Broward permit. A window-only scope leaves the largest opening on many of these houses unprotected. We measure windows and doors from our shop at 3000 Stirling Rd, Hollywood, and pull the Dania Beach permit.",
+        "Both. Entry doors and sliding glass doors are openings on the same Broward permit. A window-only scope leaves the largest opening on many of these houses unprotected. A licensed contractor measures windows and doors. The office is at 3000 Stirling Rd, Hollywood, and that contractor pulls the Dania Beach permit.",
     },
   ],
 };
@@ -491,7 +491,7 @@ const tequesta: CityPageOverride = {
         <InlineLink href="/areas/juno-beach/">Juno Beach</InlineLink> are farther south. For the
         difference between this county and Broward, read{" "}
         <InlineLink href="/blog/impact-window-cost-palm-beach-county/">Palm Beach County cost notes</InlineLink>.
-        We measure Tequesta from the Hollywood shop and pull the local permit.
+        A licensed contractor measures Tequesta from the Hollywood shop and pull the local permit.
       </p>
     </>
   ),
@@ -525,7 +525,7 @@ const tequesta: CityPageOverride = {
     {
       question: "How is a Tequesta permit different from a Hollywood permit?",
       answer:
-        "Hollywood is Broward HVHZ and typically needs a Miami-Dade NOA. Tequesta is Palm Beach County, and an FL# is often enough if it matches the opening. We pull the Village of Tequesta permit either way. The shop is at 3000 Stirling Rd, Hollywood.",
+        "Hollywood is Broward HVHZ and typically needs a Miami-Dade NOA. Tequesta is Palm Beach County, and an FL# is often enough if it matches the opening. The licensed contractor pulls the Village of Tequesta permit either way. The shop is at 3000 Stirling Rd, Hollywood.",
     },
   ],
 };
@@ -573,7 +573,7 @@ const miamiLakes: CityPageOverride = {
         <InlineLink href="/areas/doral/">Doral</InlineLink>. For how Miami-Dade quotes differ from
         Broward, see{" "}
         <InlineLink href="/blog/impact-window-cost-miami-dade-county/">Miami-Dade cost notes</InlineLink>.
-        We measure Miami Lakes from 3000 Stirling Rd in Hollywood.
+        A licensed contractor measures Miami Lakes from 3000 Stirling Rd in Hollywood.
       </p>
     </>
   ),
@@ -582,7 +582,7 @@ const miamiLakes: CityPageOverride = {
       Miami Lakes is in Miami-Dade County&apos;s High-Velocity Hurricane Zone, the same zone as the rest
       of the county and Broward. It is not on the Palm Beach path, where a Florida Product Approval is
       often accepted. Impact windows and doors here generally need a current Miami-Dade NOA and a Town
-      of Miami Lakes permit. We pull that permit and install to the approval.
+      of Miami Lakes permit. The licensed contractor pulls that permit and installs to the approval.
     </>
   ),
   hurricaneZone: "HVHZ (Miami-Dade)",
@@ -607,7 +607,7 @@ const miamiLakes: CityPageOverride = {
     {
       question: "Which nearby cities use the same permit rules?",
       answer:
-        "Hialeah, Hialeah Gardens, Miami Gardens, and Doral are also Miami-Dade HVHZ. Each city still has its own building department. We pull the Town of Miami Lakes permit for a Miami Lakes address, not a generic county form with the city name changed.",
+        "Hialeah, Hialeah Gardens, Miami Gardens, and Doral are also Miami-Dade HVHZ. Each city still has its own building department. The licensed contractor pulls the Town of Miami Lakes permit for a Miami Lakes address, not a generic county form with the city name changed.",
     },
   ],
 };
@@ -689,7 +689,7 @@ const loxahatchee: CityPageOverride = {
     {
       question: "Who permits impact windows in Loxahatchee?",
       answer:
-        "Unincorporated Palm Beach County addresses go through the county. The Town of Loxahatchee Groves permits inside the town. We identify which one applies before the application goes in. Crews are based at 3000 Stirling Rd, Hollywood.",
+        "Unincorporated Palm Beach County addresses go through the county. The Town of Loxahatchee Groves permits inside the town. The licensed contractor identifies which one applies before the application goes in. The office is at 3000 Stirling Rd, Hollywood.",
     },
   ],
 };
@@ -736,7 +736,7 @@ const cooperCity: CityPageOverride = {
         <InlineLink href="/areas/pembroke-pines/">Pembroke Pines</InlineLink>, and{" "}
         <InlineLink href="/areas/hollywood/">impact windows in Hollywood</InlineLink>. The garage still
         counts as an opening if the goal is the whole house — see{" "}
-        <InlineLink href="/services/door-types/garage/">impact garage doors</InlineLink>. We measure
+        <InlineLink href="/services/door-types/garage/">impact garage doors</InlineLink>. A licensed contractor measures
         Cooper City from the Stirling Road shop.
       </p>
     </>

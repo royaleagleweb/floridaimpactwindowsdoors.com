@@ -6,7 +6,7 @@ import { faqPageJsonLd } from "@/lib/faqSchema";
 export const metadata: Metadata = {
   title: "ES Windows Impact Windows South Florida | Local Dealer-Installer",
   description:
-    "Florida Impact Windows & Doors installs ES Windows impact windows in South Florida. South Florida-made aluminum, shorter lead times, HVHZ NOA. Dealer-installer — not the factory. Free estimates. (754) 600-4876.",
+    "Licensed contractors install ES Windows impact windows in South Florida. South Florida-made aluminum, shorter lead times, HVHZ NOA. Referral service — not the factory. Free estimates. (754) 600-4876.",
   alternates: { canonical: "https://floridaimpactwindowsdoors.com/brands/es-windows/" },
 };
 
@@ -14,7 +14,7 @@ const esFaqs = [
   {
     question: "Is ES Windows a cheaper version of PGT, or a different plant?",
     answer:
-      "Different plant. ES Windows is a South Florida manufacturer. PGT builds in Venice. We install both. ES is the conversation when you want code-legal impact glass on every opening without paying for a broader catalog you will not use. It is not a downgrade of laminated glass or a skip on Miami-Dade NOA — it is a tighter options list and a local production story.",
+      "Different plant. ES Windows is a South Florida manufacturer. PGT builds in Venice. Licensed contractors install both. ES is the conversation when you want code-legal impact glass on every opening without paying for a broader catalog you will not use. It is not a downgrade of laminated glass or a skip on Miami-Dade NOA — it is a tighter options list and a local production story.",
   },
   {
     question: "When is ES the wrong brand for my house?",
@@ -24,7 +24,7 @@ const esFaqs = [
   {
     question: "Does ES Windows meet Broward HVHZ / Miami-Dade NOA?",
     answer:
-      "ES impact products we install carry Miami-Dade Notices of Acceptance and Florida Product Approvals. Approval is by the exact model on the permit. Hollywood and Miramar (Broward HVHZ) typically need that NOA path. Boca Raton (Palm Beach) often accepts an FL# — we submit what the city asks for, not a copied Broward packet.",
+      "ES impact products licensed contractors install carry Miami-Dade Notices of Acceptance and Florida Product Approvals. Approval is by the exact model on the permit. Hollywood and Miramar (Broward HVHZ) typically need that NOA path. Boca Raton (Palm Beach) often accepts an FL# — we submit what the city asks for, not a copied Broward packet.",
   },
   {
     question: "Why do people say ES is faster than PGT?",
@@ -146,7 +146,7 @@ export default function ESWindowsBrandPage() {
               <span className="gradient-text">from a South Florida Installer</span>
             </h1>
             <p className="text-lg text-gray-300 mb-8 max-w-2xl leading-relaxed">
-              ES is the South Florida-made line we install when the job is every opening, not a showroom wall. We are the Hollywood dealer-installer — we pull the permit and set the units. ES builds the frames. If you wanted PGT&apos;s full catalog or CGI&apos;s coastal custom shop, those pages are a click away; this page is the value-and-lead-time argument.
+              ES is the South Florida-made line licensed contractors install when the job is every opening, not a showroom wall. We are the Hollywood referral service, not a dealer or the installer — the licensed contractor pulls the permit and sets the units. ES builds the frames. If you wanted PGT&apos;s full catalog or CGI&apos;s coastal custom shop, those pages are a click away; this page is the value-and-lead-time argument.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link
@@ -304,7 +304,7 @@ export default function ESWindowsBrandPage() {
               remains the pick when the opening itself is the problem — ocean fetch, high-rise DP, a slider other plants will not stamp.
             </p>
             <p>
-              HVHZ (Hollywood, Miramar, the rest of Broward and Miami-Dade) still means a current NOA on the exact unit. Palm Beach (Boca Raton) is a wind-borne debris region, not HVHZ — an FL# is often enough. ES products we install are built for that South Florida paperwork. We pull the permit from 3000 Stirling Rd. You are not buying a box of glass from a website.
+              HVHZ (Hollywood, Miramar, the rest of Broward and Miami-Dade) still means a current NOA on the exact unit. Palm Beach (Boca Raton) is a wind-borne debris region, not HVHZ — an FL# is often enough. ES products licensed contractors install are built for that South Florida paperwork. The licensed contractor pulls the permit from 3000 Stirling Rd. You are not buying a box of glass from a website.
             </p>
           </div>
         </div>
@@ -327,7 +327,7 @@ export default function ESWindowsBrandPage() {
               <p className="text-sm font-semibold text-sun-600 uppercase tracking-wider mb-2">This page</p>
               <h3 className="text-xl font-bold font-display text-gray-900 mb-3">ES Windows</h3>
               <p className="text-gray-600 leading-relaxed mb-4">
-                South Florida manufacturing, aluminum-forward lineup, NOA on the impact units we install. Best when the opening list is ordinary and you want every hole covered this season.
+                South Florida manufacturing, aluminum-forward lineup, NOA on the impact units licensed contractors install. Best when the opening list is ordinary and you want every hole covered this season.
               </p>
               <p className="text-sm text-gray-500">Inland / typical DP · often the shorter local queue</p>
             </div>
@@ -374,7 +374,7 @@ export default function ESWindowsBrandPage() {
               { href: "/faq/how-much-do-impact-windows-cost-in-south-florida/", label: "What impact windows cost" },
               { href: "/blog/vinyl-vs-aluminum-impact-window-frames/", label: "Vinyl vs aluminum frames" },
               { href: "/blog/impact-windows-cost-south-florida-2026/", label: "South Florida cost guide" },
-              { href: "/brands/", label: "All brands we install" },
+              { href: "/brands/", label: "All brands licensed contractors install" },
             ].map((item) => (
               <Link
                 key={item.href}
@@ -403,7 +403,7 @@ export default function ESWindowsBrandPage() {
             Florida Impact Windows & Doors: Your Authorized ES Windows Dealer
           </h2>
           <p className="text-lg text-gray-600 mb-6 leading-relaxed max-w-3xl mx-auto">
-            As an authorized ES Windows dealer, Florida Impact Windows & Doors offers the complete ES product line at competitive dealer-direct pricing. We pair ES Windows&apos; value-driven products with our own expert installation, full permitting service, and attentive customer support. The result is a turnkey impact window project that protects your home and your wallet.
+            ES Windows publishes a full product line. Florida Impact Windows & Doors is not an authorized ES Windows dealer and does not set dealer pricing. A licensed contractor can install those products. A licensed contractor in your area handles installation and the permit. You get a written estimate before any work starts.
           </p>
           <p className="text-lg text-gray-600 mb-8 leading-relaxed max-w-3xl mx-auto">
             Our team will help you determine whether ES Windows is the right fit for your home based on your priorities, your budget, and the specific requirements of your property. We are transparent about the differences between brands and will always recommend the product that best matches your situation, because our goal is a satisfied customer, not just a sale.
