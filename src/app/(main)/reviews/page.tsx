@@ -112,7 +112,7 @@ const stats = [
   { value: "A+", label: "BBB Rating" },
   { value: "111", label: "BuildZoom Score" },
   { value: "Yelp", label: "Public Reviews" },
-  { value: "Hollywood", label: "Shop on Stirling Rd" },
+  { value: "Hollywood", label: "Shop on N 29th Ave" },
 ];
 
 const reviewFaqs = [
@@ -129,7 +129,7 @@ const reviewFaqs = [
   {
     question: "How do I get an estimate after reading reviews?",
     answer:
-      "Request a free in-home estimate or call (754) 600-4876. The shop is at 3000 Stirling Rd, Hollywood, FL 33021.",
+      "Request a free in-home estimate or call (754) 600-4876. The shop is at 3001 N 29th Ave Suite C, Hollywood, FL 33020.",
   },
 ];
 
@@ -263,7 +263,7 @@ export default function ReviewsPage() {
             Join Our Growing List of Happy Customers
           </h2>
           <p className="text-lg text-white/80 mb-8 max-w-2xl mx-auto">
-            Schedule a free in-home estimate from 3000 Stirling Rd, Hollywood. Call (754) 600-4876.
+            Schedule a free in-home estimate from 3001 N 29th Ave Suite C, Hollywood. Call (754) 600-4876.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link

@@ -197,7 +197,7 @@ export default function OurProcessPage() {
               How Does <span className="gradient-text">Impact Window Installation</span> Work?
             </h1>
             <p className="text-lg text-gray-300 max-w-2xl leading-relaxed">
-              Six real steps: consult, measure, choose the line, pull the permit, install, inspect. We run them from 3000 Stirling Rd in Hollywood — not a call center and not the factory.
+              Six real steps: consult, measure, choose the line, pull the permit, install, inspect. We run them from 3001 N 29th Ave Suite C in Hollywood — not a call center and not the factory.
             </p>
           </div>
         </div>

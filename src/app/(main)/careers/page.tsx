@@ -99,7 +99,7 @@ const openPositions = [
     type: "Full-Time",
     location: "Hollywood, FL (Office)",
     description:
-      "Support the day-to-day operations of our Hollywood shop at 3000 Stirling Rd. Manage incoming calls and estimate requests, coordinate scheduling between customers and field teams, process permit applications, maintain project files, and provide administrative support to our sales and operations teams.",
+      "Support the day-to-day operations of our Hollywood shop at 3001 N 29th Ave Suite C. Manage incoming calls and estimate requests, coordinate scheduling between customers and field teams, process permit applications, maintain project files, and provide administrative support to our sales and operations teams.",
     requirements: [
       "2+ years experience in office administration or customer service",
       "Excellent phone manner and interpersonal skills",

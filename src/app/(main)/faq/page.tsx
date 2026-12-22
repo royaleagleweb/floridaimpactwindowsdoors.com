@@ -148,7 +148,7 @@ export default function FAQPage() {
             <p className="text-lg text-gray-300 max-w-2xl leading-relaxed">
               First sentence answers the question. Cost, HVHZ vs Palm Beach FL#,
               OIR-B1-1802 insurance credits, My Safe Florida Home, and
-              installation — from the installer at 3000 Stirling Rd, Hollywood.
+              installation — from the installer at 3001 N 29th Ave Suite C, Hollywood.
             </p>
           </div>
         </div>

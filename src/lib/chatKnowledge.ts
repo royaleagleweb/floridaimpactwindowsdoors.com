@@ -58,9 +58,9 @@ export const ANSWERS = {
   insurance:
     "Florida Statute §627.0629 requires residential insurers to offer discounts for impact-resistant openings. The credit is not a fixed percentage: a wind-mitigation inspection on form OIR-B1-1802 documents the openings, and your carrier applies its own factors. We provide the product approvals after installation so the inspector can complete the form.",
   areas:
-    "We measure, permit, and install from 3000 Stirling Rd in Hollywood and serve homeowners across Miami-Dade, Broward, and Palm Beach counties. Your city is on our service areas list, and a free estimate starts with your ZIP or city.",
+    "We measure, permit, and install from 3001 N 29th Ave Suite C in Hollywood and serve homeowners across Miami-Dade, Broward, and Palm Beach counties. Your city is on our service areas list, and a free estimate starts with your ZIP or city.",
   talk:
-    "Call (754) 600-4876 Monday through Friday, 8:00 AM to 6:00 PM, or Saturday, 9:00 AM to 3:00 PM. We are closed Sunday. You can also email info@floridaimpactwindowsdoors.com or visit the showroom at 3000 Stirling Rd, Hollywood, FL 33021.",
+    "Call (754) 600-4876 Monday through Friday, 8:00 AM to 6:00 PM, or Saturday, 9:00 AM to 3:00 PM. We are closed Sunday. You can also email info@floridaimpactwindowsdoors.com or visit the showroom at 3001 N 29th Ave Suite C, Hollywood, FL 33020.",
   estimate:
     "A free in-home estimate is how we measure your openings and prepare a written proposal, with no obligation. Share a few details in this chat, or call (754) 600-4876.",
   brands:

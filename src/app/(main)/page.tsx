@@ -174,7 +174,7 @@ export default function HomePage() {
                 <span className="text-[#e8930f]">Affordable Prices</span>
               </h1>
               <p className="hero-description text-lg md:text-xl text-white/90 mb-5 max-w-xl leading-relaxed" data-speakable="true">
-                Florida Impact Windows &amp; Doors installs hurricane impact windows and doors from 3000 Stirling Rd, Hollywood. Miami-Dade and Broward jobs generally need a current Miami-Dade NOA; Palm Beach often accepts an FL#. Laminated impact glass also cuts street noise — a common reason Hollywood and other busy-road homes call. We measure, permit, and install across Miami-Dade, Broward, and Palm Beach. For the city itself, see{" "}
+                Florida Impact Windows &amp; Doors installs hurricane impact windows and doors from 3001 N 29th Ave Suite C, Hollywood. Miami-Dade and Broward jobs generally need a current Miami-Dade NOA; Palm Beach often accepts an FL#. Laminated impact glass also cuts street noise — a common reason Hollywood and other busy-road homes call. We measure, permit, and install across Miami-Dade, Broward, and Palm Beach. For the city itself, see{" "}
                 <Link href="/areas/hollywood/" className="underline underline-offset-4 decoration-white/40 hover:decoration-[#e8930f]">
                   impact windows in Hollywood
                 </Link>
@@ -208,7 +208,7 @@ export default function HomePage() {
             <div>
               <h3 className="text-white/50 font-semibold text-xs uppercase tracking-[0.18em] mb-5">Hollywood installer</h3>
               <ul className="space-y-5 text-white/80 leading-relaxed text-[17px]">
-                <li>Florida Impact Windows &amp; Doors is the installer at 3000 Stirling Rd, Hollywood, FL 33021 — (754) 600-4876.</li>
+                <li>Florida Impact Windows &amp; Doors is the installer at 3001 N 29th Ave Suite C, Hollywood, FL 33020 — (754) 600-4876.</li>
                 <li>We are not PGT, CGI, ES Windows, or CWS. Those factories make the units; we measure, permit, and set them in Miami-Dade, Broward, and Palm Beach.</li>
               </ul>
             </div>
@@ -803,7 +803,7 @@ export default function HomePage() {
               We Serve These Counties
             </h2>
             <p className="text-gray-600 text-lg leading-relaxed">
-              We install from 3000 Stirling Rd in Hollywood. Miami-Dade and Broward are HVHZ. Palm Beach is a wind-borne debris region — Fort Lauderdale is a service city, not our headquarters.
+              We install from 3001 N 29th Ave Suite C in Hollywood. Miami-Dade and Broward are HVHZ. Palm Beach is a wind-borne debris region — Fort Lauderdale is a service city, not our headquarters.
             </p>
           </div>
           <div className="grid md:grid-cols-3 gap-7">

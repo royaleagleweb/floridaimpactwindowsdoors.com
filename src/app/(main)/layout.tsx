@@ -79,16 +79,16 @@ function LocalBusinessJsonLd() {
     email: "info@floridaimpactwindowsdoors.com",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "3000 Stirling Rd",
+      streetAddress: "3001 N 29th Ave Suite C",
       addressLocality: "Hollywood",
       addressRegion: "FL",
-      postalCode: "33021",
+      postalCode: "33020",
       addressCountry: "US",
     },
     geo: {
       "@type": "GeoCoordinates",
-      latitude: 26.0112,
-      longitude: -80.1495,
+      latitude: 26.0370,
+      longitude: -80.1653,
     },
     areaServed: [
       {

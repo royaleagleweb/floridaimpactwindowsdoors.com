@@ -31,8 +31,8 @@ const contactMethods = [
   },
   {
     title: "Visit Our Showroom",
-    detail: "3000 Stirling Rd",
-    description: "Hollywood, FL 33021. See our products in person.",
+    detail: "3001 N 29th Ave Suite C",
+    description: "Hollywood, FL 33020. See our products in person.",
     icon: (
       <svg className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
     ),
@@ -117,7 +117,7 @@ export default function ContactPage() {
                 <h3 className="text-lg font-bold text-gray-900 mb-4 font-display">Office & Showroom</h3>
                 <div className="space-y-4 text-gray-600">
                   <p className="font-medium">Florida Impact Windows & Doors</p>
-                  <p>3000 Stirling Rd<br />Hollywood, FL 33021</p>
+                  <p>3001 N 29th Ave Suite C<br />Hollywood, FL 33020</p>
                   <p>
                     <a
                       href={GOOGLE_MAPS_LISTING_URL}
@@ -187,7 +187,7 @@ export default function ContactPage() {
             <div className="text-center">
               <svg className="w-16 h-16 text-gray-400 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
               <p className="text-gray-500 font-medium">Find us on Google Maps</p>
-              <p className="text-sm text-gray-400 mb-4">3000 Stirling Rd, Hollywood, FL 33021</p>
+              <p className="text-sm text-gray-400 mb-4">3001 N 29th Ave Suite C, Hollywood, FL 33020</p>
               <a
                 href={GOOGLE_MAPS_LISTING_URL}
                 target="_blank"

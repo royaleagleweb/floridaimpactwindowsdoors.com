@@ -129,7 +129,7 @@ export default function Footer() {
                 Premium Impact Windows &amp; Doors At Affordable Prices. Owner-installed.
               </p>
               <p className="text-xs text-gray-600 mb-4">
-                3000 Stirling Rd, Hollywood, FL 33021
+                3001 N 29th Ave Suite C, Hollywood, FL 33020
               </p>
               <div className="mb-6">
                 <a
