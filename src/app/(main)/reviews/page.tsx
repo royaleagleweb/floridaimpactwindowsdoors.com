@@ -124,7 +124,7 @@ const reviewFaqs = [
   {
     question: "Are the comments on this page named customers?",
     answer:
-      "The quotes below are labeled as customer comments, not as a Google aggregate. We do not invent last names or star totals to dress up JSON-LD.",
+      "The quotes above are labeled as customer comments, not as a Google aggregate. We do not invent last names or star totals to dress up JSON-LD.",
   },
   {
     question: "How do I get an estimate after reading reviews?",

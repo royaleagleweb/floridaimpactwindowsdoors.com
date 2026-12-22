@@ -350,22 +350,22 @@ export default function HomePage() {
               <h2 className="home-title text-4xl md:text-5xl text-white">Ready to Get Started?</h2>
               <p className="text-white/65 mt-4 text-lg">Schedule your free in-home consultation today, or visit our <Link href="/contact/" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-[#e8930f]">contact page</Link> for the Hollywood showroom, hours, and email.</p>
             </div>
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+            <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3">
               <a
                 href="tel:+17546004876"
-                className="inline-flex items-center justify-center bg-[#e8930f] hover:bg-[#d17d04] text-white px-8 py-4 rounded-full font-bold text-lg transition-colors"
+                className="inline-flex items-center justify-center whitespace-nowrap bg-[#e8930f] hover:bg-[#d17d04] text-white px-8 py-4 rounded-full font-bold text-lg transition-colors"
               >
                 (754) 600-4876
               </a>
               <Link
                 href="/get-estimate/"
-                className="inline-flex items-center justify-center border border-white/20 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/5 transition-colors"
+                className="inline-flex items-center justify-center whitespace-nowrap border border-white/20 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/5 transition-colors"
               >
                 Get Your Free Estimate
               </Link>
               <Link
                 href="/contact/"
-                className="inline-flex items-center justify-center border border-white/20 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/5 transition-colors"
+                className="inline-flex items-center justify-center whitespace-nowrap border border-white/20 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/5 transition-colors"
               >
                 Contact Us
               </Link>
@@ -778,7 +778,7 @@ export default function HomePage() {
             ))}
           </div>
           <div className="mt-12 flex flex-col sm:flex-row sm:items-center gap-4">
-            <Link href="/reviews/" className="inline-flex items-center gap-2 text-[#0d1b33] font-semibold border-b border-[#0d1b33]/20 pb-0.5 hover:border-[#e8930f] hover:text-[#e8930f] transition-colors">
+            <Link href="/reviews/" className="inline-flex items-center gap-2 min-h-11 text-[#0d1b33] font-semibold border-b border-[#0d1b33]/20 pb-0.5 hover:border-[#e8930f] hover:text-[#e8930f] transition-colors">
               Read All Reviews
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
