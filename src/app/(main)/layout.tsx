@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 import ChatBot from "@/components/ChatBot";
 import ClickTracking from "@/components/ClickTracking";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
-import { inter, outfit } from "@/lib/fonts";
+import { dmSans, fraunces } from "@/lib/fonts";
 import { GOOGLE_MAPS_LISTING_URL } from "@/lib/gbp";
 
 export const metadata: Metadata = {
@@ -221,7 +221,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} ${outfit.variable}`}>
+    <html lang="en" className={`${dmSans.variable} ${fraunces.variable}`}>
       <head>
         <link rel="alternate" type="application/rss+xml" href="https://floridaimpactwindowsdoors.com/feed.xml" title="Florida Impact Windows & Doors Blog" />
         <link rel="alternate" type="text/plain" href="https://floridaimpactwindowsdoors.com/llms.txt" title="LLM-readable site info" />
