@@ -5,6 +5,7 @@ import HeroLeadForm from "@/components/HeroLeadForm";
 import StickyMobileCTA from "@/components/StickyMobileCTA";
 import HowItWorks from "@/components/HowItWorks";
 import { homeGuides } from "@/lib/guideLinks";
+import { GOOGLE_REVIEW_URL } from "@/lib/gbp";
 
 export const metadata: Metadata = {
   title: { absolute: "Impact Windows & Doors in South Florida" },
@@ -173,7 +174,7 @@ export default function HomePage() {
                 <span className="text-[#e8930f]">Affordable Prices</span>
               </h1>
               <p className="hero-description text-lg md:text-xl text-white/90 mb-5 max-w-xl leading-relaxed" data-speakable="true">
-                Protect your home with high-quality impact windows installed by HVHZ experts. We measure, permit, and install from 3000 Stirling Rd and serve Miami-Dade, Broward, and Palm Beach. For the city itself, see{" "}
+                Florida Impact Windows &amp; Doors installs hurricane impact windows and doors from 3000 Stirling Rd, Hollywood. Miami-Dade and Broward jobs generally need a current Miami-Dade NOA; Palm Beach often accepts an FL#. Laminated impact glass also cuts street noise — a common reason Hollywood and other busy-road homes call. We measure, permit, and install across Miami-Dade, Broward, and Palm Beach. For the city itself, see{" "}
                 <Link href="/areas/hollywood/" className="underline underline-offset-4 decoration-white/40 hover:decoration-[#e8930f]">
                   impact windows in Hollywood
                 </Link>
@@ -305,7 +306,7 @@ export default function HomePage() {
               },
               {
                 title: "Noise Reduction",
-                desc: "Laminated impact windows achieve a sound reduction of approximately 50\u201370%. The interlayer within laminated glass helps dampen sound vibrations, significantly reducing the transmission of exterior noise.",
+                desc: "If you live near a busy road, laminated impact glass is the usual first step. The interlayer dampens sound; homeowners typically notice a quieter interior after the original single-pane or aluminum windows come out. See the noise guide for Hollywood and other street-facing houses.",
                 icon: (
                   <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
@@ -329,6 +330,11 @@ export default function HomePage() {
                 </div>
                 <h3 className="text-xl font-bold text-[#0d1b33] font-display mb-3 tracking-tight">{item.title}</h3>
                 <p className="text-gray-600 leading-relaxed text-[15px]">{item.desc}</p>
+                {item.title === "Noise Reduction" ? (
+                  <Link href="/blog/noise-reduction-impact-windows-south-florida/" className="inline-flex mt-4 text-sm font-semibold text-[#0d1b33] border-b border-[#0d1b33]/20 hover:border-[#e8930f] hover:text-[#e8930f] transition-colors">
+                    Read the noise-reduction guide
+                  </Link>
+                ) : null}
               </div>
             ))}
           </div>
@@ -342,7 +348,7 @@ export default function HomePage() {
           <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-10 border-t border-white/10 pt-14">
             <div className="max-w-xl">
               <h2 className="home-title text-4xl md:text-5xl text-white">Ready to Get Started?</h2>
-              <p className="text-white/65 mt-4 text-lg">Schedule your free in-home consultation today.</p>
+              <p className="text-white/65 mt-4 text-lg">Schedule your free in-home consultation today, or visit our <Link href="/contact/" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-[#e8930f]">contact page</Link> for the Hollywood showroom, hours, and email.</p>
             </div>
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
               <a
@@ -356,6 +362,12 @@ export default function HomePage() {
                 className="inline-flex items-center justify-center border border-white/20 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/5 transition-colors"
               >
                 Get Your Free Estimate
+              </Link>
+              <Link
+                href="/contact/"
+                className="inline-flex items-center justify-center border border-white/20 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/5 transition-colors"
+              >
+                Contact Us
               </Link>
             </div>
           </div>
@@ -765,13 +777,21 @@ export default function HomePage() {
               </div>
             ))}
           </div>
-          <div className="mt-12">
+          <div className="mt-12 flex flex-col sm:flex-row sm:items-center gap-4">
             <Link href="/reviews/" className="inline-flex items-center gap-2 text-[#0d1b33] font-semibold border-b border-[#0d1b33]/20 pb-0.5 hover:border-[#e8930f] hover:text-[#e8930f] transition-colors">
               Read All Reviews
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
               </svg>
             </Link>
+            <a
+              href={GOOGLE_REVIEW_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 border border-[#0d1b33]/20 text-[#0d1b33] px-5 py-2.5 rounded-full text-sm font-semibold hover:border-[#e8930f] hover:text-[#e8930f] transition-colors"
+            >
+              Leave us a Google review
+            </a>
           </div>
         </div>
       </section>

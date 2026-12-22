@@ -165,8 +165,8 @@ export default function TermsOfServicePage() {
                 </p>
                 <div className="mt-4 bg-gray-50 rounded-2xl p-6 border border-gray-100">
                   <p className="font-bold text-gray-900">Florida Impact Windows & Doors</p>
-                  <p>1234 NW 79th Ave, Suite 200</p>
-                  <p>Doral, FL 33126</p>
+                  <p>3000 Stirling Rd</p>
+                  <p>Hollywood, FL 33021</p>
                   <p className="mt-2">Phone: <a href="tel:+17546004876" className="text-palm-600 font-medium">(754) 600-4876</a></p>
                   <p>Email: <a href="mailto:info@floridaimpactwindowsdoors.com" className="text-palm-600 font-medium">info@floridaimpactwindowsdoors.com</a></p>
                 </div>

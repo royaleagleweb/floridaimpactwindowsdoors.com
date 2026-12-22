@@ -12,6 +12,7 @@ export const metadata: Metadata = {
     description:
       "Find answers to frequently asked questions about impact windows, hurricane protection, costs, installation, insurance savings, and maintenance.",
   },
+  alternates: { canonical: "https://floridaimpactwindowsdoors.com/faq/" },
 };
 
 const categories = Array.from(new Set(faqs.map((faq) => faq.category)));

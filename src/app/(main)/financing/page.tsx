@@ -186,7 +186,7 @@ export default function FinancingPage() {
               How Do You <span className="gradient-text">Finance Impact Windows</span>?
             </h1>
             <p className="text-lg text-gray-300 max-w-2xl leading-relaxed">
-              Most jobs use a lender plan (promotional 0% or a longer fixed term) or, where it fits, PACE on the tax bill. My Safe Florida Home is not financing — it is a state grant with a program inspection first, homestead rules, and a written approval before any work starts. We walk both paths from Hollywood.
+              Yes — Florida Impact Windows &amp; Doors offers financing for impact windows in Miami-Dade, Broward, and Palm Beach, including $0-down promotional plans and monthly payment options for qualified buyers. Most jobs use a lender plan (promotional 0% for 12 to 18 months, or a longer fixed term with payments from $89 per month on published examples) or, where it fits, PACE on the tax bill. My Safe Florida Home is not financing — it is a state grant with a program inspection first, homestead rules, and a written approval before any work starts. We walk both paths from Hollywood for homes in Boca Raton, Hialeah, Miami, and the rest of the tri-county area.
             </p>
           </div>
         </div>

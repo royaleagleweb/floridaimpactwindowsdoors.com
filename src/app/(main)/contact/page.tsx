@@ -1,11 +1,12 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import ContactForm from "@/components/ContactForm";
+import { GOOGLE_MAPS_LISTING_URL } from "@/lib/gbp";
 
 export const metadata: Metadata = {
   title: "Contact Florida Impact Windows & Doors | Call, Email, or Visit Us",
   description:
-    "Contact Florida Impact Windows & Doors for impact windows and doors in South Florida. Call (754) 600-4876, email info@floridaimpactwindowsdoors.com, or visit our Hollywood showroom. Free estimates available.",
+    "Contact Florida Impact Windows & Doors for impact windows and doors in Miami-Dade, Broward, and Palm Beach counties. Call (754) 600-4876, email info@floridaimpactwindowsdoors.com, or visit our Hollywood showroom. Free estimates available.",
   alternates: { canonical: "https://floridaimpactwindowsdoors.com/contact/" },
 };
 
@@ -35,7 +36,7 @@ const contactMethods = [
     icon: (
       <svg className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
     ),
-    href: "https://www.google.com/maps/search/?api=1&query=3000+Stirling+Rd+Hollywood+FL+33021",
+    href: GOOGLE_MAPS_LISTING_URL,
   },
 ];
 
@@ -66,7 +67,7 @@ export default function ContactPage() {
               Contact <span className="gradient-text">Florida Impact Windows & Doors</span>
             </h1>
             <p className="text-lg text-gray-300 max-w-2xl leading-relaxed">
-              Have questions about impact windows or doors? Ready to schedule your free estimate? We are here to help. Reach out by phone, email, or visit our showroom in Hollywood.
+              Have questions about impact windows or doors? Ready to schedule your free estimate? We are here to help. Reach out by phone, email, or visit our showroom in Hollywood. We serve Miami-Dade, Broward, and Palm Beach counties.
             </p>
           </div>
         </div>
@@ -80,6 +81,9 @@ export default function ContactPage() {
               <a
                 key={method.title}
                 href={method.href}
+                {...(method.href.startsWith("http")
+                  ? { target: "_blank", rel: "noopener noreferrer" }
+                  : {})}
                 className="bg-white rounded-2xl p-8 shadow-lg border border-gray-100 hover:border-palm-200 hover:shadow-xl transition-all group text-center"
               >
                 <div className="w-14 h-14 mx-auto rounded-xl bg-gradient-to-br from-palm-50 to-ocean-50 flex items-center justify-center text-palm-600 mb-4 group-hover:from-palm-100 group-hover:to-ocean-100 transition-colors">
@@ -114,6 +118,16 @@ export default function ContactPage() {
                 <div className="space-y-4 text-gray-600">
                   <p className="font-medium">Florida Impact Windows & Doors</p>
                   <p>3000 Stirling Rd<br />Hollywood, FL 33021</p>
+                  <p>
+                    <a
+                      href={GOOGLE_MAPS_LISTING_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-palm-600 hover:text-palm-700 font-medium"
+                    >
+                      Open our Google Business Profile
+                    </a>
+                  </p>
                   <p>
                     <span className="font-medium text-gray-900">Phone:</span>{" "}
                     <a href="tel:+17546004876" className="text-palm-600 hover:text-palm-700">(754) 600-4876</a>
@@ -172,8 +186,16 @@ export default function ContactPage() {
           <div className="w-full h-96 bg-gray-200 rounded-2xl flex items-center justify-center border border-gray-300">
             <div className="text-center">
               <svg className="w-16 h-16 text-gray-400 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
-              <p className="text-gray-500 font-medium">Google Maps Embed</p>
-              <p className="text-sm text-gray-400">3000 Stirling Rd, Hollywood, FL 33021</p>
+              <p className="text-gray-500 font-medium">Find us on Google Maps</p>
+              <p className="text-sm text-gray-400 mb-4">3000 Stirling Rd, Hollywood, FL 33021</p>
+              <a
+                href={GOOGLE_MAPS_LISTING_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 text-palm-600 font-semibold hover:text-palm-700"
+              >
+                Open our Google Business Profile
+              </a>
             </div>
           </div>
         </div>

@@ -6,6 +6,7 @@ import ChatBot from "@/components/ChatBot";
 import ClickTracking from "@/components/ClickTracking";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 import { inter, outfit } from "@/lib/fonts";
+import { GOOGLE_MAPS_LISTING_URL } from "@/lib/gbp";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://floridaimpactwindowsdoors.com"),
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
     template: "%s | Florida Impact Windows & Doors",
   },
   description:
-    "South Florida's premier impact window and door installation company. Hurricane-rated protection for homes in Broward & Palm Beach County. A+ BBB rated. Call (754) 600-4876 for a free estimate.",
+    "South Florida's premier impact window and door installation company. Hurricane-rated protection for homes in Miami-Dade, Broward, and Palm Beach counties. A+ BBB rated. Call (754) 600-4876 for a free estimate.",
   authors: [{ name: "Florida Impact Windows & Doors" }],
   creator: "Florida Impact Windows & Doors",
   publisher: "Florida Impact Windows & Doors",
@@ -73,7 +74,7 @@ function LocalBusinessJsonLd() {
     logo: "https://floridaimpactwindowsdoors.com/images/logo.png",
     image: "https://floridaimpactwindowsdoors.com/images/logo.png",
     description:
-      "South Florida's premier impact window and door installation company. Hurricane-rated protection for homes in Broward & Palm Beach County.",
+      "South Florida's premier impact window and door installation company. Hurricane-rated protection for homes in Miami-Dade, Broward, and Palm Beach counties.",
     telephone: "+1-754-600-4876",
     email: "info@floridaimpactwindowsdoors.com",
     address: {
@@ -130,7 +131,9 @@ function LocalBusinessJsonLd() {
     sameAs: [
       "https://www.yelp.com/biz/florida-impact-windows-and-doors-hollywood",
       "https://www.bbb.org/us/fl/hollywood/profile/window-installation/florida-impact-windows-doors-0633-92029751",
+      GOOGLE_MAPS_LISTING_URL,
     ],
+    hasMap: GOOGLE_MAPS_LISTING_URL,
     speakable: {
       "@type": "SpeakableSpecification",
       cssSelector: ["h1", "h2", ".hero-description", "[data-speakable]"],

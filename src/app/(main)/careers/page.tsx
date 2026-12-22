@@ -49,7 +49,7 @@ const openPositions = [
     title: "Project Manager",
     department: "Operations",
     type: "Full-Time",
-    location: "Doral, FL (Office + Field)",
+    location: "Hollywood, FL (Office + Field)",
     description:
       "Manage multiple impact window and door installation projects from contract signing through final inspection. Oversee scheduling, permitting, material ordering, crew coordination, and customer communication. Ensure every project is delivered on time, on budget, and to Florida Impact Windows & Doors quality standards.",
     requirements: [
@@ -97,9 +97,9 @@ const openPositions = [
     title: "Office Coordinator",
     department: "Administration",
     type: "Full-Time",
-    location: "Doral, FL (Office)",
+    location: "Hollywood, FL (Office)",
     description:
-      "Support the day-to-day operations of our Doral headquarters. Manage incoming calls and estimate requests, coordinate scheduling between customers and field teams, process permit applications, maintain project files, and provide administrative support to our sales and operations teams.",
+      "Support the day-to-day operations of our Hollywood shop at 3000 Stirling Rd. Manage incoming calls and estimate requests, coordinate scheduling between customers and field teams, process permit applications, maintain project files, and provide administrative support to our sales and operations teams.",
     requirements: [
       "2+ years experience in office administration or customer service",
       "Excellent phone manner and interpersonal skills",
