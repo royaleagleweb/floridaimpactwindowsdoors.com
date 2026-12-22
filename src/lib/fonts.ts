@@ -1,21 +1,23 @@
-import { Inter, Outfit } from "next/font/google";
+import { DM_Sans, Fraunces } from "next/font/google";
 
-/** Self-hosted Inter. `display: swap` so text paints before the font file arrives. */
-export const inter = Inter({
+/** Display serif for headings. Optical size tracks the rendered size. */
+export const fraunces = Fraunces({
   subsets: ["latin"],
   display: "swap",
-  weight: ["400", "500", "600", "700", "800"],
-  variable: "--font-inter",
+  weight: "variable",
+  style: ["normal", "italic"],
+  axes: ["opsz"],
+  variable: "--font-fraunces",
   adjustFontFallback: true,
-  preload: false,
+  preload: true,
 });
 
-/** Self-hosted Outfit, including 900 for landing-page `font-black` headings. */
-export const outfit = Outfit({
+/** Body and UI sans. */
+export const dmSans = DM_Sans({
   subsets: ["latin"],
   display: "swap",
-  weight: ["400", "500", "600", "700", "800", "900"],
-  variable: "--font-outfit",
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-dm-sans",
   adjustFontFallback: true,
-  preload: false,
+  preload: true,
 });
