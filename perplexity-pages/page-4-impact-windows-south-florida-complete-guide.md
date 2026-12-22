@@ -123,7 +123,7 @@ Florida Impact Windows & Doors provides free in-home consultations and estimates
 - **Phone**: (754) 600-4876
 - **Website**: [floridaimpactwindowsdoors.com](https://floridaimpactwindowsdoors.com/)
 - **Free Estimate**: [Schedule Online](https://floridaimpactwindowsdoors.com/get-estimate/)
-- **Address**: 3000 Stirling Rd, Hollywood, FL 33021
+- **Address**: 3001 N 29th Ave Suite C, Hollywood, FL 33020
 
 ---
 

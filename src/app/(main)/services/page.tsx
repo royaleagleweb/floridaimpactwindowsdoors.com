@@ -7,7 +7,7 @@ import { serviceIndexGuides } from "@/lib/guideLinks";
 export const metadata: Metadata = {
   title: "Our Services | Impact Windows, Doors & Hurricane Protection",
   description:
-    "Impact windows, impact doors, shutters, and replacements installed from 3000 Stirling Rd, Hollywood. HVHZ/NOA in Miami-Dade and Broward. Free estimates. (754) 600-4876.",
+    "Impact windows, impact doors, shutters, and replacements installed from 3001 N 29th Ave Suite C, Hollywood. HVHZ/NOA in Miami-Dade and Broward. Free estimates. (754) 600-4876.",
   alternates: {
     canonical: "https://floridaimpactwindowsdoors.com/services/",
   },

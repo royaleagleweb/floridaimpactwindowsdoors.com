@@ -7,6 +7,8 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import RelatedGuides from "@/components/RelatedGuides";
 import { faqPageJsonLd } from "@/lib/faqSchema";
 import { guidesForCity } from "@/lib/guideLinks";
+import { ORGANIZATION_ID } from "@/lib/gbp";
+import BuyerAnswers from "@/components/BuyerAnswers";
 
 // ---------------------------------------------------------------------------
 // Static params & metadata
@@ -269,21 +271,13 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
     ],
   };
 
-  const localBusinessSchema = {
+  const cityServiceSchema = {
     "@context": "https://schema.org",
-    "@type": "HomeAndConstructionBusiness",
-    name: "Florida Impact Windows & Doors",
+    "@type": "Service",
+    "@id": `https://floridaimpactwindowsdoors.com/areas/${city.slug}/#service`,
+    name: `Impact window and door installation in ${city.name}, FL`,
     url: `https://floridaimpactwindowsdoors.com/areas/${city.slug}/`,
-    telephone: "+1-754-600-4876",
-    email: "info@floridaimpactwindowsdoors.com",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "3000 Stirling Rd",
-      addressLocality: "Hollywood",
-      addressRegion: "FL",
-      postalCode: "33021",
-      addressCountry: "US",
-    },
+    provider: { "@id": ORGANIZATION_ID },
     areaServed: {
       "@type": "City",
       name: city.name,
@@ -293,14 +287,13 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
         containedIn: { "@type": "State", name: "Florida" },
       },
     },
-    priceRange: "$$",
   };
 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(cityServiceSchema) }} />
 
       {/* Hero Section */}
       <section className="relative bg-ocean-950 overflow-hidden">
@@ -353,6 +346,14 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
           </div>
         </div>
       </section>
+
+      {override?.buyerAnswers ? (
+        <BuyerAnswers
+          heading={override.buyerAnswers.heading}
+          intro={override.buyerAnswers.intro}
+          items={override.buyerAnswers.items}
+        />
+      ) : null}
 
       {/* Why City Homeowners Need Impact Windows */}
       <section className="py-20 bg-white">

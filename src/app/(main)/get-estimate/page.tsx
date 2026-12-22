@@ -5,7 +5,7 @@ import EstimateRequestForm from "@/components/EstimateRequestForm";
 export const metadata: Metadata = {
   title: "Free Impact Window Estimate | Hollywood Installer, South Florida",
   description:
-    "Free in-home estimate for impact windows and doors. We measure from 3000 Stirling Rd, Hollywood, FL and install PGT, CGI, ES Windows, and CWS across Miami-Dade, Broward, and Palm Beach. Call (754) 600-4876.",
+    "Free in-home estimate for impact windows and doors. We measure from 3001 N 29th Ave Suite C, Hollywood, FL and install PGT, CGI, ES Windows, and CWS across Miami-Dade, Broward, and Palm Beach. Call (754) 600-4876.",
   alternates: { canonical: "/get-estimate/" },
 };
 

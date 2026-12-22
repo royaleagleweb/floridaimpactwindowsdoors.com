@@ -17,7 +17,7 @@ const cwsFaqs = [
   {
     question: "Are you the CWS factory?",
     answer:
-      "No. Florida Impact Windows & Doors is the dealer-installer at 3000 Stirling Rd, Hollywood. CWS manufactures. We measure, permit, and set the unit. Call (754) 600-4876.",
+      "No. Florida Impact Windows & Doors is the dealer-installer at 3001 N 29th Ave Suite C, Hollywood. CWS manufactures. We measure, permit, and set the unit. Call (754) 600-4876.",
   },
 ];
 

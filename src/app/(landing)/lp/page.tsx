@@ -858,7 +858,7 @@ export default function LandingPage() {
             </span>
           </div>
           <p className="text-ocean-400 text-sm mb-3">
-            Serving Broward County &amp; Palm Beach County &bull; Licensed &amp; Insured
+            Serving Miami-Dade, Broward &amp; Palm Beach counties &bull; Licensed &amp; Insured
           </p>
           <a href="tel:+17546004876" className="text-palm-400 hover:text-palm-300 font-semibold transition-colors">
             (754) 600-4876
