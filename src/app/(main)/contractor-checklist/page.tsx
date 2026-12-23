@@ -102,7 +102,7 @@ const checklistSections = [
 const whyUsReasons = [
   {
     title: "Licensed",
-    description: "Fully licensed Florida CGC contractor — verify us on myfloridalicense.com anytime",
+    description: "The contractor matched to your area is state-licensed. Verify that license on myfloridalicense.com",
     icon: (
       <svg className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
@@ -110,7 +110,7 @@ const whyUsReasons = [
     ),
   },
   {
-    title: "Fully Insured",
+    title: "Insured contractors",
     description: "General liability and workers' compensation coverage on every project — COI available on request",
     icon: (
       <svg className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -119,8 +119,8 @@ const whyUsReasons = [
     ),
   },
   {
-    title: "15+ Years Experience",
-    description: "Over 5,000 impact window and door installations across Broward and Palm Beach County",
+    title: "Local matching",
+    description: "Homeowners across Miami-Dade, Broward, and Palm Beach can be matched with a licensed contractor",
     icon: (
       <svg className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
@@ -128,8 +128,8 @@ const whyUsReasons = [
     ),
   },
   {
-    title: "Own W-2 Installation Crews",
-    description: "We never subcontract — our factory-trained W-2 employees handle every installation",
+    title: "Independent licensed contractors",
+    description: "Installation is performed by independent, state-licensed contractors matched to your area, not by Florida Impact Windows & Doors employees",
     icon: (
       <svg className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
@@ -137,8 +137,8 @@ const whyUsReasons = [
     ),
   },
   {
-    title: "We Pull All Permits",
-    description: "We handle the entire permitting process and schedule all required county inspections",
+    title: "Permits are pulled for you",
+    description: "The licensed contractor matched to your area handles permitting and schedules the required inspections",
     icon: (
       <svg className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
@@ -147,7 +147,7 @@ const whyUsReasons = [
   },
   {
     title: "Manufacturer + Workmanship Warranty",
-    description: "Full manufacturer product warranty plus our own written workmanship guarantee on every project",
+    description: "Manufacturer product warranties, plus whatever workmanship warranty the installing contractor puts in writing",
     icon: (
       <svg className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 13l4 4L19 7" />
@@ -289,10 +289,10 @@ export default function ContractorChecklistPage() {
           <div className="text-center mb-16">
             <span className="inline-block text-sm font-semibold text-palm-400 uppercase tracking-wider mb-3">Why Choose Us</span>
             <h2 className="text-3xl md:text-4xl font-bold font-display text-white mb-4">
-              Why Florida Impact Windows & Doors Checks Every Box
+              What to Confirm With the Contractor
             </h2>
             <p className="text-lg text-gray-400 max-w-2xl mx-auto">
-              We built this checklist because we meet every single requirement — and we believe homeowners deserve transparency from day one.
+              Use this list on the contractor you are matched with. Florida Impact Windows & Doors is not a contractor. License information comes with your estimate.
             </p>
           </div>
 
@@ -318,10 +318,10 @@ export default function ContractorChecklistPage() {
         <div className="absolute inset-0 bg-grid opacity-20" />
         <div className="relative z-10 max-w-4xl mx-auto px-4 text-center">
           <h2 className="text-3xl md:text-5xl font-bold font-display text-white mb-6">
-            Ready to Work With a Contractor You Can Trust?
+            Ready to Meet a Licensed Contractor in Your Area?
           </h2>
           <p className="text-lg text-white/80 mb-8 max-w-2xl mx-auto">
-            Florida Impact Windows & Doors meets every item on this checklist. Schedule your free in-home consultation and see the difference a qualified contractor makes.
+            Ask the contractor matched to your area for the items on this list, then schedule a free estimate. The license number comes with that estimate.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link

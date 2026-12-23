@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Impact Window Types | Florida Impact Windows & Doors",
   description:
-    "Single-hung, casement, sliding, picture, bay, and more — impact window styles we install from Hollywood. HVHZ/NOA in Miami-Dade and Broward. Free estimates. (754) 600-4876.",
+    "Single-hung, casement, sliding, picture, bay, and more — impact window styles licensed contractors install from Hollywood. HVHZ/NOA in Miami-Dade and Broward. Free estimates. (754) 600-4876.",
   alternates: { canonical: "https://floridaimpactwindowsdoors.com/services/window-types/" },
 };
 
@@ -93,7 +93,7 @@ export default function WindowTypesPage() {
             <span className="gradient-text">Every Home</span>
           </h1>
           <p className="text-lg text-gray-300 max-w-3xl mx-auto mb-10 leading-relaxed">
-            Style is the sash. The stamp is the approval. A single-hung and a casement can both be impact-rated; the NOA or FL# has to match the opening and the county. We install the common South Florida styles from Hollywood.
+            Style is the sash. The stamp is the approval. A single-hung and a casement can both be impact-rated; the NOA or FL# has to match the opening and the county. Licensed contractors install the common South Florida styles from Hollywood.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link
@@ -187,7 +187,7 @@ export default function WindowTypesPage() {
                 The Right Window for Every Room
               </h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                Choosing the right impact window style depends on your home&apos;s architecture, the room&apos;s function, your ventilation needs, and your personal aesthetic preferences. Our expert consultants visit your home, assess each opening, and recommend the ideal window type for every space.
+                Choosing the right impact window style depends on your home&apos;s architecture, the room&apos;s function, your ventilation needs, and your personal aesthetic preferences. A licensed contractor can visit your home, assess each opening, and recommend a window type for every space.
               </p>
               <p className="text-gray-600 mb-8 leading-relaxed">
                 Whether you need picture windows to frame a stunning ocean view, casement windows for maximum airflow, or awning windows for rain-friendly ventilation in your bathroom, Florida Impact Windows & Doors has you covered across Miami-Dade, Broward, and Palm Beach counties.
@@ -229,7 +229,7 @@ export default function WindowTypesPage() {
             Serving All of South Florida
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto mb-12">
-            Florida Impact Windows & Doors installs every impact window type across Miami-Dade, Broward, and Palm Beach counties. From Miami Beach to Boca Raton, we bring expert service to your doorstep.
+            Licensed contractors install every impact window type across Miami-Dade, Broward, and Palm Beach counties. From Miami Beach to Boca Raton, we bring expert service to your doorstep.
           </p>
           <div className="grid md:grid-cols-3 gap-6">
             {["Miami-Dade County", "Broward County", "Palm Beach County"].map((area) => (
@@ -251,7 +251,7 @@ export default function WindowTypesPage() {
             Not Sure Which Window Type Is Right?
           </h2>
           <p className="text-lg text-gray-300 mb-8 max-w-2xl mx-auto">
-            Our expert consultants will visit your home, assess every opening, and recommend the perfect impact window style for each room. Schedule your free consultation today.
+            A licensed contractor can visit your home, look at every opening, and recommend an impact window style for each room. Schedule your free consultation today.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link

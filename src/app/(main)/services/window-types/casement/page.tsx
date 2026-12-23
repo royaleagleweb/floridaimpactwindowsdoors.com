@@ -6,7 +6,7 @@ import RelatedWindowTypes from "@/components/RelatedWindowTypes";
 export const metadata: Metadata = {
   title: "Casement Impact Windows | Tightest Seal, Crank Operation",
   description:
-    "Casement impact windows crank outward and seal tighter than a slider. Common on Boca club homes and newer elevations. Installed from Hollywood. (754) 600-4876.",
+    "Casement impact windows crank outward and seal tighter than a slider. Common on Boca club homes and newer elevations. A licensed contractor installs. The office is in Hollywood. (754) 600-4876.",
   alternates: {
     canonical: "https://floridaimpactwindowsdoors.com/services/window-types/casement/",
   },
@@ -338,7 +338,7 @@ export default function CasementPage() {
       <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 text-center">
           <p className="text-gray-600">
-            Florida Impact Windows & Doors installs casement impact windows throughout{" "}
+            Licensed contractors install casement impact windows throughout{" "}
             <span className="font-semibold text-gray-900">Miami-Dade County</span>,{" "}
             <span className="font-semibold text-gray-900">Broward County</span>, and{" "}
             <span className="font-semibold text-gray-900">Palm Beach County</span>.

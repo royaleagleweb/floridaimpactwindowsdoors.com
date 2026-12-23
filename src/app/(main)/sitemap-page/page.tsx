@@ -67,7 +67,7 @@ const resources = [
   { name: "Hurricane Tips", href: "/hurricane-tips/" },
   { name: "HVHZ and Window & Door Permits", href: "/hvhz-window-door-permits/" },
   { name: "Contractor Checklist", href: "/contractor-checklist/" },
-  { name: "Our Installation Process", href: "/our-process/" },
+  { name: "How Installation Works", href: "/our-process/" },
   { name: "Warranty Information", href: "/warranties/" },
   { name: "Careers", href: "/careers/" },
   { name: "Privacy Policy", href: "/privacy-policy/" },

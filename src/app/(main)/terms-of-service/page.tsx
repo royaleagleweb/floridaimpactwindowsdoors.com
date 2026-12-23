@@ -19,7 +19,7 @@ export default function TermsOfServicePage() {
           <h1 className="text-4xl md:text-5xl font-bold font-display text-white leading-tight mb-4">
             Terms of Service
           </h1>
-          <p className="text-lg text-gray-300">Last updated: January 1, 2025</p>
+          <p className="text-lg text-gray-300">Last updated: December 10, 2026</p>
         </div>
       </section>
 
@@ -41,13 +41,33 @@ export default function TermsOfServicePage() {
               <div>
                 <h2 className="text-2xl font-bold text-gray-900 font-display mb-4">2. Description of Services</h2>
                 <p className="mb-4">
-                  Florida Impact Windows & Doors is a Florida State Certified General Contractor specializing in the sale, installation, and replacement of impact windows, impact doors, and hurricane protection products for residential and commercial properties throughout South Florida, including Miami-Dade, Broward, and Palm Beach County.
+                  Florida Impact Windows & Doors is a marketing and referral service and is not a contractor. It connects homeowners with independent, state-licensed contractors for impact windows, impact doors, and hurricane protection products throughout South Florida, including Miami-Dade, Broward, and Palm Beach County.
                 </p>
                 <p className="mb-4">
-                  Our services include but are not limited to: in-home consultations and estimates, custom measurement and product selection, building permit application and management, professional installation by factory-trained crews, final inspection coordination, and warranty registration. We are authorized dealers for PGT, CGI, ES Windows, and Custom Window Systems.
+                  Sending a form, using chat, or calling connects you with an independent, state-licensed contractor in your area. That contractor measures, selects products, applies for permits, installs, and coordinates inspection. Florida Impact Windows & Doors is not an authorized dealer for PGT, CGI, ES Windows, or Custom Window Systems.
                 </p>
                 <p>
-                  The information provided on this Site is for general informational purposes only and does not constitute a binding offer, contract, or guarantee of specific products, pricing, or availability. All services are subject to a separate written installation contract executed between the customer and Florida Impact Windows & Doors.
+                  The information provided on this Site is for general informational purposes only and does not constitute a binding offer, contract, or guarantee of specific products, pricing, or availability. Any work is subject to a separate written contract between the customer and the independent contractor who performs it. Florida Impact Windows & Doors is not a party to that contract.
+                </p>
+              </div>
+
+              <div id="independent-referral-service">
+                <h2 className="text-2xl font-bold text-gray-900 font-display mb-4">Independent marketing and referral service</h2>
+                <p className="mb-4">
+                  Florida Impact Windows & Doors runs this website to help homeowners learn about impact windows and doors and to introduce them to someone who can do the work. We do not measure openings, pull building permits, or install windows, doors, or shutters. We are not a contractor, and this website is not contractor advertising for Florida Impact Windows & Doors.
+                </p>
+                <p className="mb-4">
+                  When you submit a form, use the chat, or call the phone number on this site, we connect you with an independent contractor who holds a Florida contractor license and who works in your area. Which contractor that is can depend on where the home is. That contractor is a separate business. The license information for the contractor matched to your project is included with your estimate.
+                </p>
+                <p className="mb-4">
+                  The contractor, not Florida Impact Windows & Doors, sets the price, the schedule, and the terms of the work. Warranties on the product come from the manufacturer. Any workmanship coverage is provided by the contractor who performs the installation, and only on the terms that contractor puts in writing. Nothing on this website is itself a quote, a warranty, or a promise of a particular price or date.
+                </p>
+                <p className="mb-4">
+                  Before you agree to any work, get a written estimate from that contractor. You can look up a Florida contractor license, including whether it is current, on the Department of Business and Professional Regulation site at{" "}
+                  <a href="https://www.myfloridalicense.com/wl11.asp" className="text-palm-600 font-medium" target="_blank" rel="noopener noreferrer">myfloridalicense.com</a>.
+                </p>
+                <p>
+                  Names such as PGT, CGI, ES Windows, and Custom Window Systems are used only so you can tell which products are being discussed. Using a manufacturer&apos;s name does not mean Florida Impact Windows & Doors is affiliated with that company, endorsed by it, or an authorized dealer.
                 </p>
               </div>
 
@@ -58,7 +78,7 @@ export default function TermsOfServicePage() {
                   Estimates provided through our website, by phone, or during in-home consultations are provided for informational purposes and are subject to change based on final measurements, product selections, site conditions, permitting requirements, and other factors discovered during the detailed assessment process.
                 </p>
                 <p className="mb-4">
-                  A binding price is established only when a written installation contract is signed by both the customer and an authorized representative of Florida Impact Windows & Doors. We reserve the right to adjust pricing due to changes in manufacturer costs, material availability, or project scope modifications requested by the customer.
+                  A binding price is established only when a written contract is signed with the independent contractor who will perform the work. Florida Impact Windows & Doors does not set that price. The contractor may change the written estimate if manufacturer costs, material availability, or the scope of the project change.
                 </p>
                 <p>
                   Promotional pricing, discounts, and special offers advertised on this Site are subject to specific terms, expiration dates, and eligibility requirements as stated in the promotion details. Promotions may not be combined with other offers unless explicitly stated.
@@ -75,7 +95,7 @@ export default function TermsOfServicePage() {
                   For customers using third-party financing, payment terms are governed by the financing agreement between the customer and the lending institution. Florida Impact Windows & Doors is not a party to the financing agreement and is not responsible for the terms, interest rates, or conditions of any financing arrangement.
                 </p>
                 <p>
-                  Late payments may be subject to interest charges and collection fees as outlined in the installation contract. Florida Impact Windows & Doors reserves the right to suspend work on a project if payment obligations are not met according to the agreed schedule. All prices are quoted in United States dollars.
+                  Late payments may be subject to interest charges and collection fees as outlined in the contractor's installation contract. The contractor, not Florida Impact Windows & Doors, decides whether work pauses if a payment is missed. All prices are quoted in United States dollars.
                 </p>
               </div>
 
@@ -86,7 +106,7 @@ export default function TermsOfServicePage() {
                   Product warranties are provided by the respective manufacturers (PGT, CGI, ES Windows, Custom Window Systems) and are subject to the terms and conditions of each manufacturer&apos;s warranty documentation. Warranty coverage, duration, and exclusions vary by manufacturer and product line. Detailed warranty information is provided in each installation contract and upon project completion.
                 </p>
                 <p className="mb-4">
-                  Florida Impact Windows & Doors provides a separate workmanship warranty for our installation labor as outlined in each installation contract. This workmanship warranty covers defects in our installation work and is separate from the manufacturer product warranty. Specific terms and duration are detailed in the contract.
+                  Workmanship coverage, if any, is provided by the independent contractor who performs the installation, on the terms in that contractor's contract. It is separate from the manufacturer product warranty. Florida Impact Windows & Doors does not install the products and does not issue a labor warranty. Specific terms and duration are detailed in the contract.
                 </p>
                 <p>
                   THIS SITE IS PROVIDED ON AN &quot;AS IS&quot; AND &quot;AS AVAILABLE&quot; BASIS. SOFLO WINDOWS MAKES NO WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT REGARDING THE SITE ITSELF. WE DO NOT WARRANT THAT THE SITE WILL BE UNINTERRUPTED, SECURE, OR ERROR-FREE, OR THAT ANY DEFECTS WILL BE CORRECTED.
