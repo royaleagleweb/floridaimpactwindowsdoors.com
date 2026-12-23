@@ -4,7 +4,7 @@ import PageFaqSection from "@/components/PageFaqSection";
 import { faqPageJsonLd } from "@/lib/faqSchema";
 
 export const metadata: Metadata = {
-  title: "CGI Impact Windows South Florida | Sentinel Dealer-Installer",
+  title: "CGI Impact Windows South Florida | Sentinel Referrals",
   description:
     "Licensed contractors install CGI impact windows in South Florida — Sentinel and Estate for coastal, high-rise, and oversized sliders. Referral service, not the Miami factory. Free estimates. (754) 600-4876.",
   alternates: { canonical: "https://floridaimpactwindowsdoors.com/brands/cgi/" },
@@ -139,7 +139,7 @@ export default function CGIBrandPage() {
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/10 rounded-full px-4 py-1.5 mb-6">
               <span className="w-2 h-2 bg-ocean-400 rounded-full animate-pulse" />
-              <span className="text-sm text-ocean-300 font-medium">Authorized CGI Dealer</span>
+              <span className="text-sm text-ocean-300 font-medium">CGI product referrals</span>
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold font-display text-white leading-tight mb-6">
               CGI Impact Windows{" "}
@@ -385,7 +385,7 @@ export default function CGIBrandPage() {
         <div className="max-w-4xl mx-auto px-4 text-center">
           <span className="inline-block text-sm font-semibold text-palm-600 uppercase tracking-wider mb-3">Your Local CGI Experts</span>
           <h2 className="text-3xl md:text-4xl font-bold font-display text-gray-900 mb-6">
-            Florida Impact Windows & Doors: Your Authorized CGI Dealer
+            Florida Impact Windows & Doors is not a CGI dealer
           </h2>
           <p className="text-lg text-gray-600 mb-6 leading-relaxed max-w-3xl mx-auto">
             CGI publishes a full catalog. Florida Impact Windows & Doors is not a CGI dealer and does not set CGI prices. A licensed contractor measures and installs to CGI's instructions and the Florida Building Code, which is what keeps the manufacturer warranty in force.

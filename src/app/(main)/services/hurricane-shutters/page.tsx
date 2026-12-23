@@ -9,9 +9,9 @@ import { faqPageJsonLd } from "@/lib/faqSchema";
 import { servicePageJsonLd } from "@/lib/serviceSchema";
 
 export const metadata: Metadata = {
-  title: "Hurricane Shutters | Accordion & Roll-Down | Hollywood Installer",
+  title: "Hurricane Shutters | Accordion & Roll-Down | Hollywood Office",
   description:
-    "Hurricane shutters when glass is not the plan: accordion, roll-down, and panels. Code-legal opening protection in HVHZ and Palm Beach. Installed from Hollywood. (754) 600-4876.",
+    "Hurricane shutters when glass is not the plan: accordion, roll-down, and panels. Code-legal opening protection in HVHZ and Palm Beach. A licensed contractor installs. The office is in Hollywood. (754) 600-4876.",
   alternates: { canonical: "/services/hurricane-shutters/" },
 };
 
@@ -121,7 +121,7 @@ export default function HurricaneShuttersPage() {
             servicePageJsonLd({
               name: "Hurricane Shutter Installation",
               description:
-                "Accordion, roll-down, and panel hurricane shutter installation from Hollywood for HVHZ and Palm Beach homes.",
+                "Accordion, roll-down, and panel hurricane shutter installation by a licensed contractor for HVHZ and Palm Beach homes.",
               url: "https://floridaimpactwindowsdoors.com/services/hurricane-shutters/",
               serviceType: "Hurricane shutter installation",
             })

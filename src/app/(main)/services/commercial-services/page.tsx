@@ -11,7 +11,7 @@ import { servicePageJsonLd } from "@/lib/serviceSchema";
 export const metadata: Metadata = {
   title: "Commercial Impact Windows & Storefronts | South Florida",
   description:
-    "Commercial impact windows and doors for storefronts, offices, and multi-family buildings. HVHZ/NOA in Miami-Dade and Broward. Installed from Hollywood. (754) 600-4876.",
+    "Commercial impact windows and doors for storefronts, offices, and multi-family buildings. HVHZ/NOA in Miami-Dade and Broward. A licensed contractor installs. The office is in Hollywood. (754) 600-4876.",
   alternates: { canonical: "https://floridaimpactwindowsdoors.com/services/commercial-services/" },
 };
 
@@ -125,7 +125,7 @@ export default function CommercialServicesPage() {
             servicePageJsonLd({
               name: "Commercial Impact Window and Door Installation",
               description:
-                "Commercial impact windows and doors for storefronts, offices, and multi-family buildings. HVHZ/NOA in Miami-Dade and Broward. Installed from Hollywood.",
+                "Commercial impact windows and doors for storefronts, offices, and multi-family buildings. HVHZ/NOA in Miami-Dade and Broward. A licensed contractor installs. The office is in Hollywood.",
               url: "https://floridaimpactwindowsdoors.com/services/commercial-services/",
               serviceType: "Commercial impact window and door installation",
             })

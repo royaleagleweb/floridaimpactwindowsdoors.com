@@ -6,7 +6,7 @@ import RelatedDoorTypes from "@/components/RelatedDoorTypes";
 export const metadata: Metadata = {
   title: "Impact French Doors | Swing Pair, Tested Glass",
   description:
-    "Impact French doors for lanais and Mizner-style elevations. Count as glazed openings on the wind-mitigation form. Installed from Hollywood. (754) 600-4876.",
+    "Impact French doors for lanais and Mizner-style elevations. Count as glazed openings on the wind-mitigation form. A licensed contractor installs. The office is in Hollywood. (754) 600-4876.",
   alternates: {
     canonical: "https://floridaimpactwindowsdoors.com/services/door-types/french/",
   },

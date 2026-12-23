@@ -11,7 +11,7 @@ import { servicePageJsonLd } from "@/lib/serviceSchema";
 export const metadata: Metadata = {
   title: "Energy Efficient Impact Windows | Low-E Glass | Hollywood",
   description:
-    "Low-E impact windows that cut solar heat and still meet HVHZ or Palm Beach product approval. Installed from Hollywood. Free estimates. (754) 600-4876.",
+    "Low-E impact windows that cut solar heat and still meet HVHZ or Palm Beach product approval. A licensed contractor installs. The office is in Hollywood. Free estimates. (754) 600-4876.",
   alternates: { canonical: "/services/energy-efficient-windows/" },
 };
 
@@ -102,7 +102,7 @@ export default function EnergyEfficientWindowsPage() {
             servicePageJsonLd({
               name: "Energy Efficient Impact Window Installation",
               description:
-                "Low-E impact windows that cut solar heat and still meet HVHZ or Palm Beach product approval. Installed from Hollywood.",
+                "Low-E impact windows that cut solar heat and still meet HVHZ or Palm Beach product approval. A licensed contractor installs. The office is in Hollywood.",
               url: "https://floridaimpactwindowsdoors.com/services/energy-efficient-windows/",
               serviceType: "Energy efficient impact window installation",
             })

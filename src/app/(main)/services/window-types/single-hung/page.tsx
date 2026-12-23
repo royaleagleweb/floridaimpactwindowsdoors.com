@@ -6,7 +6,7 @@ import RelatedWindowTypes from "@/components/RelatedWindowTypes";
 export const metadata: Metadata = {
   title: "Single Hung Impact Windows | Most Common South Florida Style",
   description:
-    "Single-hung impact windows: bottom sash slides, top sash stays fixed. The usual whole-house spec on CBS ranches. Installed from Hollywood. Free estimates. (754) 600-4876.",
+    "Single-hung impact windows: bottom sash slides, top sash stays fixed. The usual whole-house spec on CBS ranches. A licensed contractor installs. The office is in Hollywood. Free estimates. (754) 600-4876.",
   alternates: {
     canonical: "https://floridaimpactwindowsdoors.com/services/window-types/single-hung/",
   },

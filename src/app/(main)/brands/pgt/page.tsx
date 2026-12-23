@@ -4,7 +4,7 @@ import PageFaqSection from "@/components/PageFaqSection";
 import { faqPageJsonLd } from "@/lib/faqSchema";
 
 export const metadata: Metadata = {
-  title: "PGT Impact Windows South Florida | Authorized Dealer-Installer",
+  title: "PGT Impact Windows South Florida | Product Referrals",
   description:
     "Licensed contractors install PGT impact windows in South Florida — not a WinGuard dealer, not the manufacturer. Permits pulled, Hollywood shop. Free estimates. (754) 600-4876.",
   alternates: { canonical: "https://floridaimpactwindowsdoors.com/brands/pgt/" },
@@ -139,7 +139,7 @@ export default function PGTBrandPage() {
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/10 rounded-full px-4 py-1.5 mb-6">
               <span className="w-2 h-2 bg-palm-400 rounded-full animate-pulse" />
-              <span className="text-sm text-palm-300 font-medium">Authorized PGT Dealer</span>
+              <span className="text-sm text-palm-300 font-medium">PGT product referrals</span>
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold font-display text-white leading-tight mb-6">
               PGT Impact Windows{" "}
@@ -410,7 +410,7 @@ export default function PGTBrandPage() {
         <div className="max-w-4xl mx-auto px-4 text-center">
           <span className="inline-block text-sm font-semibold text-palm-600 uppercase tracking-wider mb-3">Your Local PGT Experts</span>
           <h2 className="text-3xl md:text-4xl font-bold font-display text-gray-900 mb-6">
-            Florida Impact Windows & Doors: Your Authorized PGT Dealer in South Florida
+            Florida Impact Windows & Doors is not a PGT dealer
           </h2>
           <p className="text-lg text-gray-600 mb-6 leading-relaxed max-w-3xl mx-auto">
             PGT publishes a wide catalog. Florida Impact Windows & Doors is not an authorized PGT dealer and does not set dealer pricing. A licensed contractor in your area installs to PGT's instructions, which is what keeps a PGT warranty in force. You still get a local introduction and a written estimate.

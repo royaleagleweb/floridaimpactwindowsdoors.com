@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import EstimateRequestForm from "@/components/EstimateRequestForm";
 
 export const metadata: Metadata = {
-  title: "Free Impact Window Estimate | Hollywood Installer, South Florida",
+  title: "Free Impact Window Estimate | Hollywood Office, South Florida",
   description:
     "Free in-home estimate for impact windows and doors. A licensed contractor measures and installs PGT, CGI, ES Windows, and CWS across Miami-Dade, Broward, and Palm Beach. The office is at 3001 N 29th Ave Suite C, Hollywood, FL. Call (754) 600-4876.",
   alternates: { canonical: "/get-estimate/" },

@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Impact Door Types | Florida Impact Windows & Doors",
   description:
-    "Impact sliding glass, French, entry, patio, garage, and storm doors installed from Hollywood. Opening protection is all-or-nothing on the OIR-B1-1802 form. (754) 600-4876.",
+    "Impact sliding glass, French, entry, patio, garage, and storm doors installed by a licensed contractor. The office is in Hollywood. Opening protection is all-or-nothing on the OIR-B1-1802 form. (754) 600-4876.",
   alternates: { canonical: "https://floridaimpactwindowsdoors.com/services/door-types/" },
 };
 

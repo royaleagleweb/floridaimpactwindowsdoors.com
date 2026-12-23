@@ -6,7 +6,7 @@ import RelatedWindowTypes from "@/components/RelatedWindowTypes";
 export const metadata: Metadata = {
   title: "Double Hung Impact Windows | Both Sashes Tilt In",
   description:
-    "Double-hung impact windows: both sashes move and tilt in for cleaning. Common on two-story and historic-look homes. Installed from Hollywood. (754) 600-4876.",
+    "Double-hung impact windows: both sashes move and tilt in for cleaning. Common on two-story and historic-look homes. A licensed contractor installs. The office is in Hollywood. (754) 600-4876.",
   alternates: {
     canonical: "https://floridaimpactwindowsdoors.com/services/window-types/double-hung/",
   },

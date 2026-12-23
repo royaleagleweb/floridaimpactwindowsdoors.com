@@ -8,9 +8,9 @@ import { faqPageJsonLd } from "@/lib/faqSchema";
 import { impactWindowGuides } from "@/lib/guideLinks";
 
 export const metadata: Metadata = {
-  title: "Impact Windows Installation | Hollywood HVHZ Installer",
+  title: "Impact Windows | Hollywood Referral, South Florida",
   description:
-    "Impact window installation from 3001 N 29th Ave Suite C, Hollywood. Miami-Dade and Broward need NOA products; Palm Beach often accepts an FL#. PGT, CGI, ES, CWS. Free estimates. (754) 600-4876.",
+    "Licensed contractors install impact windows. The office is at 3001 N 29th Ave Suite C, Hollywood. Miami-Dade and Broward need NOA products; Palm Beach often accepts an FL#. PGT, CGI, ES, CWS. Free estimates. (754) 600-4876.",
   alternates: { canonical: "/services/impact-windows/" },
 };
 
@@ -117,7 +117,7 @@ export default function ImpactWindowsPage() {
               <span className="text-sm text-palm-300 font-medium">South Florida&apos;s Impact Window Specialists</span>
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold font-display text-white leading-tight mb-6">
-              <span className="gradient-text">Impact Windows</span> Installed from Hollywood
+              <span className="gradient-text">Impact Windows</span> from a Hollywood office
             </h1>
             <p className="text-lg text-gray-300 mb-8 max-w-xl leading-relaxed">
               Impact windows are laminated glass in a tested frame — they stay in the opening after a debris hit so wind and water do not enter the house. Licensed contractors install PGT, CGI, ES Windows, and CWS and pull the permit for Miami-Dade, Broward, and Palm Beach addresses. The office is at 3001 N 29th Ave Suite C, Hollywood.

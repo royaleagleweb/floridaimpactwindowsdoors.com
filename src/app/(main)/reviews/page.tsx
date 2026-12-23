@@ -166,7 +166,7 @@ export default function ReviewsPage() {
               Customer <span className="gradient-text">Reviews</span>
             </h1>
             <p className="text-lg text-gray-300 max-w-2xl leading-relaxed">
-              Homeowner comments about jobs licensed contractors installed from Hollywood. For third-party listings, use Yelp and BBB — we do not invent a 2,500-review total.
+              Homeowner comments about jobs licensed contractors installed by a licensed contractor. The office is in Hollywood. For third-party listings, use Yelp and BBB — we do not invent a 2,500-review total.
             </p>
           </div>
         </div>

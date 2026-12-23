@@ -4,7 +4,7 @@ import PageFaqSection from "@/components/PageFaqSection";
 import { faqPageJsonLd } from "@/lib/faqSchema";
 
 export const metadata: Metadata = {
-  title: "ES Windows Impact Windows South Florida | Local Dealer-Installer",
+  title: "ES Windows Impact Windows South Florida | Local Referrals",
   description:
     "Licensed contractors install ES Windows impact windows in South Florida. South Florida-made aluminum, shorter lead times, HVHZ NOA. Referral service — not the factory. Free estimates. (754) 600-4876.",
   alternates: { canonical: "https://floridaimpactwindowsdoors.com/brands/es-windows/" },
@@ -139,11 +139,11 @@ export default function ESWindowsBrandPage() {
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/10 rounded-full px-4 py-1.5 mb-6">
               <span className="w-2 h-2 bg-sun-400 rounded-full animate-pulse" />
-              <span className="text-sm text-sun-300 font-medium">Authorized ES Windows Dealer</span>
+              <span className="text-sm text-sun-300 font-medium">ES Windows product referrals</span>
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold font-display text-white leading-tight mb-6">
               ES Windows Impact Windows{" "}
-              <span className="gradient-text">from a South Florida Installer</span>
+              <span className="gradient-text">from a South Florida referral service</span>
             </h1>
             <p className="text-lg text-gray-300 mb-8 max-w-2xl leading-relaxed">
               ES is the South Florida-made line licensed contractors install when the job is every opening, not a showroom wall. We are the Hollywood referral service, not a dealer or the installer — the licensed contractor pulls the permit and sets the units. ES builds the frames. If you wanted PGT&apos;s full catalog or CGI&apos;s coastal custom shop, those pages are a click away; this page is the value-and-lead-time argument.
@@ -400,7 +400,7 @@ export default function ESWindowsBrandPage() {
         <div className="max-w-4xl mx-auto px-4 text-center">
           <span className="inline-block text-sm font-semibold text-palm-600 uppercase tracking-wider mb-3">Your Local ES Windows Experts</span>
           <h2 className="text-3xl md:text-4xl font-bold font-display text-gray-900 mb-6">
-            Florida Impact Windows & Doors: Your Authorized ES Windows Dealer
+            Florida Impact Windows & Doors is not an ES Windows dealer
           </h2>
           <p className="text-lg text-gray-600 mb-6 leading-relaxed max-w-3xl mx-auto">
             ES Windows publishes a full product line. Florida Impact Windows & Doors is not an authorized ES Windows dealer and does not set dealer pricing. A licensed contractor can install those products. A licensed contractor in your area handles installation and the permit. You get a written estimate before any work starts.

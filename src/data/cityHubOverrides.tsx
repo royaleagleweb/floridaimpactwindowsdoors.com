@@ -26,12 +26,12 @@ function InlineLink({ href, children }: { href: string; children: ReactNode }) {
 }
 
 export const fortLauderdale: CityPageOverride = {
-  title: "Impact Windows in Fort Lauderdale | Broward HVHZ Installer",
+  title: "Impact Windows in Fort Lauderdale | Broward HVHZ Referrals",
   description:
     "Impact windows in Fort Lauderdale installed from our Hollywood shop. Las Olas, Victoria Park, and beach high-rises sit in Broward HVHZ — Miami-Dade NOA products, City of Fort Lauderdale permit. Free estimates. (754) 600-4876.",
   h1: (
     <>
-      Impact Windows in <span className="gradient-text">Fort Lauderdale</span> — Installed from Hollywood
+      Impact Windows in <span className="gradient-text">Fort Lauderdale</span> — Hollywood office
     </>
   ),
   heroIntro: (
@@ -175,7 +175,7 @@ export const miami: CityPageOverride = {
 export const weston: CityPageOverride = {
   title: "Impact Windows in Weston, FL | Broward HVHZ (Not Coastal)",
   description:
-    "Impact windows in Weston, FL — Weston Hills, The Ridges, Windmill Ranch. Broward HVHZ / NOA products, City of Weston permit, installed from Hollywood. Free estimates. (754) 600-4876.",
+    "Impact windows in Weston, FL — Weston Hills, The Ridges, Windmill Ranch. Broward HVHZ / NOA products, City of Weston permit, installed by a licensed contractor. The office is in Hollywood. Free estimates. (754) 600-4876.",
   h1: (
     <>
       Impact Windows in <span className="gradient-text">Weston</span> — Everglades Fetch, Not Salt Air
@@ -242,7 +242,7 @@ export const weston: CityPageOverride = {
 };
 
 export const pembrokePines: CityPageOverride = {
-  title: "Impact Windows in Pembroke Pines | Broward HVHZ Installer",
+  title: "Impact Windows in Pembroke Pines | Broward HVHZ Referrals",
   description:
     "Impact windows in Pembroke Pines — Chapel Trail, Silver Lakes, Century Village. Broward HVHZ / NOA, City of Pembroke Pines permit, from Hollywood. Free estimates. (754) 600-4876.",
   h1: (
@@ -310,7 +310,7 @@ export const pembrokePines: CityPageOverride = {
 };
 
 export const coralSprings: CityPageOverride = {
-  title: "Impact Windows in Coral Springs | Broward HVHZ Installer",
+  title: "Impact Windows in Coral Springs | Broward HVHZ Referrals",
   description:
     "Impact windows in Coral Springs — Heron Bay, Eagle Trace, Ramblewood. Broward HVHZ / NOA, City of Coral Springs permit, from Hollywood. Free estimates. (754) 600-4876.",
   h1: (
@@ -371,7 +371,7 @@ export const coralSprings: CityPageOverride = {
 };
 
 export const plantation: CityPageOverride = {
-  title: "Impact Windows in Plantation, FL | Broward HVHZ Installer",
+  title: "Impact Windows in Plantation, FL | Broward HVHZ Referrals",
   description:
     "Impact windows in Plantation — Jacaranda, Plantation Acres, Central Park. Broward HVHZ / NOA, City of Plantation permit, from Hollywood. Free estimates. (754) 600-4876.",
   h1: (
@@ -428,7 +428,7 @@ export const plantation: CityPageOverride = {
 };
 
 export const davie: CityPageOverride = {
-  title: "Impact Windows in Davie, FL | Broward HVHZ Installer",
+  title: "Impact Windows in Davie, FL | Broward HVHZ Referrals",
   description:
     "Impact windows in Davie — horse country, Hawkes Bluff, Nova area. Broward HVHZ / NOA, Town of Davie permit, from Hollywood. Free estimates. (754) 600-4876.",
   h1: (
@@ -609,7 +609,7 @@ export const delrayBeach: CityPageOverride = {
 export const westPalmBeach: CityPageOverride = {
   title: "Impact Windows in West Palm Beach | Palm Beach FL# Path",
   description:
-    "Impact windows in West Palm Beach. Palm Beach County is not HVHZ — FL# products are often accepted. El Cid, Flamingo Park, downtown. Installed from Hollywood. Free estimates. (754) 600-4876.",
+    "Impact windows in West Palm Beach. Palm Beach County is not HVHZ — FL# products are often accepted. El Cid, Flamingo Park, downtown. A licensed contractor installs. The office is in Hollywood. Free estimates. (754) 600-4876.",
   h1: (
     <>
       Impact Windows in <span className="gradient-text">West Palm Beach</span> — Not Broward HVHZ
@@ -659,7 +659,7 @@ export const westPalmBeach: CityPageOverride = {
     {
       question: "Do historic West Palm neighborhoods allow impact windows?",
       answer:
-        "El Cid, Flamingo Park, and similar districts typically allow hurricane glass if the profile matches the opening. The board is reviewing look, not whether you may have laminated glass. We provide cut sheets.",
+        "El Cid, Flamingo Park, and similar districts typically allow hurricane glass if the profile matches the opening. The board is reviewing look, not whether you may have laminated glass. The licensed contractor provides cut sheets.",
     },
     {
       question: "Do you drive up from Hollywood for West Palm jobs?",

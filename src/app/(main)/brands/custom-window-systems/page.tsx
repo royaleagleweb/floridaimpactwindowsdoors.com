@@ -129,11 +129,11 @@ export default function CWSBrandPage() {
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/10 rounded-full px-4 py-1.5 mb-6">
               <span className="w-2 h-2 bg-palm-400 rounded-full animate-pulse" />
-              <span className="text-sm text-palm-300 font-medium">Authorized CWS Dealer</span>
+              <span className="text-sm text-palm-300 font-medium">CWS product referrals</span>
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold font-display text-white leading-tight mb-6">
               Custom Window Systems{" "}
-              <span className="gradient-text">Authorized Dealer</span>
+              <span className="gradient-text">Product Referrals</span>
             </h1>
             <p className="text-lg text-gray-300 mb-8 max-w-2xl leading-relaxed">
               CWS is the line we quote when the opening is not a catalog single-hung: a custom shape, a narrow-sightline wall, or a multi-slide that other plants will not stamp. We are the Hollywood office — CWS manufactures; a licensed contractor in your area measures, permits, and sets the unit.
@@ -285,7 +285,7 @@ export default function CWSBrandPage() {
         <div className="max-w-4xl mx-auto px-4 text-center">
           <span className="inline-block text-sm font-semibold text-palm-600 uppercase tracking-wider mb-3">Your Local CWS Experts</span>
           <h2 className="text-3xl md:text-4xl font-bold font-display text-gray-900 mb-6">
-            Florida Impact Windows & Doors: Your Authorized CWS Dealer
+            Florida Impact Windows & Doors is not a CWS dealer
           </h2>
           <p className="text-lg text-gray-600 mb-6 leading-relaxed max-w-3xl mx-auto">
             CWS publishes a full catalog, including custom-fabricated items. Florida Impact Windows & Doors is not an authorized CWS dealer. A licensed contractor installs those products, including large doors and custom shapes, to the manufacturer's instructions.

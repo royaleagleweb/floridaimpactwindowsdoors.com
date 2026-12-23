@@ -6,7 +6,7 @@ import RelatedDoorTypes from "@/components/RelatedDoorTypes";
 export const metadata: Metadata = {
   title: "Impact Sliding Glass Doors | The Opening That Fails the 1802",
   description:
-    "Impact sliding glass doors for lanais and water views. Often the largest opening — and the one that zeros a wind-mitigation credit if skipped. Installed from Hollywood. (754) 600-4876.",
+    "Impact sliding glass doors for lanais and water views. Often the largest opening — and the one that zeros a wind-mitigation credit if skipped. A licensed contractor installs. The office is in Hollywood. (754) 600-4876.",
   alternates: {
     canonical: "https://floridaimpactwindowsdoors.com/services/door-types/sliding-glass/",
   },

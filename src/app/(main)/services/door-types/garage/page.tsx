@@ -6,7 +6,7 @@ import RelatedDoorTypes from "@/components/RelatedDoorTypes";
 export const metadata: Metadata = {
   title: "Impact Garage Doors | The Opening Inspectors Always Check",
   description:
-    "A garage door is an opening. Unprotected, it can fail both the house and the wind-mitigation credit. Impact or reinforced garage doors installed from Hollywood. (754) 600-4876.",
+    "A garage door is an opening. Unprotected, it can fail both the house and the wind-mitigation credit. Impact or reinforced garage doors installed by a licensed contractor. The office is in Hollywood. (754) 600-4876.",
   alternates: {
     canonical: "https://floridaimpactwindowsdoors.com/services/door-types/garage/",
   },

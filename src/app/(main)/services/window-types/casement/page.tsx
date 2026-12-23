@@ -6,7 +6,7 @@ import RelatedWindowTypes from "@/components/RelatedWindowTypes";
 export const metadata: Metadata = {
   title: "Casement Impact Windows | Tightest Seal, Crank Operation",
   description:
-    "Casement impact windows crank outward and seal tighter than a slider. Common on Boca club homes and newer elevations. Installed from Hollywood. (754) 600-4876.",
+    "Casement impact windows crank outward and seal tighter than a slider. Common on Boca club homes and newer elevations. A licensed contractor installs. The office is in Hollywood. (754) 600-4876.",
   alternates: {
     canonical: "https://floridaimpactwindowsdoors.com/services/window-types/casement/",
   },

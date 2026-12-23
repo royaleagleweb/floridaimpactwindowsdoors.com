@@ -9,9 +9,9 @@ import { faqPageJsonLd } from "@/lib/faqSchema";
 import { servicePageJsonLd } from "@/lib/serviceSchema";
 
 export const metadata: Metadata = {
-  title: "Impact Doors | Sliding Glass, French & Entry | Hollywood Installer",
+  title: "Impact Doors | Sliding Glass, French & Entry | Hollywood Office",
   description:
-    "Impact-rated sliding glass, French, and entry doors installed from Hollywood. HVHZ/NOA in Miami-Dade and Broward; FL# often accepted in Palm Beach. Free estimates. (754) 600-4876.",
+    "Impact-rated sliding glass, French, and entry doors installed by a licensed contractor. The office is in Hollywood. HVHZ/NOA in Miami-Dade and Broward; FL# often accepted in Palm Beach. Free estimates. (754) 600-4876.",
   alternates: { canonical: "/services/impact-doors/" },
 };
 
@@ -102,7 +102,7 @@ export default function ImpactDoorsPage() {
             servicePageJsonLd({
               name: "Impact Door Installation",
               description:
-                "Impact-rated sliding glass, French, and entry doors installed from Hollywood. HVHZ/NOA in Miami-Dade and Broward; FL# often accepted in Palm Beach.",
+                "Impact-rated sliding glass, French, and entry doors installed by a licensed contractor. The office is in Hollywood. HVHZ/NOA in Miami-Dade and Broward; FL# often accepted in Palm Beach.",
               url: "https://floridaimpactwindowsdoors.com/services/impact-doors/",
               serviceType: "Impact door installation",
             })
