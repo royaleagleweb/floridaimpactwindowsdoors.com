@@ -10,7 +10,7 @@ import { impactWindowGuides } from "@/lib/guideLinks";
 export const metadata: Metadata = {
   title: "Impact Windows Installation | Hollywood HVHZ Installer",
   description:
-    "Impact window installation from 3000 Stirling Rd, Hollywood. Miami-Dade and Broward need NOA products; Palm Beach often accepts an FL#. PGT, CGI, ES, CWS. Free estimates. (754) 600-4876.",
+    "Impact window installation from 3001 N 29th Ave Suite C, Hollywood. Miami-Dade and Broward need NOA products; Palm Beach often accepts an FL#. PGT, CGI, ES, CWS. Free estimates. (754) 600-4876.",
   alternates: { canonical: "/services/impact-windows/" },
 };
 
@@ -120,7 +120,7 @@ export default function ImpactWindowsPage() {
               <span className="gradient-text">Impact Windows</span> Installed from Hollywood
             </h1>
             <p className="text-lg text-gray-300 mb-8 max-w-xl leading-relaxed">
-              Impact windows are laminated glass in a tested frame — they stay in the opening after a debris hit so wind and water do not enter the house. We install PGT, CGI, ES Windows, and CWS from 3000 Stirling Rd, Hollywood, and pull the permit for Miami-Dade, Broward, and Palm Beach addresses.
+              Impact windows are laminated glass in a tested frame — they stay in the opening after a debris hit so wind and water do not enter the house. We install PGT, CGI, ES Windows, and CWS from 3001 N 29th Ave Suite C, Hollywood, and pull the permit for Miami-Dade, Broward, and Palm Beach addresses.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link
@@ -142,11 +142,12 @@ export default function ImpactWindowsPage() {
             <div>
               <div className="relative rounded-3xl overflow-hidden shadow-2xl shadow-black/30 border border-white/10">
                 <Image
-                  src="/images/windows5.jpg"
+                  src="/images/windows5.webp"
                   alt="Premium impact windows installed on a South Florida home"
                   width={600}
                   height={450}
                   className="w-full h-auto object-cover"
+                  fetchPriority="high"
                   priority
                 />
               </div>
@@ -174,7 +175,7 @@ export default function ImpactWindowsPage() {
               Insurance credit is not automatic. Florida Statute §627.0629 requires carriers to offer wind-mitigation discounts. A licensed inspector documents openings on form OIR-B1-1802 (the April 1, 2026 revision is required for new inspections). Opening protection is all-or-nothing: one leftover unprotected window can zero the credit. The form is typically good for five years if the house is unchanged.
             </p>
             <p>
-              We are the dealer-installer at 3000 Stirling Rd, Hollywood — not PGT, CGI, ES, or CWS. Those factories make the units. We measure, permit, set the anchors on the approval, and leave the paperwork you need for the inspector and, later, the wind-mitigation inspector. See{" "}
+              We are the dealer-installer at 3001 N 29th Ave Suite C, Hollywood — not PGT, CGI, ES, or CWS. Those factories make the units. We measure, permit, set the anchors on the approval, and leave the paperwork you need for the inspector and, later, the wind-mitigation inspector. See{" "}
               <a href="/faq/how-much-do-impact-windows-cost-in-south-florida/">what impact windows cost</a>,{" "}
               <a href="/financing/">financing</a>, and{" "}
               <a href="/brands/pgt/">PGT</a> if you are still choosing a line.

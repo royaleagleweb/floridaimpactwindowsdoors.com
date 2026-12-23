@@ -5,6 +5,8 @@ import ServiceAreaLinks from "@/components/ServiceAreaLinks";
 import RelatedGuides from "@/components/RelatedGuides";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { doorReplacementGuides } from "@/lib/guideLinks";
+import { faqPageJsonLd } from "@/lib/faqSchema";
+import { servicePageJsonLd } from "@/lib/serviceSchema";
 
 export const metadata: Metadata = {
   title: "Door Replacement in South Florida | Impact Sliding, Entry & French Doors",
@@ -92,6 +94,21 @@ const faqs = [
 export default function DoorReplacementPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPageJsonLd(faqs)) }} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            servicePageJsonLd({
+              name: "Door Replacement",
+              description:
+                "Door replacement in Miami-Dade, Broward, and Palm Beach County with impact-rated sliding glass, French, entry, and patio doors.",
+              url: "https://floridaimpactwindowsdoors.com/services/door-replacement/",
+              serviceType: "Impact door replacement",
+            })
+          ),
+        }}
+      />
       {/* Hero Section */}
       <section className="relative min-h-[60vh] flex items-center bg-ocean-950 overflow-hidden">
         <div className="absolute inset-0 bg-grid opacity-40" />
@@ -133,11 +150,12 @@ export default function DoorReplacementPage() {
             <div>
               <div className="relative rounded-3xl overflow-hidden shadow-2xl shadow-black/30 border border-white/10">
                 <Image
-                  src="/images/doors-3.jpg"
-                  alt="Door replacement with impact doors on a South Florida home"
+                  src="/images/doors-3.webp"
+                  alt="Impact sliding glass door replacement on a South Florida patio opening"
                   width={600}
                   height={450}
                   className="w-full h-auto object-cover"
+                  fetchPriority="high"
                   priority
                 />
               </div>
@@ -378,6 +396,7 @@ export default function DoorReplacementPage() {
 
       {/* Service Areas */}
       <ServiceAreaLinks
+        priorityPhrase="impact doors"
         title="Door Replacement Throughout South Florida"
         counties={[
           { county: "Miami-Dade County", cities: ["Miami", "Miami Beach", "Coral Gables", "Hialeah", "Doral", "Aventura", "Pinecrest", "Key Biscayne"], href: "/areas/miami/" },

@@ -3,9 +3,14 @@ import type { Metadata } from "next";
 import { faqPageJsonLd } from "@/lib/faqSchema";
 
 export const metadata: Metadata = {
-  title: "Impact Window Warranties | PGT, CGI, ES, CWS + Labor",
+  title: { absolute: "Impact Window Warranties: PGT, CGI, ES & Labor" },
   description:
-    "Manufacturer product warranties (PGT, CGI, ES Windows, CWS) plus our installation workmanship. We are the Hollywood installer, not the factory. (754) 600-4876.",
+    "What PGT, CGI, ES Windows, and CWS warranties cover on the glass, frame, and hardware — and what our installation workmanship covers after the permit.",
+  openGraph: {
+    title: "Impact Window Warranties: PGT, CGI, ES & Labor",
+    description:
+      "What PGT, CGI, ES Windows, and CWS warranties cover on the glass, frame, and hardware — and what our installation workmanship covers after the permit.",
+  },
   alternates: { canonical: "https://floridaimpactwindowsdoors.com/warranties/" },
 };
 

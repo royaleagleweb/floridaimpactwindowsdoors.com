@@ -37,7 +37,7 @@ export const fortLauderdale: CityPageOverride = {
   heroIntro: (
     <>
       Fort Lauderdale is a service city, not our headquarters. Florida Impact Windows & Doors is based at
-      3000 Stirling Rd in Hollywood. We install impact windows and doors on Las Olas Isles, Victoria Park,
+      3001 N 29th Ave Suite C in Hollywood. We install impact windows and doors on Las Olas Isles, Victoria Park,
       Rio Vista, Coral Ridge, and the beach high-rises — all inside Broward&apos;s High-Velocity Hurricane
       Zone, so the glass needs a current Miami-Dade NOA and a City of Fort Lauderdale permit.
     </>
@@ -85,7 +85,7 @@ export const fortLauderdale: CityPageOverride = {
     {
       question: "Is Florida Impact Windows & Doors based in Fort Lauderdale?",
       answer:
-        "No. The shop and office is at 3000 Stirling Rd, Hollywood, FL 33021. Fort Lauderdale is a core Broward service city — we pull City of Fort Lauderdale permits and install there regularly. Call (754) 600-4876.",
+        "No. The shop and office is at 3001 N 29th Ave Suite C, Hollywood, FL 33020. Fort Lauderdale is a core Broward service city — we pull City of Fort Lauderdale permits and install there regularly. Call (754) 600-4876.",
     },
     {
       question: "Does Fort Lauderdale require Miami-Dade NOA impact windows?",
@@ -113,7 +113,7 @@ export const miami: CityPageOverride = {
     <>
       Miami is Miami-Dade HVHZ from Brickell to Little Havana. Every replacement window and door needs a
       current Miami-Dade Notice of Acceptance and a county (or municipal) permit. We are the installer at
-      3000 Stirling Rd in Hollywood — not a Miami factory and not a brand catalog with the city name
+      3001 N 29th Ave Suite C in Hollywood — not a Miami factory and not a brand catalog with the city name
       swapped in.
     </>
   ),
@@ -162,7 +162,7 @@ export const miami: CityPageOverride = {
     {
       question: "Do you pull Miami-Dade permits from Hollywood?",
       answer:
-        "Yes. Florida Impact Windows & Doors is based at 3000 Stirling Rd, Hollywood, FL 33021, and Miami is a regular service city. We prepare the NOA packet and pull the permit for the address. Call (754) 600-4876.",
+        "Yes. Florida Impact Windows & Doors is based at 3001 N 29th Ave Suite C, Hollywood, FL 33020, and Miami is a regular service city. We prepare the NOA packet and pull the permit for the address. Call (754) 600-4876.",
     },
     {
       question: "Which Miami neighborhoods do you install in?",
@@ -422,7 +422,7 @@ export const plantation: CityPageOverride = {
     {
       question: "Where is the company based?",
       answer:
-        "3000 Stirling Rd, Hollywood, FL 33021. Plantation is a regular Broward service city. Call (754) 600-4876.",
+        "3001 N 29th Ave Suite C, Hollywood, FL 33020. Plantation is a regular Broward service city. Call (754) 600-4876.",
     },
   ],
 };
@@ -664,7 +664,7 @@ export const westPalmBeach: CityPageOverride = {
     {
       question: "Do you drive up from Hollywood for West Palm jobs?",
       answer:
-        "Yes. Florida Impact Windows & Doors is at 3000 Stirling Rd, Hollywood, FL 33021. West Palm Beach is a regular Palm Beach service city. Call (754) 600-4876.",
+        "Yes. Florida Impact Windows & Doors is at 3001 N 29th Ave Suite C, Hollywood, FL 33020. West Palm Beach is a regular Palm Beach service city. Call (754) 600-4876.",
     },
   ],
 };

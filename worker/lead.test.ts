@@ -66,12 +66,12 @@ test("formats landing page leads", () => {
     name: "Grace Hopper",
     phone: "754-555-0199",
     email: "grace@example.com",
-    address: "3000 Stirling Rd",
+    address: "3001 N 29th Ave Suite C",
     service: "Impact Doors",
   });
   assert.ok(bottom);
   assert.match(bottom, /Source: New Lead from Landing Page \(Bottom Form\)/);
-  assert.match(bottom, /Address: 3000 Stirling Rd/);
+  assert.match(bottom, /Address: 3001 N 29th Ave Suite C/);
   assert.match(bottom, /Service: Impact Doors/);
 });
 
@@ -105,7 +105,7 @@ test("formats an estimate request with project details", () => {
     name: "Grace Hopper",
     email: "grace@example.com",
     phone: "754-555-0100",
-    address: "3000 Stirling Rd",
+    address: "3001 N 29th Ave Suite C",
     project_type: "windows",
     openings: "6-10",
     message: "Need this before storm season.",
@@ -114,7 +114,7 @@ test("formats an estimate request with project details", () => {
   assert.ok(message);
   assert.match(message, /Source: New Estimate Request from Get Estimate Page/);
   assert.match(message, /Name: Grace Hopper/);
-  assert.match(message, /Address: 3000 Stirling Rd/);
+  assert.match(message, /Address: 3001 N 29th Ave Suite C/);
   assert.match(message, /Openings: 6-10/);
   assert.match(message, /Project Type: windows/);
   assert.match(message, /Message: Need this before storm season\./);
@@ -129,7 +129,7 @@ test("formats a multi-step quote in a stable field order", () => {
     city: "Hollywood",
     phone: "754-555-0100",
     email: "grace@example.com",
-    address: "3000 Stirling Rd",
+    address: "3001 N 29th Ave Suite C",
     property_type: "Single Family Home",
     openings: "6-10",
     property_age: "10-25 years",

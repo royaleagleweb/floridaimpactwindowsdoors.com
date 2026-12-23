@@ -5,6 +5,8 @@ import ServiceAreaLinks from "@/components/ServiceAreaLinks";
 import RelatedGuides from "@/components/RelatedGuides";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { shutterGuides } from "@/lib/guideLinks";
+import { faqPageJsonLd } from "@/lib/faqSchema";
+import { servicePageJsonLd } from "@/lib/serviceSchema";
 
 export const metadata: Metadata = {
   title: "Hurricane Shutters | Accordion & Roll-Down | Hollywood Installer",
@@ -111,6 +113,21 @@ const faqs = [
 export default function HurricaneShuttersPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPageJsonLd(faqs)) }} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            servicePageJsonLd({
+              name: "Hurricane Shutter Installation",
+              description:
+                "Accordion, roll-down, and panel hurricane shutter installation from Hollywood for HVHZ and Palm Beach homes.",
+              url: "https://floridaimpactwindowsdoors.com/services/hurricane-shutters/",
+              serviceType: "Hurricane shutter installation",
+            })
+          ),
+        }}
+      />
       {/* Hero Section */}
       <section className="relative min-h-[60vh] flex items-center bg-ocean-950 overflow-hidden">
         <div className="absolute inset-0 bg-grid opacity-40" />
@@ -152,11 +169,12 @@ export default function HurricaneShuttersPage() {
             <div>
               <div className="relative rounded-3xl overflow-hidden shadow-2xl shadow-black/30 border border-white/10">
                 <Image
-                  src="/images/windows.jpg"
-                  alt="Hurricane shutters protecting a South Florida home"
+                  src="/images/windows.webp"
+                  alt="Accordion hurricane shutters protecting windows on a South Florida home"
                   width={600}
                   height={450}
                   className="w-full h-auto object-cover"
+                  fetchPriority="high"
                   priority
                 />
               </div>

@@ -1,12 +1,14 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { cities, getCityBySlug, getCitiesByCounty } from "@/data/cities";
+import { cities, getCityBySlug, getCitiesByCounty, isHighVelocityCounty, localServiceAnchors } from "@/data/cities";
 import { getCityPageOverride } from "@/data/cityPageOverrides";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import RelatedGuides from "@/components/RelatedGuides";
 import { faqPageJsonLd } from "@/lib/faqSchema";
 import { guidesForCity } from "@/lib/guideLinks";
+import { ORGANIZATION_ID } from "@/lib/gbp";
+import BuyerAnswers from "@/components/BuyerAnswers";
 
 // ---------------------------------------------------------------------------
 // Static params & metadata
@@ -245,11 +247,9 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
     {
       question: `Are impact windows required by code in ${city.name}, Florida?`,
       answer:
-        city.slug === "port-st-lucie"
-          ? "Port St. Lucie is in St. Lucie County, which is not in the High-Velocity Hurricane Zone. Glazed openings have to be impact-rated or protected with an approved covering only where the address is in the wind-borne debris region. Replacing an exterior window or door still goes through the City of Port St. Lucie. The permit guide explains the difference and links the building department."
-          : city.county === "Palm Beach"
-            ? `${city.name} is in Palm Beach County, which is not in the High-Velocity Hurricane Zone. Glazed openings have to be impact-rated or protected with an approved covering where the address is in the wind-borne debris region. Replacing an exterior window or door is still permit work. The permit guide explains how that line is drawn and links the building departments.`
-            : `${city.name} is in ${city.slug === "dania-beach" ? "Broward" : city.county} County, which is entirely inside the High-Velocity Hurricane Zone. Permitted window and door work has to meet that zone's product-approval rules. An approved impact covering can meet the opening-protection requirement instead of impact glass. The permit guide explains Notices of Acceptance, Florida Product Approval, and who issues the permit.`,
+        !isHighVelocityCounty(jurisdiction)
+          ? `${city.name} is in ${jurisdiction} County, which is not in the High-Velocity Hurricane Zone. Glazed openings have to be impact-rated or protected with an approved covering only where the address is in the wind-borne debris region. Replacing an exterior window or door is still permit work. The permit guide explains how that line is drawn and links the building departments.`
+          : `${city.name} is in ${jurisdiction} County, which is entirely inside the High-Velocity Hurricane Zone. Permitted window and door work has to meet that zone's product-approval rules. An approved impact covering can meet the opening-protection requirement instead of impact glass. The permit guide explains Notices of Acceptance, Florida Product Approval, and who issues the permit.`,
     },
     {
       question: `How long does impact window installation take in ${city.name}?`,
@@ -276,21 +276,13 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
     ],
   };
 
-  const localBusinessSchema = {
+  const cityServiceSchema = {
     "@context": "https://schema.org",
-    "@type": "HomeAndConstructionBusiness",
-    name: "Florida Impact Windows & Doors",
+    "@type": "Service",
+    "@id": `https://floridaimpactwindowsdoors.com/areas/${city.slug}/#service`,
+    name: `Impact window and door installation in ${city.name}, FL`,
     url: `https://floridaimpactwindowsdoors.com/areas/${city.slug}/`,
-    telephone: "+1-754-600-4876",
-    email: "info@floridaimpactwindowsdoors.com",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "3000 Stirling Rd",
-      addressLocality: "Hollywood",
-      addressRegion: "FL",
-      postalCode: "33021",
-      addressCountry: "US",
-    },
+    provider: { "@id": ORGANIZATION_ID },
     areaServed: {
       "@type": "City",
       name: city.name,
@@ -300,14 +292,13 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
         containedIn: { "@type": "State", name: "Florida" },
       },
     },
-    priceRange: "$$",
   };
 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(cityServiceSchema) }} />
 
       {/* Hero Section */}
       <section className="relative bg-ocean-950 overflow-hidden">
@@ -360,6 +351,14 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
           </div>
         </div>
       </section>
+
+      {override?.buyerAnswers ? (
+        <BuyerAnswers
+          heading={override.buyerAnswers.heading}
+          intro={override.buyerAnswers.intro}
+          items={override.buyerAnswers.items}
+        />
+      ) : null}
 
       {/* Why City Homeowners Need Impact Windows */}
       <section className="py-20 bg-white">
@@ -601,21 +600,13 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
                 )}
                 {override ? (
                   <p>{override.codeParagraph}</p>
-                ) : city.slug === "port-st-lucie" ? (
+                ) : isHighVelocityCounty(jurisdiction) ? (
                   <p>
-                    Port St. Lucie is in St. Lucie County, which is outside the High-Velocity Hurricane Zone. The HVHZ is Broward and Miami-Dade only. Whether a lot is in the wind-borne debris region depends on the code wind map for that address, and the City of Port St. Lucie building department is who permits work inside the city.
-                  </p>
-                ) : city.slug === "dania-beach" ? (
-                  <p>
-                    Dania Beach is in Broward County, so the whole city is inside the High-Velocity Hurricane Zone. Exterior windows and doors permitted here need an approval that covers HVHZ use, and the city building department issues the permit.
-                  </p>
-                ) : city.county === "Palm Beach" ? (
-                  <p>
-                    {city.name} is in Palm Beach County, which is outside the High-Velocity Hurricane Zone. The HVHZ is Broward and Miami-Dade only. Coastal and higher-wind parts of Palm Beach County are in the wind-borne debris region, and some inland addresses are not. The building department for the address confirms which rule applies.
+                    {city.name} is in {jurisdiction} County, which is inside the High-Velocity Hurricane Zone under the Florida Building Code. Exterior windows and doors in this zone need an approval that covers HVHZ use, and the permit comes from the building department for the address.
                   </p>
                 ) : (
                   <p>
-                    {city.name} is in {city.county} County, which is inside the High-Velocity Hurricane Zone under the Florida Building Code. Exterior windows and doors in this zone need an approval that covers HVHZ use, and the permit comes from the building department for the address.
+                    {city.name} is in {jurisdiction} County, which is outside the High-Velocity Hurricane Zone. The HVHZ is Broward and Miami-Dade only. Whether a lot is in the wind-borne debris region depends on the code wind map for that address. A Florida Product Approval is often the document the building department asks for, and the department for the address issues the permit.
                   </p>
                 )}
                 <p>
@@ -679,7 +670,10 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
                 <div className="flex justify-between items-center py-3 border-b border-gray-100">
                   <dt className="text-gray-500 font-medium">Hurricane Zone</dt>
                   <dd className="text-gray-900 font-semibold text-right max-w-[60%]">
-                    {override?.hurricaneZone ?? "HVHZ"}
+                    {override?.hurricaneZone ??
+                      (isHighVelocityCounty(jurisdiction)
+                        ? "HVHZ"
+                        : "Not HVHZ")}
                   </dd>
                 </div>
                 <div className="flex justify-between items-center py-3 border-b border-gray-100">
@@ -687,7 +681,10 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
                     Building Code
                   </dt>
                   <dd className="text-gray-900 font-semibold text-right max-w-[60%]">
-                    {override?.buildingCodeNote ?? "Florida Building Code 7th Ed."}
+                    {override?.buildingCodeNote ??
+                      (isHighVelocityCounty(jurisdiction)
+                        ? "Florida Building Code 7th Ed."
+                        : "Florida Building Code · FL# often accepted")}
                   </dd>
                 </div>
                 {city.zipCodes && city.zipCodes.length > 0 && (
@@ -753,7 +750,7 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
                 >
                   <div>
                     <h3 className="font-bold text-gray-900 group-hover:text-palm-600 transition-colors font-display">
-                      {nearby.name}
+                      {localServiceAnchors[nearby.slug] ?? nearby.name}
                     </h3>
                     {nearby.population && (
                       <p className="text-sm text-gray-500">
@@ -780,7 +777,7 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
                     href={`/areas/${nearby.slug}/`}
                     className="text-sm text-palm-700 hover:underline"
                   >
-                    {nearby.name}
+                    {localServiceAnchors[nearby.slug] ?? nearby.name}
                   </Link>
                 ))}
               </div>

@@ -5,11 +5,17 @@ import HeroLeadForm from "@/components/HeroLeadForm";
 import StickyMobileCTA from "@/components/StickyMobileCTA";
 import HowItWorks from "@/components/HowItWorks";
 import { homeGuides } from "@/lib/guideLinks";
+import { GOOGLE_REVIEW_URL } from "@/lib/gbp";
 
 export const metadata: Metadata = {
-  title: "Impact Windows & Doors Hollywood | Serving South Florida",
+  title: { absolute: "Impact Windows & Doors in South Florida" },
   description:
-    "Premium impact windows & doors at affordable prices. Serving Broward & Palm Beach County. A+ BBB rating, 5-star reviews. HVHZ experts. Call (754) 600-4876.",
+    "Impact windows and doors for homes in Miami-Dade, Broward, and Palm Beach. Hurricane-rated installation and free in-home estimates. Call (754) 600-4876.",
+  openGraph: {
+    title: "Impact Windows & Doors in South Florida",
+    description:
+      "Impact windows and doors for homes in Miami-Dade, Broward, and Palm Beach. Hurricane-rated installation and free in-home estimates. Call (754) 600-4876.",
+  },
   alternates: { canonical: "https://floridaimpactwindowsdoors.com/" },
 };
 
@@ -72,8 +78,8 @@ export default function HomePage() {
   const homeSchema = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    name: "Impact Windows & Doors Hollywood | Serving South Florida",
-    description: "South Florida's premier impact window and door installation company. Hurricane-rated protection for homes in Miami-Dade, Broward & Palm Beach County.",
+    name: "Impact Windows & Doors in South Florida",
+    description: "Impact windows and doors for homes in Miami-Dade, Broward, and Palm Beach County. Hurricane-rated installation and free in-home estimates.",
     url: "https://floridaimpactwindowsdoors.com/",
     isPartOf: { "@type": "WebSite", name: "Florida Impact Windows & Doors", url: "https://floridaimpactwindowsdoors.com" },
   };
@@ -144,11 +150,13 @@ export default function HomePage() {
       <section id="hero" className="relative overflow-hidden min-h-[680px] lg:min-h-[820px]">
         <div className="absolute inset-0">
           <Image
-            src="/images/hero-bg.jpg"
+            src="/images/hero-bg.webp"
             alt="South Florida home with impact sliding glass doors at dusk"
-            fill
-            className="object-cover object-[center_35%] scale-[1.02]"
+            width={1600}
+            height={1067}
+            className="absolute inset-0 h-full w-full object-cover object-[center_35%] scale-[1.02]"
             priority
+            fetchPriority="high"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#0d1b33]/70 via-[#0d1b33]/28 to-transparent" />
           <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#0d1b33]/35 to-transparent" />
@@ -166,7 +174,11 @@ export default function HomePage() {
                 <span className="text-[#e8930f]">Affordable Prices</span>
               </h1>
               <p className="hero-description text-lg md:text-xl text-white/90 mb-5 max-w-xl leading-relaxed" data-speakable="true">
-                Protect your home with high-quality impact windows installed by HVHZ experts. We measure, permit, and install from 3000 Stirling Rd in Hollywood — serving Miami-Dade, Broward, and Palm Beach.
+                Florida Impact Windows &amp; Doors installs hurricane impact windows and doors from 3001 N 29th Ave Suite C, Hollywood. Miami-Dade and Broward jobs generally need a current Miami-Dade NOA; Palm Beach often accepts an FL#. Laminated impact glass also cuts street noise — a common reason Hollywood and other busy-road homes call. We measure, permit, and install across Miami-Dade, Broward, and Palm Beach. For the city itself, see{" "}
+                <Link href="/areas/hollywood/" className="underline underline-offset-4 decoration-white/40 hover:decoration-[#e8930f]">
+                  impact windows in Hollywood
+                </Link>
+                .
               </p>
               <p className="text-base text-white/75 mb-10 max-w-xl leading-relaxed">
                 Every project installed by our own team, led by one of our owners &mdash; no shortcuts. Florida&apos;s most trusted brands for impact windows and doors.
@@ -196,7 +208,7 @@ export default function HomePage() {
             <div>
               <h3 className="text-white/50 font-semibold text-xs uppercase tracking-[0.18em] mb-5">Hollywood installer</h3>
               <ul className="space-y-5 text-white/80 leading-relaxed text-[17px]">
-                <li>Florida Impact Windows &amp; Doors is the installer at 3000 Stirling Rd, Hollywood, FL 33021 — (754) 600-4876.</li>
+                <li>Florida Impact Windows &amp; Doors is the installer at 3001 N 29th Ave Suite C, Hollywood, FL 33020 — (754) 600-4876.</li>
                 <li>We are not PGT, CGI, ES Windows, or CWS. Those factories make the units; we measure, permit, and set them in Miami-Dade, Broward, and Palm Beach.</li>
               </ul>
             </div>
@@ -298,7 +310,7 @@ export default function HomePage() {
               },
               {
                 title: "Noise Reduction",
-                desc: "Laminated impact windows achieve a sound reduction of approximately 50\u201370%. The interlayer within laminated glass helps dampen sound vibrations, significantly reducing the transmission of exterior noise.",
+                desc: "If you live near a busy road, laminated impact glass is the usual first step. The interlayer dampens sound; homeowners typically notice a quieter interior after the original single-pane or aluminum windows come out. See the noise guide for Hollywood and other street-facing houses.",
                 icon: (
                   <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
@@ -322,6 +334,11 @@ export default function HomePage() {
                 </div>
                 <h3 className="text-xl font-bold text-[#0d1b33] font-display mb-3 tracking-tight">{item.title}</h3>
                 <p className="text-gray-600 leading-relaxed text-[15px]">{item.desc}</p>
+                {item.title === "Noise Reduction" ? (
+                  <Link href="/blog/noise-reduction-impact-windows-south-florida/" className="inline-flex mt-4 text-sm font-semibold text-[#0d1b33] border-b border-[#0d1b33]/20 hover:border-[#e8930f] hover:text-[#e8930f] transition-colors">
+                    Read the noise-reduction guide
+                  </Link>
+                ) : null}
               </div>
             ))}
           </div>
@@ -335,20 +352,26 @@ export default function HomePage() {
           <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-10 border-t border-white/10 pt-14">
             <div className="max-w-xl">
               <h2 className="home-title text-4xl md:text-5xl text-white">Ready to Get Started?</h2>
-              <p className="text-white/65 mt-4 text-lg">Schedule your free in-home consultation today.</p>
+              <p className="text-white/65 mt-4 text-lg">Schedule your free in-home consultation today, or visit our <Link href="/contact/" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-[#e8930f]">contact page</Link> for the Hollywood showroom, hours, and email.</p>
             </div>
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+            <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3">
               <a
                 href="tel:+17546004876"
-                className="inline-flex items-center justify-center bg-[#e8930f] hover:bg-[#d17d04] text-white px-8 py-4 rounded-full font-bold text-lg transition-colors"
+                className="inline-flex items-center justify-center whitespace-nowrap bg-[#e8930f] hover:bg-[#d17d04] text-white px-8 py-4 rounded-full font-bold text-lg transition-colors"
               >
                 (754) 600-4876
               </a>
               <Link
                 href="/get-estimate/"
-                className="inline-flex items-center justify-center border border-white/20 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/5 transition-colors"
+                className="inline-flex items-center justify-center whitespace-nowrap border border-white/20 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/5 transition-colors"
               >
                 Get Your Free Estimate
+              </Link>
+              <Link
+                href="/contact/"
+                className="inline-flex items-center justify-center whitespace-nowrap border border-white/20 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/5 transition-colors"
+              >
+                Contact Us
               </Link>
             </div>
           </div>
@@ -370,7 +393,7 @@ export default function HomePage() {
             <div className="lg:col-span-2 space-y-8">
               <div className="home-card overflow-hidden grid md:grid-cols-2">
                 <div className="relative h-72 md:h-auto min-h-[320px]">
-                  <Image src="/images/windows.jpg" alt="South Florida home with impact windows installed" fill loading="lazy" className="object-cover" />
+                  <Image src="/images/windows.webp" alt="South Florida home with impact windows installed" width={1168} height={784} loading="lazy" className="absolute inset-0 h-full w-full object-cover" />
                 </div>
                 <div className="p-8 md:p-10 flex flex-col justify-center">
                   <p className="text-xs font-semibold uppercase tracking-[0.16em] text-gray-500 mb-4">
@@ -456,22 +479,23 @@ export default function HomePage() {
           </div>
           <div className="grid grid-cols-12 gap-4 md:gap-5">
             {[
-              { src: "/images/doors-2.jpg", alt: "Impact door installation crew working on Fort Lauderdale home", className: "col-span-12 md:col-span-7 h-[280px] md:h-[460px]" },
-              { src: "/images/windows4.jpg", alt: "Completed impact window installation on South Florida home with palm trees", className: "col-span-12 md:col-span-5 h-[280px] md:h-[460px]" },
-              { src: "/images/doors4.jpg", alt: "Aerial view of full impact window and door replacement project", className: "col-span-6 md:col-span-4 h-[220px] md:h-[320px]" },
-              { src: "/images/windows6.jpg", alt: "Installation crew installing impact windows on residential home", className: "col-span-6 md:col-span-4 h-[220px] md:h-[320px]" },
-              { src: "/images/doors5.jpg", alt: "Professional crew installing impact doors on Florida home", className: "col-span-12 md:col-span-4 h-[220px] md:h-[320px]" },
-              { src: "/images/windows.jpg", alt: "Completed impact window installation on two-story Florida home", className: "col-span-12 md:col-span-8 h-[240px] md:h-[360px]" },
-              { src: "/images/impact-doors.jpg", alt: "Impact door installation in progress on South Florida residence", className: "col-span-6 md:col-span-4 h-[240px] md:h-[360px]" },
-              { src: "/images/picture-window.jpg", alt: "Large impact picture window installed on Florida home", className: "col-span-6 md:col-span-12 h-[240px] md:h-[380px]" },
+              { src: "/images/doors-2.webp", alt: "Impact door installation crew working on Fort Lauderdale home", width: 1168, height: 784, className: "col-span-12 md:col-span-7 h-[280px] md:h-[460px]" },
+              { src: "/images/windows4.webp", alt: "Completed impact window installation on South Florida home with palm trees", width: 1168, height: 784, className: "col-span-12 md:col-span-5 h-[280px] md:h-[460px]" },
+              { src: "/images/doors4.webp", alt: "Aerial view of full impact window and door replacement project", width: 1168, height: 784, className: "col-span-6 md:col-span-4 h-[220px] md:h-[320px]" },
+              { src: "/images/windows6.webp", alt: "Installation crew installing impact windows on residential home", width: 1168, height: 784, className: "col-span-6 md:col-span-4 h-[220px] md:h-[320px]" },
+              { src: "/images/doors5.webp", alt: "Professional crew installing impact doors on Florida home", width: 1168, height: 784, className: "col-span-12 md:col-span-4 h-[220px] md:h-[320px]" },
+              { src: "/images/windows.webp", alt: "Completed impact window installation on two-story Florida home", width: 1168, height: 784, className: "col-span-12 md:col-span-8 h-[240px] md:h-[360px]" },
+              { src: "/images/impact-doors.webp", alt: "Impact door installation in progress on South Florida residence", width: 1168, height: 784, className: "col-span-6 md:col-span-4 h-[240px] md:h-[360px]" },
+              { src: "/images/picture-window.webp", alt: "Large impact picture window installed on Florida home", width: 1168, height: 784, className: "col-span-6 md:col-span-12 h-[240px] md:h-[380px]" },
             ].map((img) => (
               <figure key={img.src} className={`group relative overflow-hidden rounded-[1.25rem] ${img.className}`}>
                 <Image
                   src={img.src}
                   alt={img.alt}
-                  fill
+                  width={img.width}
+                  height={img.height}
                   loading="lazy"
-                  className="object-cover group-hover:scale-[1.03] transition-transform duration-700"
+                  className="absolute inset-0 h-full w-full object-cover group-hover:scale-[1.03] transition-transform duration-700"
                 />
                 <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0d1b33]/75 via-[#0d1b33]/20 to-transparent px-5 pb-4 pt-16">
                   <p className="text-white text-sm leading-snug">{img.alt}</p>
@@ -706,11 +730,12 @@ export default function HomePage() {
             </div>
             <div className="relative h-80 lg:h-[540px] rounded-[1.25rem] overflow-hidden">
               <Image
-                src="/images/doors-3.jpg"
+                src="/images/doors-3.webp"
                 alt="Florida Impact Windows and Doors professional installation team installing hurricane rated impact doors in Fort Lauderdale home"
-                fill
+                width={1168}
+                height={784}
                 loading="lazy"
-                className="object-cover"
+                className="absolute inset-0 h-full w-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#0d1b33]/50 to-transparent" />
               <div className="absolute bottom-6 left-6 right-6">
@@ -756,13 +781,21 @@ export default function HomePage() {
               </div>
             ))}
           </div>
-          <div className="mt-12">
-            <Link href="/reviews/" className="inline-flex items-center gap-2 text-[#0d1b33] font-semibold border-b border-[#0d1b33]/20 pb-0.5 hover:border-[#e8930f] hover:text-[#e8930f] transition-colors">
+          <div className="mt-12 flex flex-col sm:flex-row sm:items-center gap-4">
+            <Link href="/reviews/" className="inline-flex items-center gap-2 min-h-11 text-[#0d1b33] font-semibold border-b border-[#0d1b33]/20 pb-0.5 hover:border-[#e8930f] hover:text-[#e8930f] transition-colors">
               Read All Reviews
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
               </svg>
             </Link>
+            <a
+              href={GOOGLE_REVIEW_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 border border-[#0d1b33]/20 text-[#0d1b33] px-5 py-2.5 rounded-full text-sm font-semibold hover:border-[#e8930f] hover:text-[#e8930f] transition-colors"
+            >
+              Leave us a Google review
+            </a>
           </div>
         </div>
       </section>
@@ -774,7 +807,7 @@ export default function HomePage() {
               We Serve These Counties
             </h2>
             <p className="text-gray-600 text-lg leading-relaxed">
-              We install from 3000 Stirling Rd in Hollywood. Miami-Dade and Broward are HVHZ. Palm Beach is a wind-borne debris region — Fort Lauderdale is a service city, not our headquarters.
+              We install from 3001 N 29th Ave Suite C in Hollywood. Miami-Dade and Broward are HVHZ. Palm Beach is a wind-borne debris region — Fort Lauderdale is a service city, not our headquarters.
             </p>
           </div>
           <div className="grid md:grid-cols-3 gap-7">

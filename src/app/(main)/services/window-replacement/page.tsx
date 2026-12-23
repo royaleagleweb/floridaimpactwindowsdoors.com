@@ -5,6 +5,8 @@ import ServiceAreaLinks from "@/components/ServiceAreaLinks";
 import RelatedGuides from "@/components/RelatedGuides";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { windowReplacementGuides } from "@/lib/guideLinks";
+import { faqPageJsonLd } from "@/lib/faqSchema";
+import { servicePageJsonLd } from "@/lib/serviceSchema";
 
 export const metadata: Metadata = {
   title: "Window Replacement | Impact Glass from Hollywood",
@@ -110,6 +112,21 @@ const faqs = [
 export default function WindowReplacementPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPageJsonLd(faqs)) }} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            servicePageJsonLd({
+              name: "Window Replacement",
+              description:
+                "Replace aging aluminum or jalousie windows with permitted impact glass. Miami-Dade/Broward NOA path; Palm Beach often FL#.",
+              url: "https://floridaimpactwindowsdoors.com/services/window-replacement/",
+              serviceType: "Impact window replacement",
+            })
+          ),
+        }}
+      />
       {/* Hero Section */}
       <section className="relative min-h-[60vh] flex items-center bg-ocean-950 overflow-hidden">
         <div className="absolute inset-0 bg-grid opacity-40" />
@@ -151,11 +168,12 @@ export default function WindowReplacementPage() {
             <div>
               <div className="relative rounded-3xl overflow-hidden shadow-2xl shadow-black/30 border border-white/10">
                 <Image
-                  src="/images/windows6.jpg"
-                  alt="Window replacement with impact windows on a South Florida home"
+                  src="/images/windows6.webp"
+                  alt="Replacement impact windows installed in an existing South Florida home opening"
                   width={600}
                   height={450}
                   className="w-full h-auto object-cover"
+                  fetchPriority="high"
                   priority
                 />
               </div>

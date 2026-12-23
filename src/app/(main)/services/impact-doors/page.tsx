@@ -5,6 +5,8 @@ import ServiceAreaLinks from "@/components/ServiceAreaLinks";
 import RelatedGuides from "@/components/RelatedGuides";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { impactDoorGuides } from "@/lib/guideLinks";
+import { faqPageJsonLd } from "@/lib/faqSchema";
+import { servicePageJsonLd } from "@/lib/serviceSchema";
 
 export const metadata: Metadata = {
   title: "Impact Doors | Sliding Glass, French & Entry | Hollywood Installer",
@@ -92,6 +94,21 @@ const faqs = [
 export default function ImpactDoorsPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPageJsonLd(faqs)) }} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            servicePageJsonLd({
+              name: "Impact Door Installation",
+              description:
+                "Impact-rated sliding glass, French, and entry doors installed from Hollywood. HVHZ/NOA in Miami-Dade and Broward; FL# often accepted in Palm Beach.",
+              url: "https://floridaimpactwindowsdoors.com/services/impact-doors/",
+              serviceType: "Impact door installation",
+            })
+          ),
+        }}
+      />
       {/* Hero Section */}
       <section className="relative min-h-[60vh] flex items-center bg-ocean-950 overflow-hidden">
         <div className="absolute inset-0 bg-grid opacity-40" />
@@ -133,11 +150,12 @@ export default function ImpactDoorsPage() {
             <div>
               <div className="relative rounded-3xl overflow-hidden shadow-2xl shadow-black/30 border border-white/10">
                 <Image
-                  src="/images/impact-doors.jpg"
-                  alt="Premium impact doors installed on a South Florida home"
+                  src="/images/impact-doors.webp"
+                  alt="Impact-rated sliding glass and entry doors installed on a South Florida home by Florida Impact Windows and Doors"
                   width={600}
                   height={450}
                   className="w-full h-auto object-cover"
+                  fetchPriority="high"
                   priority
                 />
               </div>
@@ -293,6 +311,7 @@ export default function ImpactDoorsPage() {
 
       {/* Service Areas */}
       <ServiceAreaLinks
+        priorityPhrase="impact doors"
         title="Impact Door Installation Throughout South Florida"
         subtitle="From oceanfront condos in Miami Beach to lakeside estates in Wellington, we install impact doors across the entire tri-county region."
         counties={[
