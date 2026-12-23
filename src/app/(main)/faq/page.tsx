@@ -148,7 +148,7 @@ export default function FAQPage() {
             <p className="text-lg text-gray-300 max-w-2xl leading-relaxed">
               First sentence answers the question. Cost, HVHZ vs Palm Beach FL#,
               OIR-B1-1802 insurance credits, My Safe Florida Home, and
-              installation — from the installer at 3001 N 29th Ave Suite C, Hollywood.
+              installation — by a licensed contractor. The office is at 3001 N 29th Ave Suite C, Hollywood.
             </p>
           </div>
         </div>
@@ -430,8 +430,8 @@ export default function FAQPage() {
             Still Have Questions?
           </h2>
           <p className="text-lg text-gray-300 mb-8 max-w-2xl mx-auto">
-            Our impact window experts are ready to help. Schedule a free in-home
-            consultation and get all your questions answered in person.
+            A licensed contractor can answer installation questions. Request a free in-home
+            estimate and get those questions answered in person.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link
