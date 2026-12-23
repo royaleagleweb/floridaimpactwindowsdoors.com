@@ -231,6 +231,15 @@ export default function OurProcessPage() {
                       <span className="text-xs font-semibold bg-ocean-100 text-ocean-700 px-3 py-1 rounded-full">{step.duration}</span>
                     </div>
                     <p className="text-gray-600 leading-relaxed mb-6 text-lg">{step.description}</p>
+                    {step.step === "04" && (
+                      <p className="text-gray-600 leading-relaxed mb-6">
+                        Which counties are in the HVHZ, and which building department issues the permit, is covered in the{" "}
+                        <Link href="/hvhz-window-door-permits/" className="text-palm-700 font-semibold underline underline-offset-2">
+                          window and door permit guide
+                        </Link>
+                        .
+                      </p>
+                    )}
                     <div className="bg-gray-50 rounded-2xl p-6 border border-gray-100">
                       <h4 className="text-sm font-bold text-gray-900 uppercase tracking-wider mb-4">What&apos;s Included</h4>
                       <ul className="space-y-2">

@@ -65,6 +65,7 @@ const mainPages = [
 const resources = [
   { name: "Financing Options", href: "/financing/" },
   { name: "Hurricane Tips", href: "/hurricane-tips/" },
+  { name: "HVHZ and Window & Door Permits", href: "/hvhz-window-door-permits/" },
   { name: "Contractor Checklist", href: "/contractor-checklist/" },
   { name: "How Installation Works", href: "/our-process/" },
   { name: "Warranty Information", href: "/warranties/" },

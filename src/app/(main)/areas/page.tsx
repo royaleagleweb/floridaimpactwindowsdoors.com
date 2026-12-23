@@ -79,7 +79,11 @@ export default function AreasPage() {
               <span className="gradient-text">Service Areas</span>
             </h1>
             <p className="text-lg text-gray-300 max-w-2xl leading-relaxed">
-              Florida Impact Windows & Doors serves homeowners across Miami-Dade, Broward, and Palm Beach counties, and Port St. Lucie in St. Lucie County. Find your city below.
+              Florida Impact Windows & Doors connects homeowners across Miami-Dade, Broward, and Palm Beach counties, and Port St. Lucie in St. Lucie County, with a licensed contractor for impact window and door projects. Find your city below. County permit rules, including which counties are in the High-Velocity Hurricane Zone, are in the{" "}
+              <Link href="/hvhz-window-door-permits/" className="text-palm-300 underline underline-offset-4 hover:text-white">
+                window and door permit guide
+              </Link>
+              .
             </p>
           </div>
         </div>
