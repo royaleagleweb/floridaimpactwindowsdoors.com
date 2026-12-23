@@ -304,7 +304,7 @@ export default function ESWindowsBrandPage() {
               remains the pick when the opening itself is the problem — ocean fetch, high-rise DP, a slider other plants will not stamp.
             </p>
             <p>
-              HVHZ (Hollywood, Miramar, the rest of Broward and Miami-Dade) still means a current NOA on the exact unit. Palm Beach (Boca Raton) is a wind-borne debris region, not HVHZ — an FL# is often enough. ES products licensed contractors install are built for that South Florida paperwork. The licensed contractor pulls the permit from 3000 Stirling Rd. You are not buying a box of glass from a website.
+              HVHZ (Hollywood, Miramar, the rest of Broward and Miami-Dade) still means a current NOA on the exact unit. Palm Beach (Boca Raton) is a wind-borne debris region, not HVHZ — an FL# is often enough. ES products licensed contractors install are built for that South Florida paperwork. The licensed contractor pulls the permit. The office is at 3001 N 29th Ave Suite C. You are not buying a box of glass from a website.
             </p>
           </div>
         </div>

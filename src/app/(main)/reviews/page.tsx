@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { GOOGLE_MAPS_LISTING_URL, GOOGLE_REVIEW_URL } from "@/lib/gbp";
 
 export const metadata: Metadata = {
   title: "Customer Reviews | Florida Impact Windows & Doors",
@@ -111,24 +112,24 @@ const stats = [
   { value: "A+", label: "BBB Rating" },
   { value: "DBPR", label: "Verify the contractor license" },
   { value: "Yelp", label: "Public Reviews" },
-  { value: "Hollywood", label: "Shop on Stirling Rd" },
+  { value: "Hollywood", label: "Shop on N 29th Ave" },
 ];
 
 const reviewFaqs = [
   {
     question: "Where can I read independent reviews?",
     answer:
-      "Read our Yelp listing and BBB profile (both linked in the site footer and organization schema). We do not publish a made-up aggregate star count or a 2,500-review total on this page.",
+      "Read our Google Business Profile, Yelp listing, and BBB profile. We do not publish a made-up aggregate star count or a 2,500-review total on this page.",
   },
   {
     question: "Are the comments on this page named customers?",
     answer:
-      "The quotes below are labeled as customer comments, not as a Google aggregate. We do not invent last names or star totals to dress up JSON-LD.",
+      "The quotes above are labeled as customer comments, not as a Google aggregate. We do not invent last names or star totals to dress up JSON-LD.",
   },
   {
     question: "How do I get an estimate after reading reviews?",
     answer:
-      "Request a free in-home estimate or call (754) 600-4876. The shop is at 3000 Stirling Rd, Hollywood, FL 33021.",
+      "Request a free in-home estimate or call (754) 600-4876. The shop is at 3001 N 29th Ave Suite C, Hollywood, FL 33020.",
   },
 ];
 
@@ -215,6 +216,35 @@ export default function ReviewsPage() {
       </section>
 
       <section className="py-16 bg-white">
+        <div className="max-w-3xl mx-auto px-4 text-center">
+          <h2 className="text-3xl font-bold font-display text-gray-900 mb-4">
+            Worked with us? Leave a Google review
+          </h2>
+          <p className="text-gray-600 leading-relaxed mb-8">
+            If we already finished your windows or doors, a Google review helps the next homeowner. These on-page quotes are customer comments, not a Google aggregate.
+          </p>
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+            <a
+              href={GOOGLE_REVIEW_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 bg-gradient-to-r from-palm-500 to-palm-600 text-white px-8 py-3 rounded-full font-semibold hover:from-palm-600 hover:to-palm-700 transition-all"
+            >
+              Leave a Google review
+            </a>
+            <a
+              href={GOOGLE_MAPS_LISTING_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 text-palm-600 font-semibold hover:text-palm-700"
+            >
+              See our Google Business Profile
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4 space-y-6">
           {reviewFaqs.map((faq) => (
             <div key={faq.question}>
@@ -233,7 +263,7 @@ export default function ReviewsPage() {
             Join Our Growing List of Happy Customers
           </h2>
           <p className="text-lg text-white/80 mb-8 max-w-2xl mx-auto">
-            Schedule a free in-home estimate from 3000 Stirling Rd, Hollywood. Call (754) 600-4876.
+            Schedule a free in-home estimate from 3001 N 29th Ave Suite C, Hollywood. Call (754) 600-4876.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link

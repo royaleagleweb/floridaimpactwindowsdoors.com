@@ -15,7 +15,7 @@ const brands = [
     name: "PGT WinGuard",
     href: "/brands/pgt/",
     summary:
-      "The usual whole-house catalog when a Broward or Palm Beach home needs vinyl and aluminum, windows and doors, on one permit set. We are the Hollywood office — PGT manufactures in Venice.",
+      "The usual whole-house catalog when a Broward or Palm Beach home needs vinyl and aluminum, windows and doors, on one permit set. The office is in Hollywood. PGT manufactures in Venice.",
   },
   {
     name: "CGI",
@@ -65,7 +65,7 @@ export default function BrandsPage() {
               Impact window brands licensed contractors install in South Florida
             </h1>
             <p className="text-lg text-gray-300 leading-relaxed">
-              Florida Impact Windows & Doors is a referral service, not the installer at 3000 Stirling Rd, Hollywood.
+              Florida Impact Windows & Doors is a referral service, not the installer at 3001 N 29th Ave Suite C, Hollywood.
               PGT, CGI, ES Windows, and Custom Window Systems make the units. A licensed contractor measures, pulls the
               permit, and sets them in Miami-Dade, Broward, and Palm Beach.
             </p>

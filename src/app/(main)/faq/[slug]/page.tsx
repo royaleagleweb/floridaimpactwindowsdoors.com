@@ -26,6 +26,9 @@ export async function generateMetadata({
   return {
     title: faq.question,
     description: faq.answer.substring(0, 160).trim() + "...",
+    alternates: {
+      canonical: `https://floridaimpactwindowsdoors.com/faq/${faq.slug}/`,
+    },
     openGraph: {
       title: `${faq.question} | Florida Impact Windows & Doors FAQ`,
       description: faq.answer.substring(0, 160).trim() + "...",
@@ -210,6 +213,42 @@ export default async function FAQDetailPage({
                     <p className="text-gray-600 leading-relaxed">
                       {paragraphs[0]}
                     </p>
+                    {faq.slug === "do-impact-windows-lower-insurance-in-florida" ? (
+                      <p className="text-gray-600 leading-relaxed mt-4">
+                        The form itself is explained in{" "}
+                        <Link
+                          href="/blog/florida-wind-mitigation-form-1802-explained/"
+                          className="text-palm-600 font-semibold hover:text-palm-700 underline underline-offset-2"
+                        >
+                          OIR-B1-1802 wind mitigation form, explained
+                        </Link>
+                        .
+                      </p>
+                    ) : null}
+                    {faq.slug === "what-warranty-comes-with-impact-windows" ? (
+                      <p className="text-gray-600 leading-relaxed mt-4">
+                        Brand-by-brand coverage is on{" "}
+                        <Link
+                          href="/warranties/"
+                          className="text-palm-600 font-semibold hover:text-palm-700 underline underline-offset-2"
+                        >
+                          impact window warranties
+                        </Link>
+                        .
+                      </p>
+                    ) : null}
+                    {faq.slug === "impact-windows-in-older-homes" ? (
+                      <p className="text-gray-600 leading-relaxed mt-4">
+                        For a Miami-Dade city with a large older housing stock, see{" "}
+                        <Link
+                          href="/areas/south-miami/"
+                          className="text-palm-600 font-semibold hover:text-palm-700 underline underline-offset-2"
+                        >
+                          impact windows in South Miami
+                        </Link>
+                        .
+                      </p>
+                    ) : null}
                   </div>
                 </div>
               </div>
@@ -297,8 +336,8 @@ export default async function FAQDetailPage({
                   Need Personal Guidance?
                 </h3>
                 <p className="text-gray-600 text-sm leading-relaxed mb-6">
-                  Our impact window experts are happy to answer all your
-                  questions during a free, no-obligation in-home consultation.
+                  A licensed contractor can answer installation questions
+                  during a free, no-obligation in-home estimate.
                 </p>
                 <Link
                   href="/get-estimate/"

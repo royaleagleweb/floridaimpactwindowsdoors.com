@@ -197,7 +197,7 @@ export default function OurProcessPage() {
               How Does <span className="gradient-text">Impact Window Installation</span> Work?
             </h1>
             <p className="text-lg text-gray-300 max-w-2xl leading-relaxed">
-              Six steps: consult, measure, choose the line, pull the permit, install, inspect. A licensed contractor in your area does the measuring, permitting, and installation. Our office is at 3000 Stirling Rd in Hollywood. We are not the factory and not the installer.
+              Six steps: consult, measure, choose the line, pull the permit, install, inspect. A licensed contractor in your area does the measuring, permitting, and installation. Our office is at 3001 N 29th Ave Suite C in Hollywood. We are not the factory and not the installer.
             </p>
           </div>
         </div>

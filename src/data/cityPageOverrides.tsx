@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import type { FaqItem } from "@/lib/faqSchema";
+import type { BuyerAnswerItem } from "@/components/BuyerAnswers";
 import {
   aventura,
   coralSprings,
@@ -27,6 +28,11 @@ export interface CityPageOverride {
   buildingCodeNote?: string;
   officeLine?: string;
   faqs: FaqItem[];
+  buyerAnswers?: {
+    heading: string;
+    intro?: ReactNode;
+    items: BuyerAnswerItem[];
+  };
 }
 
 function InlineLink({ href, children }: { href: string; children: ReactNode }) {
@@ -38,18 +44,18 @@ function InlineLink({ href, children }: { href: string; children: ReactNode }) {
 }
 
 const hollywood: CityPageOverride = {
-  title: "Impact Windows in Hollywood, FL | Stirling Rd Office",
+  title: "Impact Windows in Hollywood, FL | Hollywood Office",
   description:
-    "Licensed contractors install impact windows in Hollywood, FL from our shop at 3000 Stirling Rd. Broward HVHZ / Miami-Dade NOA products, permits pulled, free estimates. Call (754) 600-4876.",
+    "Licensed contractors install impact windows in Hollywood, FL. The office is at 3001 N 29th Ave Suite C. Broward HVHZ / Miami-Dade NOA products, permits pulled, free estimates. Call (754) 600-4876.",
   h1: (
     <>
-      Impact Windows in <span className="gradient-text">Hollywood</span>, FL — Installed from Stirling Road
+      Impact Windows in <span className="gradient-text">Hollywood</span>, FL — Installed from N 29th Ave
     </>
   ),
   heroIntro: (
     <>
       Hollywood is our home base. A licensed contractor in your area measures, permits, and installs impact windows
-      and doors from our shop and office at 3000 Stirling Rd, Hollywood, FL 33021 — not a remote call center.
+      and doors. The office is at 3001 N 29th Ave Suite C, Hollywood, FL 33020 — not a remote call center.
       Beach condos along the Broadwalk, 1920s homes in Hollywood Lakes, and CBS ranches in Hollywood Hills all
       sit in Broward&apos;s High-Velocity Hurricane Zone, so the glass that gets installed has to carry a current Miami-Dade
       NOA, not a generic inland label.
@@ -61,8 +67,8 @@ const hollywood: CityPageOverride = {
     <>
       <p>
         Most &quot;impact windows Hollywood&quot; pages could be Fort Lauderdale with a find-replace. This one
-        should not. The office is at 3000 Stirling Road — just west of I-95, a short
-        run to Hollywood Beach, Hollywood Lakes, Emerald Hills, Oakridge, and the 33021 neighborhoods around
+        should not. The office is at 3001 N 29th Ave Suite C — just west of I-95, a short
+        run to Hollywood Beach, Hollywood Lakes, Emerald Hills, Oakridge, and the 33020 neighborhoods around
         the shop. If you want to walk a{" "}
         <InlineLink href="/brands/pgt/">PGT WinGuard</InlineLink> sample or compare an{" "}
         <InlineLink href="/brands/es-windows/">ES Windows</InlineLink> aluminum single-hung next to a{" "}
@@ -119,18 +125,17 @@ const hollywood: CityPageOverride = {
       Hollywood is in Broward County&apos;s High-Velocity Hurricane Zone. New impact windows and doors here
       need HVHZ-tested assemblies — typically a current Miami-Dade Notice of Acceptance — and a City of
       Hollywood permit with inspection. That is a stricter path than Palm Beach County, where a Florida
-      Product Approval (FL#) is often accepted. We handle the Broward paperwork from the Stirling Road shop
-      so you are not the one standing in line with an NOA packet.
+      Product Approval (FL#) is often accepted. The licensed contractor handles the Broward paperwork. The office is at 3001 N 29th Ave Suite C.
     </>
   ),
   hurricaneZone: "HVHZ (Broward)",
   buildingCodeNote: "City of Hollywood + FBC / NOA",
-  officeLine: "3000 Stirling Rd, 33021 (HQ)",
+  officeLine: "3001 N 29th Ave Suite C, 33020 (HQ)",
   faqs: [
     {
       question: "Where is Florida Impact Windows & Doors in Hollywood?",
       answer:
-        "Our shop and office is at 3000 Stirling Rd, Hollywood, FL 33021. Hollywood is the office — not a virtual storefront. Measuring, permitting, and installation are done by a licensed contractor in your area. Call (754) 600-4876.",
+        "Our shop and office is at 3001 N 29th Ave Suite C, Hollywood, FL 33020. Hollywood is the office — not a virtual storefront. Measuring, permitting, and installation are done by a licensed contractor in your area. Call (754) 600-4876.",
     },
     {
       question: "Are impact windows in Hollywood required to be Miami-Dade NOA products?",
@@ -140,7 +145,7 @@ const hollywood: CityPageOverride = {
     {
       question: "Which impact window brand fits Hollywood Beach vs Hollywood Hills?",
       answer:
-        "Beach and A1A condos often need higher design-pressure, corrosion-resistant assemblies — CGI Sentinel is a common conversation for large sliders and salt exposure. Typical Hollywood Hills and Emerald Hills houses usually land on PGT WinGuard for a whole-house mix of single-hungs and sliders. ES Windows is the value path when you want every opening protected on a tighter budget. Licensed contractors install all three from Stirling Road and will not push a coastal series on an inland ranch just because it costs more.",
+        "Beach and A1A condos often need higher design-pressure, corrosion-resistant assemblies — CGI Sentinel is a common conversation for large sliders and salt exposure. Typical Hollywood Hills and Emerald Hills houses usually land on PGT WinGuard for a whole-house mix of single-hungs and sliders. ES Windows is the value path when you want every opening protected on a tighter budget. Licensed contractors install all three from the Hollywood area and will not push a coastal series on an inland ranch just because it costs more.",
     },
     {
       question: "Do you pull the permit for Hollywood impact window replacement?",
@@ -150,7 +155,7 @@ const hollywood: CityPageOverride = {
     {
       question: "How do I get a free impact window estimate in Hollywood?",
       answer:
-        "Request a free in-home estimate or call (754) 600-4876. A Hollywood job starts with measurements from the Stirling Road crew — not a phone-book price per window. We will recommend PGT, ES Windows, or CGI against your openings, HOA rules, and budget.",
+        "Request a free in-home estimate or call (754) 600-4876. A Hollywood job starts with measurements from the Hollywood crew — not a phone-book price per window. We will recommend PGT, ES Windows, or CGI against your openings, HOA rules, and budget.",
     },
   ],
 };
@@ -201,7 +206,7 @@ const bocaRaton: CityPageOverride = {
         <InlineLink href="/brands/cgi/">CGI</InlineLink> (Sentinel / Estate) is the conversation for
         oversized sliders, golf-course glass walls, and east-side buildings that need a heavier coastal
         assembly. <InlineLink href="/brands/es-windows/">ES Windows</InlineLink> is the value line when
-        you want every opening done and the ARB will accept a clean aluminum profile. The office is at 3000 Stirling Rd in Hollywood — about a straight I-95 run north — and we treat Boca as a
+        you want every opening done and the ARB will accept a clean aluminum profile. The office is at 3001 N 29th Ave Suite C in Hollywood — about a straight I-95 run north — and we treat Boca as a
         regular service city, not an afterthought.
       </p>
       <p>
@@ -254,7 +259,7 @@ const bocaRaton: CityPageOverride = {
     {
       question: "Do you install impact windows in Boca Raton from the Hollywood shop?",
       answer:
-        "Yes. Florida Impact Windows & Doors is based at 3000 Stirling Rd, Hollywood, FL 33021, and Boca Raton is a regular Palm Beach service city. A licensed contractor handles City of Boca Raton permitting, not a Broward form with the city name changed. Call (754) 600-4876 for a free estimate.",
+        "Yes. Florida Impact Windows & Doors is based at 3001 N 29th Ave Suite C, Hollywood, FL 33020, and Boca Raton is a regular Palm Beach service city. A licensed contractor handles City of Boca Raton permitting, not a Broward form with the city name changed. Call (754) 600-4876 for a free estimate.",
     },
   ],
 };
@@ -312,7 +317,7 @@ const miramar: CityPageOverride = {
       <p>
         Permits are City of Miramar / Broward HVHZ — Miami-Dade NOA products, not the Palm Beach FL# path
         we use in <InlineLink href="/areas/boca-raton/">Boca Raton</InlineLink>. Crews run from{" "}
-        <InlineLink href="/areas/hollywood/">3000 Stirling Rd in Hollywood</InlineLink>, which is the
+        <InlineLink href="/areas/hollywood/">3001 N 29th Ave Suite C in Hollywood</InlineLink>, which is the
         next city north, not a three-county hop. Pair the estimate with{" "}
         <InlineLink href="/financing/">financing</InlineLink>,{" "}
         <InlineLink href="/faq/do-i-still-need-shutters-with-impact-windows/">whether you still need shutters</InlineLink>,
@@ -357,7 +362,7 @@ const miramar: CityPageOverride = {
     {
       question: "Do you pull City of Miramar permits for impact windows?",
       answer:
-        "Yes. The licensed contractor pulls the City of Miramar / Broward permit, meets the inspector, and installs to the NOA. The company is based at 3000 Stirling Rd, Hollywood, FL 33021 — close enough that Miramar is a core service city. Call (754) 600-4876 for a free estimate.",
+        "Yes. The licensed contractor pulls the City of Miramar / Broward permit, meets the inspector, and installs to the NOA. The company is based at 3001 N 29th Ave Suite C, Hollywood, FL 33020 — close enough that Miramar is a core service city. Call (754) 600-4876 for a free estimate.",
     },
   ],
 };
@@ -394,7 +399,7 @@ const daniaBeach: CityPageOverride = {
         Because the city is Broward, the permit path is the HVHZ path: a current Miami-Dade Notice of
         Acceptance that matches the opening, and a City of Dania Beach permit. A Florida Product Approval
         that a Palm Beach city might accept is not the packet we copy onto a Dania Beach job. The licensed contractor pulls
-        the permit from the Hollywood shop on Stirling Road, a short drive south.
+        the permit. The office is at 3001 N 29th Ave Suite C, a short drive south.
       </p>
       <p>
         Sliding glass doors show up on these houses as often as the windows do. If the search was for
@@ -421,6 +426,48 @@ const daniaBeach: CityPageOverride = {
   hurricaneZone: "HVHZ (Broward)",
   buildingCodeNote: "City of Dania Beach + FBC / NOA",
   officeLine: "Served from Hollywood HQ",
+  buyerAnswers: {
+    heading: "Hurricane windows and impact doors in Dania Beach",
+    intro:
+      "Dania Beach is Broward HVHZ. These are the questions that usually sit behind “hurricane windows Dania Beach” and “impact doors Dania Beach.”",
+    items: [
+      {
+        title: "Which approvals and permits apply?",
+        body: (
+          <>
+            Replacement windows and doors in Dania Beach generally need a current Miami-Dade Notice of
+            Acceptance that matches the opening, plus a City of Dania Beach permit. A Palm Beach FL#
+            packet is the wrong template here. The licensed contractor pulls the city permit. The office is at 3001 N 29th Ave Suite C, Hollywood.
+          </>
+        ),
+      },
+      {
+        title: "What do published cost ranges look like?",
+        body: (
+          <>
+            Across South Florida, a standard impact window is typically $500 to $1,500 installed, and a
+            full home with 15 to 20 openings often lands around $10,000 to $30,000. Sliding glass doors
+            are priced separately. Those are published starting ranges, not a Dania Beach quote — size,
+            NOA configuration, and stucco repair move the number. See the{" "}
+            <InlineLink href="/blog/impact-windows-cost-south-florida-2026/">2026 cost guide</InlineLink>.
+          </>
+        ),
+      },
+      {
+        title: "Financing, timeline, and warranty",
+        body: (
+          <>
+            Qualified buyers can use promotional 0% plans, longer fixed terms, or PACE where it fits — details
+            are on <InlineLink href="/financing/">financing</InlineLink>. Most houses take one to three days
+            on site after the units arrive; manufacturing is usually four to eight weeks, and the permit
+            often adds two to four weeks. Manufacturer coverage is typically 10 years to a limited lifetime
+            depending on the line, plus any workmanship warranty from the installing contractor. See{" "}
+            <InlineLink href="/faq/what-warranty-comes-with-impact-windows/">the warranty FAQ</InlineLink>.
+          </>
+        ),
+      },
+    ],
+  },
   faqs: [
     {
       question: "Is Dania Beach in Miami-Dade County or Broward County?",
@@ -440,7 +487,7 @@ const daniaBeach: CityPageOverride = {
     {
       question: "Do you install impact doors in Dania Beach, or only windows?",
       answer:
-        "Both. Entry doors and sliding glass doors are openings on the same Broward permit. A window-only scope leaves the largest opening on many of these houses unprotected. A licensed contractor measures windows and doors. The office is at 3000 Stirling Rd, Hollywood, and that contractor pulls the Dania Beach permit.",
+        "Both. Entry doors and sliding glass doors are openings on the same Broward permit. A window-only scope leaves the largest opening on many of these houses unprotected. A licensed contractor measures windows and doors. The office is at 3001 N 29th Ave Suite C, Hollywood, and that contractor pulls the Dania Beach permit.",
     },
   ],
 };
@@ -523,7 +570,7 @@ const tequesta: CityPageOverride = {
     {
       question: "How is a Tequesta permit different from a Hollywood permit?",
       answer:
-        "Hollywood is Broward HVHZ and typically needs a Miami-Dade NOA. Tequesta is Palm Beach County, and an FL# is often enough if it matches the opening. The licensed contractor pulls the Village of Tequesta permit either way. The shop is at 3000 Stirling Rd, Hollywood.",
+        "Hollywood is Broward HVHZ and typically needs a Miami-Dade NOA. Tequesta is Palm Beach County, and an FL# is often enough if it matches the opening. The licensed contractor pulls the Village of Tequesta permit either way. The office is at 3001 N 29th Ave Suite C, Hollywood.",
     },
   ],
 };
@@ -571,7 +618,7 @@ const miamiLakes: CityPageOverride = {
         <InlineLink href="/areas/doral/">Doral</InlineLink>. For how Miami-Dade quotes differ from
         Broward, see{" "}
         <InlineLink href="/blog/impact-window-cost-miami-dade-county/">Miami-Dade cost notes</InlineLink>.
-        A licensed contractor measures Miami Lakes from 3000 Stirling Rd in Hollywood.
+        A licensed contractor measures Miami Lakes. The office is at 3001 N 29th Ave Suite C in Hollywood.
       </p>
     </>
   ),
@@ -586,6 +633,47 @@ const miamiLakes: CityPageOverride = {
   hurricaneZone: "HVHZ (Miami-Dade)",
   buildingCodeNote: "Town of Miami Lakes + FBC / NOA",
   officeLine: "Served from Hollywood HQ",
+  buyerAnswers: {
+    heading: "Impact windows and hurricane windows in Miami Lakes",
+    intro:
+      "Miami Lakes is inland Miami-Dade HVHZ. The same buyer questions apply whether the search was “impact windows Miami Lakes” or “hurricane windows Miami Lakes.”",
+    items: [
+      {
+        title: "Which approvals and permits apply?",
+        body: (
+          <>
+            Miami Lakes is Miami-Dade HVHZ. Replacement glass generally needs a current Miami-Dade NOA
+            and a Town of Miami Lakes permit — not a generic county form with the city name changed, and
+            not a Palm Beach FL# packet. A licensed contractor measures and pulls the town permit. The office is at 3001 N 29th Ave Suite C.
+          </>
+        ),
+      },
+      {
+        title: "What do published cost ranges look like?",
+        body: (
+          <>
+            Published South Florida ranges are typically $500 to $1,500 per standard impact window
+            installed, with many 15- to 20-opening homes around $10,000 to $30,000. Miami Lakes quotes
+            still follow the opening list, HOA frame color, and whether the lanai slider is included.
+            County notes are on the{" "}
+            <InlineLink href="/blog/impact-window-cost-miami-dade-county/">Miami-Dade cost page</InlineLink>.
+          </>
+        ),
+      },
+      {
+        title: "Financing, timeline, and warranty",
+        body: (
+          <>
+            Financing options, including $0-down promotional plans for qualified buyers, are on{" "}
+            <InlineLink href="/financing/">financing</InlineLink>. On-site install is usually one to three
+            days after delivery; manufacturing is often four to eight weeks. Warranty is the manufacturer
+            product coverage plus any workmanship warranty from the installing contractor —{" "}
+            <InlineLink href="/warranties/">warranties</InlineLink>.
+          </>
+        ),
+      },
+    ],
+  },
   faqs: [
     {
       question: "Is Miami Lakes in the High-Velocity Hurricane Zone?",
@@ -687,7 +775,7 @@ const loxahatchee: CityPageOverride = {
     {
       question: "Who permits impact windows in Loxahatchee?",
       answer:
-        "Unincorporated Palm Beach County addresses go through the county. The Town of Loxahatchee Groves permits inside the town. The licensed contractor identifies which one applies before the application goes in. The office is at 3000 Stirling Rd, Hollywood.",
+        "Unincorporated Palm Beach County addresses go through the county. The Town of Loxahatchee Groves permits inside the town. The licensed contractor identifies which one applies before the application goes in. The office is at 3001 N 29th Ave Suite C, Hollywood.",
     },
   ],
 };
@@ -735,7 +823,7 @@ const cooperCity: CityPageOverride = {
         <InlineLink href="/areas/hollywood/">impact windows in Hollywood</InlineLink>. The garage still
         counts as an opening if the goal is the whole house — see{" "}
         <InlineLink href="/services/door-types/garage/">impact garage doors</InlineLink>. A licensed contractor measures
-        Cooper City from the Stirling Road shop.
+        Cooper City. The office is the Hollywood shop.
       </p>
     </>
   ),
@@ -751,6 +839,44 @@ const cooperCity: CityPageOverride = {
   hurricaneZone: "HVHZ (Broward)",
   buildingCodeNote: "City of Cooper City + FBC / NOA",
   officeLine: "Served from Hollywood HQ",
+  buyerAnswers: {
+    heading: "Impact windows in Cooper City, FL",
+    intro:
+      "Cooper City is Broward HVHZ. Subdivision houses here usually have a lanai slider and, often, shutter tracks rather than impact glass.",
+    items: [
+      {
+        title: "Which approvals and permits apply?",
+        body: (
+          <>
+            Cooper City is Broward HVHZ. Impact windows and doors generally need a current Miami-Dade NOA
+            and a City of Cooper City permit. Palm Beach’s FL# path is the wrong template. Switching
+            shuttered openings to impact glass still needs a permit.
+          </>
+        ),
+      },
+      {
+        title: "What do published cost ranges look like?",
+        body: (
+          <>
+            Use the published South Florida ranges as a starting point: typically $500 to $1,500 per
+            standard window installed, and about $10,000 to $30,000 for many 15- to 20-opening homes.
+            A second-story window, a lanai slider, or an unrated garage door changes a Cooper City quote.
+            See the <InlineLink href="/blog/impact-windows-cost-south-florida-2026/">cost guide</InlineLink>.
+          </>
+        ),
+      },
+      {
+        title: "Financing, timeline, and warranty",
+        body: (
+          <>
+            Payment plans are on <InlineLink href="/financing/">financing</InlineLink>. Most homes are
+            installed in one to three days once product arrives. Manufacturer warranties run from about
+            10 years to a limited lifetime depending on the line, plus any workmanship coverage from the installing contractor.
+          </>
+        ),
+      },
+    ],
+  },
   faqs: [
     {
       question: "Is Cooper City in the HVHZ?",
@@ -775,6 +901,445 @@ const cooperCity: CityPageOverride = {
   ],
 };
 
+const tamarac: CityPageOverride = {
+  title: "Impact Windows in Tamarac, FL | Broward HVHZ",
+  description:
+    "Impact windows in Tamarac, Broward County. HVHZ glass for Mainlands, Woodlands, and other 1960s–70s communities. Permits pulled from Hollywood. Free estimates.",
+  h1: (
+    <>
+      Impact Windows in <span className="gradient-text">Tamarac</span>, FL
+    </>
+  ),
+  heroIntro: (
+    <>
+      Tamarac is a Broward city of 1960s–1970s active-adult communities such as the Mainlands and
+      Woodlands, plus later single-family subdivisions. Original jalousie and awning windows failed
+      across those streets in Wilma. The whole city is in the High-Velocity Hurricane Zone.
+    </>
+  ),
+  countyBadge: "Tamarac · Broward HVHZ",
+  uniqueHeading: "Garden condos and patio homes, with Broward HVHZ permits",
+  uniqueBody: (
+    <>
+      <p>
+        A Tamarac job is often a repeated unit type: low-rise garden condominiums and patio homes from
+        the 1960s and 1970s, many still on jalousie or single-pane aluminum. Newer western subdivisions
+        look more like the rest of inland Broward. HOAs in the older communities often have to approve
+        frame color before a building-wide or unit-level replacement.
+      </p>
+      <p>
+        Tamarac is Broward, so it is HVHZ. The City of Tamarac permit expects an approval that matches
+        the opening, typically a current Miami-Dade NOA. Nearby pages with the same county rules:{" "}
+        <InlineLink href="/areas/lauderdale-lakes/">Lauderdale Lakes</InlineLink>,{" "}
+        <InlineLink href="/areas/north-lauderdale/">North Lauderdale</InlineLink>, and{" "}
+        <InlineLink href="/areas/sunrise/">Sunrise</InlineLink>. A licensed contractor measures. The office is at 3001 N 29th Ave Suite C, Hollywood.
+      </p>
+    </>
+  ),
+  codeParagraph: (
+    <>
+      Tamarac is in Broward County&apos;s High-Velocity Hurricane Zone. It is not on the Palm Beach
+      path, where an FL# is often accepted. Replacement impact windows and doors generally need a
+      current Miami-Dade NOA and a City of Tamarac permit.
+    </>
+  ),
+  hurricaneZone: "HVHZ (Broward)",
+  buildingCodeNote: "City of Tamarac + FBC / NOA",
+  officeLine: "Served from Hollywood HQ",
+  buyerAnswers: {
+    heading: "Impact windows in Tamarac, FL",
+    intro:
+      "“Impact windows Tamarac FL” usually means a 1960s–70s unit, an HOA, and a Broward HVHZ permit.",
+    items: [
+      {
+        title: "Which approvals and permits apply?",
+        body: (
+          <>
+            Tamarac is Broward HVHZ. Replacement windows generally need a current Miami-Dade NOA that
+            matches the opening and a City of Tamarac permit. Condo associations may also require
+            written appearance approval before the glass is ordered.
+          </>
+        ),
+      },
+      {
+        title: "What do published cost ranges look like?",
+        body: (
+          <>
+            Published South Florida ranges are typically $500 to $1,500 per standard impact window
+            installed. Repeated condo openings can be simpler to measure than a custom house, but HOA
+            rules, access, and remaining original jalousies still change the proposal. See the{" "}
+            <InlineLink href="/blog/impact-windows-cost-south-florida-2026/">cost guide</InlineLink>.
+          </>
+        ),
+      },
+      {
+        title: "Financing, timeline, and warranty",
+        body: (
+          <>
+            Financing, including plans used by fixed-income owners, is on{" "}
+            <InlineLink href="/financing/">financing</InlineLink>. On-site work is usually one to three
+            days after the units arrive. Manufacturer coverage plus any workmanship warranty from the installing contractor is
+            explained on <InlineLink href="/warranties/">warranties</InlineLink>.
+          </>
+        ),
+      },
+    ],
+  },
+  faqs: [
+    {
+      question: "Is Tamarac in the HVHZ?",
+      answer:
+        "Yes. Tamarac is in Broward County, and all of Broward is in the High-Velocity Hurricane Zone. Impact windows generally need a current Miami-Dade NOA and a City of Tamarac permit.",
+    },
+    {
+      question: "What homes are common in Tamarac?",
+      answer:
+        "Large 1960s–1970s active-adult communities such as the Mainlands and Woodlands, with garden condominiums and patio homes, plus newer single-family subdivisions. Original jalousie and awning windows are still common in the older sections.",
+    },
+    {
+      question: "Do Tamarac condo associations have to approve impact windows?",
+      answer:
+        "Often yes. Many associations require the new frames to match an approved color and profile. The licensed contractor includes that paperwork on the proposal when the building requires it.",
+    },
+    {
+      question: "Do you pull the Tamarac permit?",
+      answer:
+        "Yes. The licensed contractor pulls the City of Tamarac permit, installs to the product approval, and meets the inspection. The office is at 3001 N 29th Ave Suite C, Hollywood.",
+    },
+  ],
+};
+
+const oaklandPark: CityPageOverride = {
+  title: "Impact Windows & Sliding Doors in Oakland Park, FL",
+  description:
+    "Impact windows and sliding glass doors in Oakland Park, Broward HVHZ. Mid-century CBS homes, city permits, free estimates from Hollywood.",
+  h1: (
+    <>
+      Impact Windows & Doors in <span className="gradient-text">Oakland Park</span>, FL
+    </>
+  ),
+  heroIntro: (
+    <>
+      Oakland Park sits between Fort Lauderdale and Wilton Manors. Neighborhoods such as the Corals
+      and North Andrews Gardens still have 1950s–1960s CBS ranches with non-standard openings. The
+      city is Broward HVHZ. Sliding glass doors are a frequent part of the same permit as the windows.
+    </>
+  ),
+  countyBadge: "Oakland Park · Broward HVHZ",
+  uniqueHeading: "Mid-century openings, not a copied Fort Lauderdale page",
+  uniqueBody: (
+    <>
+      <p>
+        Oakland Park houses often mix original mid-century windows with later additions, so the
+        opening list is rarely one stock size. East of I-95, Wilma sent trees through 1950s glass.
+        The Corals and streets near the Intracoastal add water and debris exposure. Window replacement
+        here is usually a full-frame job in CBS and stucco, not a simple insert into a 1990s vinyl
+        buck.
+      </p>
+      <p>
+        If the search was for sliders, start with{" "}
+        <InlineLink href="/services/door-types/sliding-glass/">impact sliding glass doors</InlineLink>{" "}
+        and <InlineLink href="/services/impact-doors/">impact doors</InlineLink>. Neighbors with the
+        same Broward rules are{" "}
+        <InlineLink href="/areas/fort-lauderdale/">Fort Lauderdale</InlineLink> and{" "}
+        <InlineLink href="/areas/wilton-manors/">Wilton Manors</InlineLink>. The licensed contractor pulls the City of Oakland Park permit. The office is in Hollywood.
+      </p>
+    </>
+  ),
+  codeParagraph: (
+    <>
+      Oakland Park is in Broward County&apos;s High-Velocity Hurricane Zone. Replacement windows and
+      doors generally need HVHZ-approved assemblies — typically a current Miami-Dade NOA — and a City
+      of Oakland Park permit. That is a different path from Palm Beach County, where an FL# is often
+      accepted.
+    </>
+  ),
+  hurricaneZone: "HVHZ (Broward)",
+  buildingCodeNote: "City of Oakland Park + FBC / NOA",
+  officeLine: "Served from Hollywood HQ",
+  buyerAnswers: {
+    heading: "Impact sliding glass doors and windows in Oakland Park",
+    intro:
+      "Searches such as “impact sliding glass doors Oakland Park” and “window replacement Oakland Park” land on the same Broward HVHZ rules.",
+    items: [
+      {
+        title: "Which approvals and permits apply?",
+        body: (
+          <>
+            Oakland Park is Broward HVHZ. Windows and sliding glass doors generally need a current
+            Miami-Dade NOA for the size being installed and a City of Oakland Park permit. A
+            window-only scope can leave the largest opening on the house unprotected.
+          </>
+        ),
+      },
+      {
+        title: "What do published cost ranges look like?",
+        body: (
+          <>
+            Standard impact windows are typically $500 to $1,500 installed. Sliding glass impact doors
+            on the published guides generally run about $1,500 to $5,000 depending on size. Mid-century
+            openings that are not a stock size cost more than a repeated subdivision window. See the{" "}
+            <InlineLink href="/blog/impact-windows-cost-south-florida-2026/">cost guide</InlineLink>.
+          </>
+        ),
+      },
+      {
+        title: "Financing, timeline, and warranty",
+        body: (
+          <>
+            Payment options are on <InlineLink href="/financing/">financing</InlineLink>. Most houses
+            take one to three days on site after delivery. Warranty is manufacturer product coverage
+            plus any workmanship warranty from the installing contractor.
+          </>
+        ),
+      },
+    ],
+  },
+  faqs: [
+    {
+      question: "Is Oakland Park in the HVHZ?",
+      answer:
+        "Yes. Oakland Park is in Broward County, which is entirely in the High-Velocity Hurricane Zone. Impact windows and doors generally need a current Miami-Dade NOA and a City of Oakland Park permit.",
+    },
+    {
+      question: "Do you replace sliding glass doors in Oakland Park?",
+      answer:
+        "Yes. Sliding glass doors are openings on the same city permit as the windows. Many Oakland Park houses still have original or later non-impact sliders.",
+    },
+    {
+      question: "Are Oakland Park window openings a standard size?",
+      answer:
+        "Often no. Mid-century CBS homes in neighborhoods such as the Corals and North Andrews Gardens frequently have non-standard openings and later additions that mixed window types.",
+    },
+    {
+      question: "Who permits window replacement in Oakland Park?",
+      answer:
+        "The City of Oakland Park. The licensed contractor pulls that permit and schedules the inspection after installation. The office is at 3001 N 29th Ave Suite C, Hollywood.",
+    },
+  ],
+};
+
+const royalPalmBeach: CityPageOverride = {
+  title: "Impact Windows in Royal Palm Beach, FL",
+  description:
+    "Impact windows in Royal Palm Beach, Palm Beach County. Not HVHZ: village permits, FL# often accepted, free estimates from Hollywood.",
+  h1: (
+    <>
+      Impact Windows in <span className="gradient-text">Royal Palm Beach</span>, FL
+    </>
+  ),
+  heroIntro: (
+    <>
+      Royal Palm Beach is a western Palm Beach County village of 1990s–2000s CBS homes in planned
+      communities such as Madison Green and Crestwood. It is not in the High-Velocity Hurricane Zone.
+      Many houses were built with shutters and are ready for permanent impact glass.
+    </>
+  ),
+  countyBadge: "Royal Palm Beach · Palm Beach, not HVHZ",
+  uniqueHeading: "A Palm Beach village, not a Broward HVHZ template",
+  uniqueBody: (
+    <>
+      <p>
+        Royal Palm Beach housing is mostly one- and two-story CBS homes with tile roofs and repeating
+        openings. HOAs often require the new frames to match community standards. Western exposure
+        toward the Everglades is an open-terrain wind conversation. It does not put the village in
+        the HVHZ.
+      </p>
+      <p>
+        Palm Beach County is a wind-borne debris region. A current Florida Product Approval (FL#) is
+        often what the Village of Royal Palm Beach permit asks for. We do not paste a Broward NOA
+        packet onto a Royal Palm Beach application and call it the same job. Neighbors with the same
+        county rules include{" "}
+        <InlineLink href="/areas/wellington/">Wellington</InlineLink> and{" "}
+        <InlineLink href="/areas/loxahatchee/">Loxahatchee</InlineLink>. County cost notes are on the{" "}
+        <InlineLink href="/blog/impact-window-cost-palm-beach-county/">Palm Beach cost page</InlineLink>.
+      </p>
+    </>
+  ),
+  codeParagraph: (
+    <>
+      Royal Palm Beach is in Palm Beach County, not in the High-Velocity Hurricane Zone that covers
+      Miami-Dade and Broward. Opening protection still applies in the wind-borne debris region, and a
+      Florida Product Approval (FL#) is often accepted. The Village of Royal Palm Beach still permits
+      the work.
+    </>
+  ),
+  hurricaneZone: "Wind-borne debris (not HVHZ)",
+  buildingCodeNote: "Village of Royal Palm Beach · FL# often accepted",
+  officeLine: "Served from Hollywood HQ",
+  buyerAnswers: {
+    heading: "Impact windows company serving Royal Palm Beach",
+    intro:
+      "“Impact windows company near me” from a Royal Palm Beach address is a Palm Beach permit question, not a Miami-Dade HVHZ packet.",
+    items: [
+      {
+        title: "Which approvals and permits apply?",
+        body: (
+          <>
+            Royal Palm Beach is Palm Beach County, outside the HVHZ. A current Florida Product
+            Approval is often accepted if it matches the opening. The village still issues the permit.
+            Miami-Dade and Broward jobs generally need a current NOA instead.
+          </>
+        ),
+      },
+      {
+        title: "What do published cost ranges look like?",
+        body: (
+          <>
+            Published South Florida ranges are typically $500 to $1,500 per standard impact window
+            installed, with many full-home projects around $10,000 to $30,000. Repeating subdivision
+            openings help; a large lanai slider and HOA color rules still move a Royal Palm Beach
+            quote. See the{" "}
+            <InlineLink href="/blog/impact-window-cost-palm-beach-county/">Palm Beach cost notes</InlineLink>.
+          </>
+        ),
+      },
+      {
+        title: "Financing, timeline, and warranty",
+        body: (
+          <>
+            Financing is on <InlineLink href="/financing/">financing</InlineLink>. On-site install is
+            usually one to three days after manufacturing, which is often four to eight weeks. Warranty
+            details are on <InlineLink href="/warranties/">warranties</InlineLink>. A licensed contractor measures. The office is at 3001 N 29th Ave Suite C, Hollywood.
+          </>
+        ),
+      },
+    ],
+  },
+  faqs: [
+    {
+      question: "Is Royal Palm Beach in the HVHZ?",
+      answer:
+        "No. Royal Palm Beach is in Palm Beach County, which is a wind-borne debris region, not the High-Velocity Hurricane Zone. A Florida Product Approval is often accepted. The village still permits the work.",
+    },
+    {
+      question: "What homes are common in Royal Palm Beach?",
+      answer:
+        "Mostly 1990s–2000s CBS single-family homes in master-planned communities such as Madison Green, Crestwood, and Victoria Groves. Many were built with shutters rather than impact glass.",
+    },
+    {
+      question: "Do Royal Palm Beach HOAs have to approve impact windows?",
+      answer:
+        "Often yes. Planned communities typically require the new frames to match approved exterior standards. The licensed contractor notes that on the proposal when the association requires it.",
+    },
+    {
+      question: "Who permits impact windows in Royal Palm Beach?",
+      answer:
+        "The Village of Royal Palm Beach. The licensed contractor pulls that permit and installs to the approval that matches the opening. The office is at 3001 N 29th Ave Suite C, Hollywood.",
+    },
+  ],
+};
+
+const southMiami: CityPageOverride = {
+  title: "Impact Windows in South Miami, FL | Older Homes",
+  description:
+    "Impact windows in South Miami, Miami-Dade HVHZ. Older CBS homes, non-standard openings, city permits. Free estimates from Hollywood.",
+  h1: (
+    <>
+      Impact Windows in <span className="gradient-text">South Miami</span>, FL
+    </>
+  ),
+  heroIntro: (
+    <>
+      South Miami is a compact Miami-Dade city around the Sunset Drive corridor. Surrounding streets
+      are mostly 1940s–1960s CBS homes, bungalows, and ranches, many still on original aluminum
+      windows. The city is in the High-Velocity Hurricane Zone. Older openings are often not a stock
+      size.
+    </>
+  ),
+  countyBadge: "South Miami · Miami-Dade HVHZ",
+  uniqueHeading: "Older Miami-Dade houses, with city permits",
+  uniqueBody: (
+    <>
+      <p>
+        South Miami is not a 1990s subdivision. Mid-century CBS houses and bungalows around Sunset
+        Drive, Dante Fascell Park, and Murray Park often have corroded aluminum frames and openings
+        that were never a catalog size. Wilma’s tree canopy was the debris problem. Andrew’s outer
+        edge hit homes south of Sunset Drive in 1992.
+      </p>
+      <p>
+        Historic or architecturally distinctive houses still have to meet HVHZ product rules. For the
+        installation questions that come with older openings, read{" "}
+        <InlineLink href="/faq/impact-windows-in-older-homes/">impact windows in older homes</InlineLink>.
+        Nearby Miami-Dade pages include{" "}
+        <InlineLink href="/areas/coral-gables/">Coral Gables</InlineLink> and{" "}
+        <InlineLink href="/areas/miami/">Miami</InlineLink>. The licensed contractor pulls the City of South Miami permit. The office is in Hollywood.
+      </p>
+    </>
+  ),
+  codeParagraph: (
+    <>
+      South Miami is in Miami-Dade County&apos;s High-Velocity Hurricane Zone. Replacement impact
+      windows and doors generally need a current Miami-Dade NOA and a City of South Miami permit.
+      That is a different approval path from Palm Beach County, where an FL# is often accepted.
+    </>
+  ),
+  hurricaneZone: "HVHZ (Miami-Dade)",
+  buildingCodeNote: "City of South Miami + FBC / NOA",
+  officeLine: "Served from Hollywood HQ",
+  buyerAnswers: {
+    heading: "Installing impact windows in older South Miami homes",
+    intro:
+      "Searches about historic or older Miami houses often land here and on the older-homes FAQ. South Miami’s housing stock is the local version of that question.",
+    items: [
+      {
+        title: "Which approvals and permits apply?",
+        body: (
+          <>
+            South Miami is Miami-Dade HVHZ. Replacement windows generally need a current Miami-Dade
+            NOA that matches the opening — including non-standard sizes — and a City of South Miami
+            permit. Palm Beach FL# paperwork is the wrong path.
+          </>
+        ),
+      },
+      {
+        title: "What do published cost ranges look like?",
+        body: (
+          <>
+            Published ranges are typically $500 to $1,500 per standard window installed. Older South
+            Miami openings that need custom fabrication, stucco cut-back, or structural work around
+            the buck can land above a stock-size ranch window. See the{" "}
+            <InlineLink href="/blog/impact-window-cost-miami-dade-county/">Miami-Dade cost notes</InlineLink>.
+          </>
+        ),
+      },
+      {
+        title: "Financing, timeline, and warranty",
+        body: (
+          <>
+            Financing is on <InlineLink href="/financing/">financing</InlineLink>. Custom older-home
+            units still follow the usual manufacturing window of about four to eight weeks; on-site
+            install is usually one to three days. Warranty is manufacturer coverage plus our
+            workmanship warranty.
+          </>
+        ),
+      },
+    ],
+  },
+  faqs: [
+    {
+      question: "Is South Miami in the HVHZ?",
+      answer:
+        "Yes. South Miami is in Miami-Dade County, and the entire county is in the High-Velocity Hurricane Zone. Impact windows generally need a current Miami-Dade NOA and a City of South Miami permit.",
+    },
+    {
+      question: "Can impact windows go into older South Miami homes?",
+      answer:
+        "Yes. Many South Miami houses are 1940s–1960s CBS homes and bungalows with original aluminum windows. Openings are often non-standard, so the units are measured and fabricated for that house rather than pulled from a stock size.",
+    },
+    {
+      question: "Do older openings change the permit?",
+      answer:
+        "The HVHZ product rule stays the same. The approval still has to match the size and anchors being installed. Custom sizes need an approval that covers that configuration.",
+    },
+    {
+      question: "Who permits impact windows in South Miami?",
+      answer:
+        "The City of South Miami. The licensed contractor pulls that permit and meets the inspection after installation. The office is at 3001 N 29th Ave Suite C, Hollywood.",
+    },
+  ],
+};
+
 export const cityPageOverrides: Record<string, CityPageOverride> = {
   hollywood,
   "boca-raton": bocaRaton,
@@ -794,6 +1359,10 @@ export const cityPageOverrides: Record<string, CityPageOverride> = {
   "miami-lakes": miamiLakes,
   loxahatchee,
   "cooper-city": cooperCity,
+  tamarac,
+  "oakland-park": oaklandPark,
+  "royal-palm-beach": royalPalmBeach,
+  "south-miami": southMiami,
 };
 
 export function getCityPageOverride(slug: string): CityPageOverride | undefined {

@@ -5,6 +5,8 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import RelatedGuides from "@/components/RelatedGuides";
 import ServiceAreaLinks from "@/components/ServiceAreaLinks";
 import { commercialGuides } from "@/lib/guideLinks";
+import { faqPageJsonLd } from "@/lib/faqSchema";
+import { servicePageJsonLd } from "@/lib/serviceSchema";
 
 export const metadata: Metadata = {
   title: "Commercial Impact Windows & Storefronts | South Florida",
@@ -115,6 +117,21 @@ const faqs = [
 export default function CommercialServicesPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPageJsonLd(faqs)) }} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            servicePageJsonLd({
+              name: "Commercial Impact Window and Door Installation",
+              description:
+                "Commercial impact windows and doors for storefronts, offices, and multi-family buildings. HVHZ/NOA in Miami-Dade and Broward. Installed from Hollywood.",
+              url: "https://floridaimpactwindowsdoors.com/services/commercial-services/",
+              serviceType: "Commercial impact window and door installation",
+            })
+          ),
+        }}
+      />
       {/* Hero Section */}
       <section className="relative min-h-[60vh] flex items-center bg-ocean-950 overflow-hidden">
         <div className="absolute inset-0 bg-grid opacity-40" />
@@ -157,7 +174,7 @@ export default function CommercialServicesPage() {
               <div className="relative rounded-3xl overflow-hidden shadow-2xl shadow-black/30 border border-white/10">
                 <Image
                   src="/images/windows3.webp"
-                  alt="Commercial impact windows and doors on a South Florida building"
+                  alt="Commercial impact storefront windows and doors on a South Florida building"
                   width={600}
                   height={450}
                   className="w-full h-auto object-cover"
@@ -267,12 +284,12 @@ export default function CommercialServicesPage() {
               {
                 step: "01",
                 title: "Site Assessment & Consultation",
-                description: "Our commercial team visits your property to evaluate existing glazing, take detailed measurements, review structural conditions, and discuss project objectives, timeline, and budget with your management team.",
+                description: "A licensed contractor visits the property to evaluate existing glazing, take detailed measurements, review structural conditions, and discuss project objectives, timeline, and budget with the management team.",
               },
               {
                 step: "02",
                 title: "Engineering & Specification",
-                description: "We prepare engineered product specifications, wind load calculations, and installation drawings. All products are specified with the required Florida Product Approvals and NOAs for your building location and exposure category.",
+                description: "The licensed contractor prepares engineered product specifications, wind load calculations, and installation drawings. All products are specified with the required Florida Product Approvals and NOAs for your building location and exposure category.",
               },
               {
                 step: "03",

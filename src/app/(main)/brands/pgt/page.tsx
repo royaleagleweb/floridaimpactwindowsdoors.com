@@ -14,7 +14,7 @@ const pgtFaqs = [
   {
     question: "Are you the PGT factory, or a South Florida installer?",
     answer:
-      "We are a referral service. PGT manufactures in Venice, Florida. A licensed contractor in your area measures, permits, and installs PGT impact windows and doors from our Hollywood shop at 3000 Stirling Rd. Factory warranties stay valid when the unit is installed to PGT specifications.",
+      "We are a referral service. PGT manufactures in Venice, Florida. A licensed contractor in your area measures, permits, and installs PGT impact windows and doors. The office is at 3001 N 29th Ave Suite C, Hollywood. Factory warranties stay valid when the unit is installed to PGT specifications.",
   },
   {
     question: "Who should choose PGT WinGuard instead of ES Windows or CGI?",
@@ -307,7 +307,7 @@ export default function PGTBrandPage() {
               on the same list so you can see why the heavier assembly costs more.
             </p>
             <p>
-              HVHZ (Broward and Miami-Dade) jobs need a current Miami-Dade NOA that matches glass and anchors. Palm Beach jobs, including Boca Raton, often run on a Florida Product Approval instead. PGT publishes both. The licensed contractor pulls the permit either way from 3000 Stirling Rd, Hollywood.
+              HVHZ (Broward and Miami-Dade) jobs need a current Miami-Dade NOA that matches glass and anchors. Palm Beach jobs, including Boca Raton, often run on a Florida Product Approval instead. PGT publishes both. The licensed contractor pulls the permit either way. The office is at 3001 N 29th Ave Suite C, Hollywood.
             </p>
           </div>
         </div>

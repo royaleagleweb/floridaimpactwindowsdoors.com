@@ -5,6 +5,8 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import RelatedGuides from "@/components/RelatedGuides";
 import ServiceAreaLinks from "@/components/ServiceAreaLinks";
 import { energyGuides } from "@/lib/guideLinks";
+import { faqPageJsonLd } from "@/lib/faqSchema";
+import { servicePageJsonLd } from "@/lib/serviceSchema";
 
 export const metadata: Metadata = {
   title: "Energy Efficient Impact Windows | Low-E Glass | Hollywood",
@@ -92,6 +94,21 @@ const faqs = [
 export default function EnergyEfficientWindowsPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPageJsonLd(faqs)) }} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            servicePageJsonLd({
+              name: "Energy Efficient Impact Window Installation",
+              description:
+                "Low-E impact windows that cut solar heat and still meet HVHZ or Palm Beach product approval. Installed from Hollywood.",
+              url: "https://floridaimpactwindowsdoors.com/services/energy-efficient-windows/",
+              serviceType: "Energy efficient impact window installation",
+            })
+          ),
+        }}
+      />
       {/* Hero Section */}
       <section className="relative min-h-[60vh] flex items-center bg-ocean-950 overflow-hidden">
         <div className="absolute inset-0 bg-grid opacity-40" />
@@ -134,7 +151,7 @@ export default function EnergyEfficientWindowsPage() {
               <div className="relative rounded-3xl overflow-hidden shadow-2xl shadow-black/30 border border-white/10">
                 <Image
                   src="/images/windows2.webp"
-                  alt="Energy efficient impact windows on a South Florida home"
+                  alt="Low-E energy efficient impact windows installed on a South Florida home"
                   width={600}
                   height={450}
                   className="w-full h-auto object-cover"

@@ -10,7 +10,7 @@ import { impactWindowGuides } from "@/lib/guideLinks";
 export const metadata: Metadata = {
   title: "Impact Windows Installation | Hollywood HVHZ Installer",
   description:
-    "Impact window installation from 3000 Stirling Rd, Hollywood. Miami-Dade and Broward need NOA products; Palm Beach often accepts an FL#. PGT, CGI, ES, CWS. Free estimates. (754) 600-4876.",
+    "Impact window installation from 3001 N 29th Ave Suite C, Hollywood. Miami-Dade and Broward need NOA products; Palm Beach often accepts an FL#. PGT, CGI, ES, CWS. Free estimates. (754) 600-4876.",
   alternates: { canonical: "/services/impact-windows/" },
 };
 
@@ -120,7 +120,7 @@ export default function ImpactWindowsPage() {
               <span className="gradient-text">Impact Windows</span> Installed from Hollywood
             </h1>
             <p className="text-lg text-gray-300 mb-8 max-w-xl leading-relaxed">
-              Impact windows are laminated glass in a tested frame — they stay in the opening after a debris hit so wind and water do not enter the house. Licensed contractors install PGT, CGI, ES Windows, and CWS from 3000 Stirling Rd, Hollywood, and pull the permit for Miami-Dade, Broward, and Palm Beach addresses.
+              Impact windows are laminated glass in a tested frame — they stay in the opening after a debris hit so wind and water do not enter the house. Licensed contractors install PGT, CGI, ES Windows, and CWS and pull the permit for Miami-Dade, Broward, and Palm Beach addresses. The office is at 3001 N 29th Ave Suite C, Hollywood.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link
@@ -175,7 +175,7 @@ export default function ImpactWindowsPage() {
               Insurance credit is not automatic. Florida Statute §627.0629 requires carriers to offer wind-mitigation discounts. A licensed inspector documents openings on form OIR-B1-1802 (the April 1, 2026 revision is required for new inspections). Opening protection is all-or-nothing: one leftover unprotected window can zero the credit. The form is typically good for five years if the house is unchanged.
             </p>
             <p>
-              We are a referral service at 3000 Stirling Rd, Hollywood — not the manufacturer and not the installer. PGT, CGI, ES, and CWS make the units. A licensed contractor measures, permits, sets the anchors on the approval, and leaves the paperwork you need for the inspector and, later, the wind-mitigation inspector. See{" "}
+              We are a referral service at 3001 N 29th Ave Suite C, Hollywood — not the manufacturer and not the installer. PGT, CGI, ES, and CWS make the units. A licensed contractor measures, permits, sets the anchors on the approval, and leaves the paperwork you need for the inspector and, later, the wind-mitigation inspector. See{" "}
               <a href="/faq/how-much-do-impact-windows-cost-in-south-florida/">what impact windows cost</a>,{" "}
               <a href="/financing/">financing</a>, and{" "}
               <a href="/brands/pgt/">PGT</a> if you are still choosing a line.
@@ -341,7 +341,7 @@ export default function ImpactWindowsPage() {
             Ready to Protect Your Home with Impact Windows?
           </h2>
           <p className="text-lg text-gray-300 mb-8 max-w-2xl mx-auto">
-            Schedule your free in-home consultation today. Our impact window specialists will assess your home, provide expert recommendations, and deliver a transparent estimate with no obligation.
+            Request a free in-home estimate today. A licensed contractor will assess the home, discuss product options, and provide a written estimate.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link

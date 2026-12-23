@@ -179,7 +179,7 @@ export default function ContractorChecklistPage() {
               Impact Window <span className="gradient-text">Contractor Checklist</span>
             </h1>
             <p className="text-lg text-gray-300 max-w-2xl leading-relaxed">
-              Hiring the wrong impact window contractor can cost you thousands and leave your home unprotected. Use this checklist to verify licensing, insurance, experience, and more before you sign a contract.
+              When hiring an impact window company in Miami or elsewhere in South Florida, verify a current Florida contractor license, insurance, HVHZ experience, a written permit plan, and product approvals that match the county. Miami-Dade and Broward generally need a current Miami-Dade NOA; Palm Beach often accepts an FL#. Use this checklist before you sign.
             </p>
           </div>
         </div>

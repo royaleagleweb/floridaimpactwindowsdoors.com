@@ -48,7 +48,7 @@ const openPositions = [
     title: "Project Coordinator",
     department: "Operations",
     type: "Full-Time",
-    location: "Doral, FL (Office + Field)",
+    location: "Hollywood, FL (Office + Field)",
     description:
       "Help homeowners move from the first call to a written estimate with an independent, state-licensed contractor in their area. Coordinate scheduling and keep the homeowner updated. Florida Impact Windows & Doors does not pull permits or employ installation crews.",
     requirements: [
@@ -80,9 +80,9 @@ const openPositions = [
     title: "Office Coordinator",
     department: "Administration",
     type: "Full-Time",
-    location: "Doral, FL (Office)",
+    location: "Hollywood, FL (Office)",
     description:
-      "Support the Doral office. Manage incoming calls and estimate requests, schedule conversations between homeowners and the licensed contractors in their area, keep project files, and support the sales team. This role does not pull building permits.",
+      "Support the Hollywood office at 3001 N 29th Ave Suite C. Manage incoming calls and estimate requests, schedule conversations between homeowners and the licensed contractors in their area, keep project files, and support the sales team. This role does not pull building permits.",
     requirements: [
       "2+ years experience in office administration or customer service",
       "Excellent phone manner and interpersonal skills",

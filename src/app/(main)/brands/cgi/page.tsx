@@ -309,7 +309,7 @@ export default function CGIBrandPage() {
               or ES and keep the calendar honest.
             </p>
             <p>
-              Salt is a hardware problem as much as a glass problem. Coastal CGI jobs get the corrosion conversation (finishes, stainless, rinse habits) that a west Miramar shutter-to-glass swap does not. HVHZ still means a Miami-Dade NOA on the exact configuration. Palm Beach still often accepts an FL#. The licensed contractor pulls whichever permit the city wants from 3000 Stirling Rd.
+              Salt is a hardware problem as much as a glass problem. Coastal CGI jobs get the corrosion conversation (finishes, stainless, rinse habits) that a west Miramar shutter-to-glass swap does not. HVHZ still means a Miami-Dade NOA on the exact configuration. Palm Beach still often accepts an FL#. The licensed contractor pulls whichever permit the city wants. The office is at 3001 N 29th Ave Suite C.
             </p>
           </div>
         </div>

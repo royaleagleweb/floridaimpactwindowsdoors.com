@@ -717,7 +717,7 @@ export default function LandingPage() {
               <div className="space-y-4 mb-8">
                 {[
                   "Free introduction and in-home estimate",
-                  "We handle My Safe Florida Home grant paperwork",
+                  "Ask the licensed contractor about My Safe Florida Home grant paperwork",
                   "0% financing available on approved credit",
                   "Licensed & insured contractors",
                   "Workmanship terms come from the installing contractor",
@@ -859,7 +859,7 @@ export default function LandingPage() {
             </span>
           </div>
           <p className="text-ocean-400 text-sm mb-3">
-            Serving Broward County &amp; Palm Beach County &bull; Licensed &amp; insured contractors
+            Serving Miami-Dade, Broward &amp; Palm Beach counties &bull; Licensed &amp; insured contractors
           </p>
           <div className="text-left max-w-3xl mx-auto mb-4">
             <ReferralNotice />
