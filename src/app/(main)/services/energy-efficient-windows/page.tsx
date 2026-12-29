@@ -11,7 +11,7 @@ import { servicePageJsonLd } from "@/lib/serviceSchema";
 export const metadata: Metadata = {
   title: "Energy Efficient Impact Windows | Low-E Glass | Hollywood",
   description:
-    "Low-E impact windows that cut solar heat and still meet HVHZ or Palm Beach product approval. Installed from Hollywood. Free estimates. (754) 600-4876.",
+    "Low-E impact windows that cut solar heat and still meet HVHZ or Palm Beach product approval. A licensed contractor installs. The office is in Hollywood. Free estimates. (754) 600-4876.",
   alternates: { canonical: "/services/energy-efficient-windows/" },
 };
 
@@ -82,7 +82,7 @@ const faqs = [
   {
     question: "Are energy efficient windows the same as impact windows?",
     answer:
-      "Not necessarily. Standard energy efficient windows sold in northern climates focus on insulation but are not impact-rated. In South Florida, you need windows that are both energy efficient and hurricane rated. At Florida Impact Windows & Doors, every energy efficient window we install is also a certified impact window, giving you the dual benefits of energy savings and Category 5 storm protection in a single product. This is especially important since Miami-Dade and Broward counties require impact-rated glazing.",
+      "Not necessarily. Standard energy efficient windows sold in northern climates focus on insulation but are not impact-rated. In South Florida, you need windows that are both energy efficient and hurricane rated. At Florida Impact Windows & Doors, every energy efficient window licensed contractors install is also a certified impact window, giving you the dual benefits of energy savings and Category 5 storm protection in a single product. This is especially important since Miami-Dade and Broward counties require impact-rated glazing.",
   },
   {
     question: "Do energy efficient impact windows qualify for any rebates or incentives?",
@@ -102,7 +102,7 @@ export default function EnergyEfficientWindowsPage() {
             servicePageJsonLd({
               name: "Energy Efficient Impact Window Installation",
               description:
-                "Low-E impact windows that cut solar heat and still meet HVHZ or Palm Beach product approval. Installed from Hollywood.",
+                "Low-E impact windows that cut solar heat and still meet HVHZ or Palm Beach product approval. A licensed contractor installs. The office is in Hollywood.",
               url: "https://floridaimpactwindowsdoors.com/services/energy-efficient-windows/",
               serviceType: "Energy efficient impact window installation",
             })
@@ -128,7 +128,7 @@ export default function EnergyEfficientWindowsPage() {
               <span className="gradient-text">Low-E Impact Windows</span> for South Florida Heat
             </h1>
             <p className="text-lg text-gray-300 mb-8 max-w-xl leading-relaxed">
-              Low-E coatings reflect more solar heat than clear laminated glass, which is why FPL bills drop on many whole-house jobs. The unit still has to carry the right NOA or FL# for the county. We spec the glass package from Hollywood — we do not sell a &quot;energy only&quot; window that fails inspection.
+              Low-E coatings reflect more solar heat than clear laminated glass, which is why FPL bills drop on many whole-house jobs. The unit still has to carry the right NOA or FL# for the county. The glass package has to match the county. An energy-only window that fails inspection is not the product.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link
@@ -186,7 +186,7 @@ export default function EnergyEfficientWindowsPage() {
               Another often-overlooked benefit of energy efficient glass in South Florida is UV protection. The same Low-E coatings that block heat also block up to 99% of harmful ultraviolet radiation. For homeowners with hardwood floors, leather furniture, fine rugs, or artwork, this UV blocking prevents the gradual fading and deterioration caused by the region&apos;s intense tropical sun. The interior of your home stays vibrant and well-preserved for years longer than it would with standard clear glass.
             </p>
             <p>
-              Because every energy efficient window we install is also a certified impact window, you receive the full spectrum of benefits in a single product: hurricane protection that meets Miami-Dade HVHZ standards, energy savings that lower your monthly bills, noise reduction for quieter living, UV blocking to preserve your interiors, and enhanced security against break-ins. There is no other home improvement in South Florida that delivers this combination of value, and our flexible financing makes the investment accessible to homeowners at every budget level.
+              Because every energy efficient window licensed contractors install is also a certified impact window, you receive the full spectrum of benefits in a single product: hurricane protection that meets Miami-Dade HVHZ standards, energy savings that lower your monthly bills, noise reduction for quieter living, UV blocking to preserve your interiors, and enhanced security against break-ins. There is no other home improvement in South Florida that delivers this combination of value, and our flexible financing makes the investment accessible to homeowners at every budget level.
             </p>
           </div>
         </div>

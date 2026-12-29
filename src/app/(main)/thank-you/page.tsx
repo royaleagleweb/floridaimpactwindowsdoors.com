@@ -72,7 +72,7 @@ export default function ThankYouPage() {
                 step: "3",
                 title: "Free In-Home Estimate",
                 description:
-                  "We visit your home, take measurements, and provide a detailed no-obligation quote.",
+                  "A licensed contractor visits, measures, and prepares a written estimate.",
               },
             ].map((item) => (
               <div

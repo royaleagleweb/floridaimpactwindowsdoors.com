@@ -336,8 +336,8 @@ export default async function FAQDetailPage({
                   Need Personal Guidance?
                 </h3>
                 <p className="text-gray-600 text-sm leading-relaxed mb-6">
-                  Our impact window experts are happy to answer all your
-                  questions during a free, no-obligation in-home consultation.
+                  A licensed contractor can answer installation questions
+                  during a free, no-obligation in-home estimate.
                 </p>
                 <Link
                   href="/get-estimate/"

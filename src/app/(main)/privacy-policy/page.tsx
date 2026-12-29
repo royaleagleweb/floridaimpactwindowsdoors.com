@@ -32,7 +32,7 @@ export default function PrivacyPolicyPage() {
               {/* Introduction */}
               <div>
                 <p>
-                  Florida Impact Windows & Doors (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) respects your privacy and is committed to protecting the personal information you share with us. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website, request an estimate, or use our impact window and door installation services. If you do not agree with the terms of this Privacy Policy, please do not access our website or use our services.
+                  Florida Impact Windows & Doors (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) respects your privacy and is committed to protecting the personal information you share with us. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website, request an estimate, or ask us to connect you with a licensed contractor for impact windows and doors. If you do not agree with the terms of this Privacy Policy, please do not access our website or use our services.
                 </p>
               </div>
 
@@ -59,9 +59,9 @@ export default function PrivacyPolicyPage() {
                 <p className="mb-4">We use the information we collect for the following purposes:</p>
                 <ul className="list-disc pl-6 space-y-2">
                   <li>To respond to your inquiries and provide customer support</li>
-                  <li>To schedule and conduct in-home consultations and estimates</li>
+                  <li>To connect you with a licensed contractor for an in-home estimate</li>
                   <li>To prepare and deliver proposals, contracts, and project documentation</li>
-                  <li>To process contracts, permits, and manage ongoing installation projects</li>
+                  <li>To share your request with the independent contractor matched to your area</li>
                   <li>To communicate with you about your project status and scheduling</li>
                   <li>To send promotional offers, company news, and educational content (with your consent)</li>
                   <li>To improve our website, products, services, and customer experience</li>
@@ -76,9 +76,9 @@ export default function PrivacyPolicyPage() {
                 <p className="mb-4">We do not sell your personal information to third parties. We may share your information with:</p>
                 <ul className="list-disc pl-6 space-y-2">
                   <li><strong>Service Providers:</strong> Third-party companies that help us operate our business, such as CRM software providers, email marketing platforms, payment processors, and website analytics services. These providers are contractually obligated to protect your data.</li>
-                  <li><strong>Manufacturers:</strong> We may share project-specific information with our authorized manufacturers (PGT, CGI, ES Windows, Custom Window Systems) for product ordering, warranty registration, and product support purposes.</li>
+                  <li><strong>Manufacturers:</strong> We may share project-specific information with manufacturers named on this site (PGT, CGI, ES Windows, Custom Window Systems). Naming them does not mean we are an state-licensed contractor for product ordering, warranty registration, and product support purposes.</li>
                   <li><strong>Financing Partners:</strong> If you apply for financing through us, your information will be shared with our lending partners to process your application. Their use of your information is governed by their own privacy policies.</li>
-                  <li><strong>Building Departments:</strong> We submit permit applications to local building departments that include property information and project specifications as required by Florida law.</li>
+                  <li><strong>Building Departments:</strong> The licensed contractor matched to your area may submit permit applications that include property information and project specifications. We do not submit those permits ourselves.</li>
                   <li><strong>Legal Requirements:</strong> We may disclose your information if required by law, court order, subpoena, or governmental authority, or to protect our rights and safety.</li>
                 </ul>
               </div>

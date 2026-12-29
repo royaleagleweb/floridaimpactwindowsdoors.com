@@ -5,7 +5,7 @@ import HurricaneChecklist from "@/components/HurricaneChecklist";
 export const metadata: Metadata = {
   title: "Hurricane Preparedness Tips South Florida | Protect Your Home Guide",
   description:
-    "Hurricane preparedness for South Florida homes: impact windows vs shutters, OIR-B1-1802 wind-mitigation paperwork, and what to do before the cone. Installed from Hollywood. Call (754) 600-4876.",
+    "Hurricane preparedness for South Florida homes: impact windows vs shutters, OIR-B1-1802 wind-mitigation paperwork, and what to do before the cone. A licensed contractor installs. The office is in Hollywood. Call (754) 600-4876.",
   alternates: { canonical: "/hurricane-tips/" },
 };
 

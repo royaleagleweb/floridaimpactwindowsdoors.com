@@ -29,7 +29,7 @@ const testimonials = [
   {
     name: "Verified Customer",
     location: "Google Review",
-    text: "By far this was the best overall experience I have ever had with a contractor. From the initial consult appointment to permitting process to the install, everything went flawless. Thank you to both Abe for an exceptional buying experience.",
+    text: "By far this was the best overall experience I have ever had. From the first conversation through installation, everything went smoothly. Thank you to both Abe for an exceptional experience.",
   },
   {
     name: "Verified Customer",
@@ -44,7 +44,7 @@ const testimonials = [
   {
     name: "Verified Customer",
     location: "Google Review",
-    text: "This is the company you want to do your impact windows and sliding glass doors. I got 5 quotes. Three were crazy high. Florida Impact and the other were way less. The other company had no reviews so I went with Florida Impact due to great reviews.",
+    text: "This is the company you want to call about impact windows and sliding glass doors. I got 5 quotes. Three were crazy high. Florida Impact and the other were way less. The other company had no reviews so I went with Florida Impact due to great reviews.",
   },
   {
     name: "Verified Customer",
@@ -149,7 +149,7 @@ export default function HomePage() {
             Floor-to-ceiling views, open glass walls, and hurricane-rated protection for homes across Miami-Dade, Broward, and Palm Beach.
           </p>
           <p className="mt-3 hidden max-w-2xl text-sm leading-relaxed text-white/90 sm:block">
-            Florida Impact Windows &amp; Doors is at 3001 N 29th Ave Suite C, Hollywood. For the city itself, see{" "}
+            A licensed contractor in your area measures, permits, and installs. Our office is at 3001 N 29th Ave Suite C, Hollywood. For the city itself, see{" "}
             <Link href="/areas/hollywood/" className="underline decoration-white/40 underline-offset-4 hover:decoration-[#F4D9C8]">
               impact windows in Hollywood
             </Link>
@@ -274,7 +274,7 @@ export default function HomePage() {
           <div className="border border-[#E1D8C9] p-8 md:p-12">
             <h2 className="home-title text-4xl text-[#10242E]">Brands we work with</h2>
             <p className="mt-5 leading-relaxed text-[#4D616B]">
-              PGT, CGI, ES Windows, and Custom Window Systems manufacture the units. Ask about product lines during the estimate.
+              We are not PGT, CGI, ES Windows, or CWS, and we are not an authorized dealer. Those factories make the units. Ask about product lines during the estimate.
             </p>
             <ul className="mt-8 divide-y divide-[#E1D8C9] border-y border-[#E1D8C9]">
               {[
@@ -355,7 +355,7 @@ export default function HomePage() {
             title: "Who measures, permits, and installs?",
             body: (
               <>
-                Florida Impact Windows &amp; Doors connects homeowners with vetted, licensed South Florida installers who measure, permit, and install. The Hollywood office is at 3001 N 29th Ave Suite C, Hollywood, FL 33020 — (754) 600-4876. We are not PGT, CGI, ES Windows, or CWS. Those factories make the units.
+                Florida Impact Windows &amp; Doors is a referral service at 3001 N 29th Ave Suite C, Hollywood, FL 33020 — (754) 600-4876. We are not the installer. We are not PGT, CGI, ES Windows, or CWS, and we are not an authorized dealer. Those factories make the units. A licensed contractor in your area measures, permits, and sets them in Miami-Dade, Broward, and Palm Beach.
               </>
             ),
           },

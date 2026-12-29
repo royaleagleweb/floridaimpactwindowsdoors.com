@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import ReferralNotice from "@/components/ReferralNotice";
 import { GOOGLE_MAPS_LISTING_URL, GOOGLE_REVIEW_URL } from "@/lib/gbp";
 
 const footerLinks = {
@@ -120,7 +121,7 @@ export default function Footer() {
               </div>
             </Link>
             <p className="mb-2 text-sm leading-relaxed text-[#4D616B]">
-              Impact windows and doors for Miami-Dade, Broward, and Palm Beach homes.
+              Premium Impact Windows &amp; Doors At Affordable Prices. We connect you with a licensed contractor.
             </p>
             <p className="mb-2 text-sm text-[#10242E]">
               3001 N 29th Ave Suite C, Hollywood, FL 33020
@@ -224,6 +225,12 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-[#E1D8C9]">
+        <div className="mx-auto max-w-7xl px-4 py-8">
+          <ReferralNotice tone="light" />
+        </div>
+      </div>
+
+      <div className="border-t border-[#E1D8C9]">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 py-6 md:flex-row">
           <div className="flex flex-wrap items-center gap-4 text-sm text-[#4D616B]">
             <span>&copy; {new Date().getFullYear()} Florida Impact Windows &amp; Doors. All rights reserved.</span>
@@ -231,7 +238,7 @@ export default function Footer() {
             <Link href="/terms-of-service/" className="hover:text-[#A9553A]">Terms of Service</Link>
           </div>
           <div className="text-sm text-[#4D616B]">
-            Licensed contractors matched to your area
+            Licensed &amp; insured contractors
           </div>
         </div>
       </div>
