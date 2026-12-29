@@ -15,24 +15,24 @@ export default function BuyerAnswers({
   items: BuyerAnswerItem[];
 }) {
   return (
-    <section className="py-16 bg-white border-b border-gray-100">
-      <div className="max-w-4xl mx-auto px-4">
-        <span className="inline-block text-sm font-semibold text-palm-600 uppercase tracking-wider mb-3">
+    <section className="border-b border-[#E1D8C9] bg-white py-16 md:py-20">
+      <div className="mx-auto max-w-4xl px-4 sm:px-6">
+        <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#A9553A]">
           Direct answers
-        </span>
-        <h2 className="text-3xl md:text-4xl font-bold font-display text-gray-900 mb-4">
+        </p>
+        <h2 className="home-title mb-4 text-3xl text-[#10242E] md:text-4xl">
           {heading}
         </h2>
         {intro ? (
-          <p className="text-lg text-gray-600 leading-relaxed mb-10">{intro}</p>
+          <div className="mb-10 text-lg leading-relaxed text-[#4D616B]">{intro}</div>
         ) : null}
         <div className="space-y-8">
           {items.map((item) => (
-            <div key={item.title}>
-              <h3 className="text-xl font-bold font-display text-gray-900 mb-2">
+            <div key={item.title} className="border-t border-[#E1D8C9] pt-6">
+              <h3 className="mb-2 font-display text-xl font-semibold text-[#10242E]">
                 {item.title}
               </h3>
-              <div className="text-gray-600 leading-relaxed">{item.body}</div>
+              <div className="leading-relaxed text-[#4D616B]">{item.body}</div>
             </div>
           ))}
         </div>

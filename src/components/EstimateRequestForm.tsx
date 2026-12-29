@@ -1,15 +1,39 @@
 "use client";
 
 import Link from "next/link";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { trackGenerateLead } from "@/lib/analytics";
 import { deliverLeadResult } from "@/lib/notifyLead";
 
 const THANK_YOU_PATH = "/thank-you/";
 
+const PROJECT_MAP: Record<string, string> = {
+  "Impact Windows": "windows",
+  "Sliding Doors": "doors",
+  "Full Home": "both",
+};
+
 export default function EstimateRequestForm() {
   const [pending, setPending] = useState(false);
+  const [projectType, setProjectType] = useState("");
+  const [notes, setNotes] = useState("");
   const submitting = useRef(false);
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const county = params.get("county")?.trim() ?? "";
+    const project = params.get("project")?.trim() ?? "";
+    if (project && PROJECT_MAP[project]) {
+      setProjectType(PROJECT_MAP[project]);
+    }
+    if (county || project) {
+      setNotes(
+        [county ? `County: ${county}` : "", project ? `Project: ${project}` : ""]
+          .filter(Boolean)
+          .join(". "),
+      );
+    }
+  }, []);
 
   async function onSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -101,7 +125,7 @@ export default function EstimateRequestForm() {
       <div className="grid grid-cols-2 gap-3">
         <div>
           <label htmlFor="projectType" className="block text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1.5">Project Type</label>
-          <select id="projectType" name="projectType" className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-palm-500 focus:ring-2 focus:ring-palm-500/20 outline-none transition-all text-gray-900 bg-gray-50 focus:bg-white">
+          <select id="projectType" name="projectType" value={projectType} onChange={(e) => setProjectType(e.target.value)} className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-palm-500 focus:ring-2 focus:ring-palm-500/20 outline-none transition-all text-gray-900 bg-gray-50 focus:bg-white">
             <option value="">Select type</option>
             <option value="windows">Impact Windows</option>
             <option value="doors">Impact Doors</option>
@@ -125,7 +149,7 @@ export default function EstimateRequestForm() {
 
       <div>
         <label htmlFor="notes" className="block text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1.5">Additional Details</label>
-        <textarea id="notes" name="notes" rows={3} className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-palm-500 focus:ring-2 focus:ring-palm-500/20 outline-none transition-all text-gray-900 placeholder-gray-400 bg-gray-50 focus:bg-white resize-none" placeholder="Timeline, preferred brands, budget range, etc." />
+          <textarea id="notes" name="notes" rows={3} value={notes} onChange={(e) => setNotes(e.target.value)} className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-palm-500 focus:ring-2 focus:ring-palm-500/20 outline-none transition-all text-gray-900 placeholder-gray-400 bg-gray-50 focus:bg-white resize-none" placeholder="Timeline, preferred brands, budget range, etc." />
       </div>
 
       <button

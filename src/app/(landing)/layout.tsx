@@ -3,7 +3,7 @@ import "../globals.css";
 import ChatBot from "@/components/ChatBot";
 import ClickTracking from "@/components/ClickTracking";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
-import { inter, outfit } from "@/lib/fonts";
+import { dmSans, fraunces } from "@/lib/fonts";
 
 export const metadata: Metadata = {
   robots: {
@@ -26,7 +26,7 @@ export default function LandingLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} ${outfit.variable}`}>
+    <html lang="en" className={`${dmSans.variable} ${fraunces.variable}`}>
       <body className="font-sans antialiased">
         <GoogleAnalytics />
         <ClickTracking />

@@ -11,11 +11,11 @@ export default function ReferralNotice({
 }: {
   tone?: "dark" | "light";
 }) {
-  const text = tone === "dark" ? "text-gray-400" : "text-gray-600";
+  const text = tone === "dark" ? "text-white/70" : "text-[#4D616B]";
   const link =
     tone === "dark"
-      ? "text-palm-400 hover:text-palm-300"
-      : "text-palm-700 hover:text-palm-800";
+      ? "text-[#F4D9C8] hover:text-white"
+      : "text-[#A9553A] hover:text-[#8F4529]";
 
   return (
     <div className={`text-sm leading-relaxed ${text}`}>
