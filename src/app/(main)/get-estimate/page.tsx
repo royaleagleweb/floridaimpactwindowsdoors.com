@@ -94,7 +94,7 @@ export default function GetEstimatePage() {
                 Get a Free <span className="gradient-text">Impact Window Estimate</span>
               </h1>
               <p className="text-lg text-gray-300 max-w-lg leading-relaxed mb-10">
-                A free estimate is an in-home measure from our Hollywood shop — not a phone-book price per window. We will tell you whether the job needs a Miami-Dade NOA (HVHZ) or an FL# (typical Palm Beach) and which of PGT, CGI, ES, or CWS fits the openings.
+                A free estimate is an in-home measure by a licensed contractor — not a phone-book price per window. The contractor can tell you whether the job needs a Miami-Dade NOA (HVHZ) or an FL# (typical Palm Beach) and which of PGT, CGI, ES, or CWS fits the openings. The office is in Hollywood.
               </p>
 
               {/* Trust Signals */}

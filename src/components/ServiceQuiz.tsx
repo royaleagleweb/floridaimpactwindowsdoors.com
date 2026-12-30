@@ -119,7 +119,7 @@ function getRecommendation(answers: Record<string, string>): Recommendation {
     return {
       service: "Impact Doors",
       description:
-        "Impact doors complete your home\u2019s hurricane envelope. From entry doors to sliding glass, our impact-rated doors meet the strictest Florida building codes.",
+        "Impact doors complete your home\u2019s hurricane envelope. From entry doors to sliding glass, impact-rated doors meet the strictest Florida building codes. A licensed contractor installs them.",
       reasons: [
         "Large missile impact rated for HVHZ zones",
         "Completes your home\u2019s hurricane protection envelope",
@@ -134,7 +134,7 @@ function getRecommendation(answers: Record<string, string>): Recommendation {
     return {
       service: "Hurricane Shutters",
       description:
-        "Hurricane shutters are a cost-effective way to protect your home. We offer accordion, roll-down, Bahama, and panel styles to fit your budget and aesthetics.",
+        "Hurricane shutters are a cost-effective way to protect your home. Licensed contractors install accordion, roll-down, Bahama, and panel styles to fit budget and aesthetics.",
       reasons: [
         "Most affordable hurricane protection option",
         "Multiple styles: accordion, roll-down, Bahama, panel",

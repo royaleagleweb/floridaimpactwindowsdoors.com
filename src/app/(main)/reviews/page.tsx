@@ -5,7 +5,7 @@ import { GOOGLE_MAPS_LISTING_URL, GOOGLE_REVIEW_URL } from "@/lib/gbp";
 export const metadata: Metadata = {
   title: "Customer Reviews | Florida Impact Windows & Doors",
   description:
-    "Read homeowner comments about Florida Impact Windows & Doors. Find us on Yelp and BBB. We do not publish a fake review count. Hollywood shop. (754) 600-4876.",
+    "Read homeowner comments about Florida Impact Windows & Doors. Find us on Yelp and BBB. We do not publish a fake review count. Hollywood office. (754) 600-4876.",
   alternates: { canonical: "https://floridaimpactwindowsdoors.com/reviews/" },
 };
 
@@ -24,7 +24,7 @@ const reviews = [
     date: "October 2024",
     rating: 5,
     project: "12 Windows + Sliding Door - CGI",
-    text: "After Hurricane Irma showed us the vulnerability of our old jalousie windows, we knew it was time to upgrade. We got quotes from five different companies and Florida Impact Windows & Doors stood out for their honesty and product knowledge. David walked us through every option without pressure and helped us choose CGI windows that fit our budget. The installers were careful and the finished work was checked before they left. Our home feels completely different now. Secure, quiet, and cool even on the hottest days.",
+    text: "After Hurricane Irma showed us the vulnerability of our old jalousie windows, we knew it was time to upgrade. We got quotes from five different companies and Florida Impact Windows & Doors stood out for their honesty and product knowledge. David walked us through every option without pressure and helped us choose CGI windows that fit our budget. The contractor's crew was careful and the finished work was checked before they left. Our home feels completely different now. Secure, quiet, and cool even on the hottest days.",
   },
   {
     name: "South Florida homeowner",
@@ -56,7 +56,7 @@ const reviews = [
     date: "June 2024",
     rating: 5,
     project: "Custom Home - CWS Multi-Slide",
-    text: "We worked with an architect to design a modern home with floor-to-ceiling glass and we needed impact products that could handle the large openings. Florida Impact Windows & Doors brought Custom Window Systems to the table and their multi-slide door system was exactly what we needed. The installation was complex but the installers handled a complicated opening carefully. The finished product is stunning. We have a twelve-foot-wide opening that slides completely open to our pool deck. Modern design with Category 5 protection. Incredible.",
+    text: "We worked with an architect to design a modern home with floor-to-ceiling glass and we needed impact products that could handle the large openings. Florida Impact Windows & Doors brought Custom Window Systems to the table and their multi-slide door system was exactly what we needed. The installation was complex but the contractor's crew handled a complicated opening carefully. The finished product is stunning. We have a twelve-foot-wide opening that slides completely open to our pool deck. Modern design with Category 5 protection. Incredible.",
   },
   {
     name: "South Florida homeowner",
@@ -72,7 +72,7 @@ const reviews = [
     date: "April 2024",
     rating: 5,
     project: "Whole Home - PGT WinGuard",
-    text: "We have referred Florida Impact Windows & Doors to three of our neighbors already and all of them have been just as satisfied as we are. Carlos the owner personally came to our first consultation and you could tell he genuinely cares about every project. The PGT WinGuard windows they installed are top quality, the installation was clean and fast, and the price was thousands less than the next closest quote. Our insurance company gave us a 35% discount on our hurricane premium as soon as we sent them the completion paperwork.",
+    text: "We have referred Florida Impact Windows & Doors to three of our neighbors already and all of them have been just as satisfied as we are. Carlos the owner personally came to our first consultation and you could tell he genuinely cares about every project. The PGT WinGuard windows the licensed contractor installed are top quality, the installation was clean and fast, and the price was thousands less than the next closest quote. Our insurance company gave us a 35% discount on our hurricane premium as soon as we sent them the completion paperwork.",
   },
   {
     name: "South Florida homeowner",
@@ -88,7 +88,7 @@ const reviews = [
     date: "February 2024",
     rating: 5,
     project: "8 Windows - ES Windows",
-    text: "I am a single mom on a budget and Florida Impact Windows & Doors treated me with the same respect and attention they would give to a million-dollar project. David spent over an hour at my house explaining every option and never once pressured me. They recommended ES Windows which fit my budget perfectly and helped me secure financing with payments I could handle. The installers were polite, wore shoe covers in my house, and left everything spotless. I finally feel safe during hurricane season.",
+    text: "I am a single mom on a budget and Florida Impact Windows & Doors treated me with the same respect and attention they would give to a million-dollar project. David spent over an hour at my house explaining every option and never once pressured me. They recommended ES Windows which fit my budget perfectly and helped me secure financing with payments I could handle. The contractor's crew was polite, wore shoe covers in my house, and left everything spotless. I finally feel safe during hurricane season.",
   },
   {
     name: "South Florida homeowner",
@@ -160,13 +160,13 @@ export default function ReviewsPage() {
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/10 rounded-full px-4 py-1.5 mb-6">
               <span className="w-2 h-2 bg-sun-400 rounded-full animate-pulse" />
-              <span className="text-sm text-sun-300 font-medium">A+ BBB · Hollywood shop</span>
+              <span className="text-sm text-sun-300 font-medium">A+ BBB · Hollywood office</span>
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold font-display text-white leading-tight mb-6">
               Customer <span className="gradient-text">Reviews</span>
             </h1>
             <p className="text-lg text-gray-300 max-w-2xl leading-relaxed">
-              Homeowner comments about jobs licensed contractors installed by a licensed contractor. The office is in Hollywood. For third-party listings, use Yelp and BBB — we do not invent a 2,500-review total.
+              Homeowner comments about projects installed by licensed contractors. The office is in Hollywood. For third-party listings, use Yelp and BBB — we do not invent a 2,500-review total.
             </p>
           </div>
         </div>

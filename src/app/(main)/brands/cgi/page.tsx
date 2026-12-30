@@ -24,7 +24,7 @@ const cgiFaqs = [
   {
     question: "CGI vs PGT on a Hollywood Beach condo slider?",
     answer:
-      "We price both. PGT WinGuard covers a large share of condo replacements when the size and DP fit. CGI is the call when the elevation, missile rating, or panel width is outside what we are comfortable stamping with a standard residential series. Salt and hardware finish matter on A1A either way. Read PGT vs CGI for the longer version.",
+      "A licensed contractor can price both. PGT WinGuard covers a large share of condo replacements when the size and DP fit. CGI is the call when the elevation, missile rating, or panel width is outside a standard residential series. Salt and hardware finish matter on A1A either way. Read PGT vs CGI for the longer version.",
   },
   {
     question: "Why can a CGI lead time be longer than ES?",

@@ -8,7 +8,7 @@ import { financingGuides } from "@/lib/guideLinks";
 export const metadata: Metadata = {
   title: "Impact Window Financing | $0 Down, PACE & MSFH | Hollywood",
   description:
-    "Financing for impact windows from our Hollywood shop: promotional 0% plans, longer terms, and PACE where it fits. My Safe Florida Home is a separate state grant with its own rules. (754) 600-4876.",
+    "Financing for impact windows from our Hollywood office: promotional 0% plans, longer terms, and PACE where it fits. My Safe Florida Home is a separate state grant with its own rules. (754) 600-4876.",
   alternates: { canonical: "/financing/" },
 };
 
@@ -98,7 +98,7 @@ const savingsPrograms = [
   {
     title: "FPL Rebates",
     description:
-      "Florida Power & Light offers rebates for qualifying energy-efficient impact windows. Depending on the number of windows and their energy rating, homeowners may receive rebates that reduce the upfront cost of their project. Our team will help you determine eligibility and handle the paperwork.",
+      "Florida Power & Light offers rebates for qualifying energy-efficient impact windows. Depending on the number of windows and their energy rating, homeowners may receive rebates that reduce the upfront cost of their project. Ask the licensed contractor about eligibility and the paperwork the utility requires.",
     amount: "Up to $1,500",
   },
   {

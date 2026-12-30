@@ -352,7 +352,7 @@ export default function HomePage() {
           <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-10 border-t border-white/10 pt-14">
             <div className="max-w-xl">
               <h2 className="home-title text-4xl md:text-5xl text-white">Ready to Get Started?</h2>
-              <p className="text-white/65 mt-4 text-lg">Schedule your free in-home consultation today, or visit our <Link href="/contact/" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-[#e8930f]">contact page</Link> for the Hollywood showroom, hours, and email.</p>
+              <p className="text-white/65 mt-4 text-lg">Schedule your free in-home consultation today, or visit our <Link href="/contact/" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-[#e8930f]">contact page</Link> for the Hollywood office, hours, and email.</p>
             </div>
             <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3">
               <a
@@ -880,7 +880,7 @@ export default function HomePage() {
             ))}
           </div>
           <div className="mt-16 border-t border-gray-200 pt-12">
-            <h3 className="text-2xl font-bold font-display text-[#0d1b33] mb-3">Guides from the Hollywood shop</h3>
+            <h3 className="text-2xl font-bold font-display text-[#0d1b33] mb-3">Guides from the Hollywood office</h3>
             <p className="text-gray-600 mb-6 max-w-2xl leading-relaxed">
               Cost, financing, noise, condensation, wind mitigation, and HVHZ rules for Miami-Dade, Broward, and Palm Beach.
             </p>

@@ -133,7 +133,7 @@ const expectations = [
   {
     title: "Clear Communication",
     description:
-      "You will have a dedicated project coordinator who keeps you informed at every stage. We provide regular updates via your preferred communication method and are always available to answer questions.",
+      "The licensed contractor keeps you informed as the project moves. Florida Impact Windows & Doors can help you reach that contractor if you have questions about the referral.",
   },
   {
     title: "Respect for Your Home",

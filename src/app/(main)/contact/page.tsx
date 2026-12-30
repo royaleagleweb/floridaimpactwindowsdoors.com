@@ -6,7 +6,7 @@ import { GOOGLE_MAPS_LISTING_URL } from "@/lib/gbp";
 export const metadata: Metadata = {
   title: "Contact Florida Impact Windows & Doors | Call, Email, or Visit Us",
   description:
-    "Contact Florida Impact Windows & Doors for impact windows and doors in Miami-Dade, Broward, and Palm Beach counties. Call (754) 600-4876, email info@floridaimpactwindowsdoors.com, or visit our Hollywood showroom. Free estimates available.",
+    "Contact Florida Impact Windows & Doors for impact windows and doors in Miami-Dade, Broward, and Palm Beach counties. Call (754) 600-4876, email info@floridaimpactwindowsdoors.com, or visit the Hollywood office. Free estimates available.",
   alternates: { canonical: "https://floridaimpactwindowsdoors.com/contact/" },
 };
 
@@ -30,9 +30,9 @@ const contactMethods = [
     href: "mailto:info@floridaimpactwindowsdoors.com",
   },
   {
-    title: "Visit Our Showroom",
+    title: "Visit Our Office",
     detail: "3001 N 29th Ave Suite C",
-    description: "Hollywood, FL 33020. See our products in person.",
+    description: "Hollywood, FL 33020. The office for this referral service.",
     icon: (
       <svg className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
     ),
@@ -67,7 +67,7 @@ export default function ContactPage() {
               Contact <span className="gradient-text">Florida Impact Windows & Doors</span>
             </h1>
             <p className="text-lg text-gray-300 max-w-2xl leading-relaxed">
-              Have questions about impact windows or doors? Ready to schedule your free estimate? We are here to help. Reach out by phone, email, or visit our showroom in Hollywood. We serve Miami-Dade, Broward, and Palm Beach counties.
+              Have questions about impact windows or doors? Ready to schedule your free estimate? We are here to help. Reach out by phone, email, or visit the office in Hollywood. We connect homeowners in Miami-Dade, Broward, and Palm Beach counties with licensed contractors.
             </p>
           </div>
         </div>
@@ -114,7 +114,7 @@ export default function ContactPage() {
             <div className="lg:col-span-2 space-y-8">
               {/* Address */}
               <div className="bg-white rounded-2xl p-8 shadow-sm border border-gray-100">
-                <h3 className="text-lg font-bold text-gray-900 mb-4 font-display">Office & Showroom</h3>
+                <h3 className="text-lg font-bold text-gray-900 mb-4 font-display">Office</h3>
                 <div className="space-y-4 text-gray-600">
                   <p className="font-medium">Florida Impact Windows & Doors</p>
                   <p>3001 N 29th Ave Suite C<br />Hollywood, FL 33020</p>
@@ -182,7 +182,7 @@ export default function ContactPage() {
       {/* Map Placeholder */}
       <section className="bg-white">
         <div className="max-w-7xl mx-auto px-4 py-16">
-          <h2 className="text-2xl font-bold font-display text-gray-900 mb-6 text-center">Find Our Showroom</h2>
+          <h2 className="text-2xl font-bold font-display text-gray-900 mb-6 text-center">Find Our Office</h2>
           <div className="w-full h-96 bg-gray-200 rounded-2xl flex items-center justify-center border border-gray-300">
             <div className="text-center">
               <svg className="w-16 h-16 text-gray-400 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>

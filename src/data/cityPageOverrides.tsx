@@ -135,7 +135,7 @@ const hollywood: CityPageOverride = {
     {
       question: "Where is Florida Impact Windows & Doors in Hollywood?",
       answer:
-        "Our shop and office is at 3001 N 29th Ave Suite C, Hollywood, FL 33020. Hollywood is the office — not a virtual storefront. Measuring, permitting, and installation are done by a licensed contractor in your area. Call (754) 600-4876.",
+        "The office is at 3001 N 29th Ave Suite C, Hollywood, FL 33020. Hollywood is the office. Measuring, permitting, and installation are done by a licensed contractor in your area. Call (754) 600-4876.",
     },
     {
       question: "Are impact windows in Hollywood required to be Miami-Dade NOA products?",
@@ -249,7 +249,7 @@ const bocaRaton: CityPageOverride = {
     {
       question: "Do Boca country clubs and HOAs approve impact windows?",
       answer:
-        "Most Boca Raton country-club communities (Boca West, Woodfield, Broken Sound, and similar) require architectural review for frame color, grids, and door style even when the glass is impact-rated. They are regulating the look of the street, not whether you are allowed hurricane protection. We provide cut sheets for the ARB packet and will not order a series the board has already rejected on your street.",
+        "Most Boca Raton country-club communities (Boca West, Woodfield, Broken Sound, and similar) require architectural review for frame color, grids, and door style even when the glass is impact-rated. They are regulating the look of the street, not whether you are allowed hurricane protection. The licensed contractor can provide cut sheets for the ARB packet and should not order a series the board has already rejected on your street.",
     },
     {
       question: "Why install impact windows in Boca Raton if I am not on the beach?",
@@ -257,7 +257,7 @@ const bocaRaton: CityPageOverride = {
         "West Boca and the club communities still see hurricane debris — Frances and Jeanne in 2004 and Wilma in 2005 made that obvious inland. Impact glass is also the product that is always in place (no shutter crew), quieter on Glades and Palmetto Park traffic, and easier to document for insurance than a garage full of panels. Palm Beach rules are not a reason to leave original 1980s aluminum in the wall.",
     },
     {
-      question: "Do you install impact windows in Boca Raton from the Hollywood shop?",
+      question: "Do you connect Boca Raton homeowners with a contractor for impact windows?",
       answer:
         "Yes. Florida Impact Windows & Doors is based at 3001 N 29th Ave Suite C, Hollywood, FL 33020, and Boca Raton is a regular Palm Beach service city. A licensed contractor handles City of Boca Raton permitting, not a Broward form with the city name changed. Call (754) 600-4876 for a free estimate.",
     },
@@ -278,8 +278,8 @@ const miramar: CityPageOverride = {
       Miramar homeowners searching for hurricane windows are usually not shopping a beach condo. They are
       in Sunset Lakes, Riviera Isles, Vizcaya, or west toward the Everglades, looking at two-story CBS homes
       that already &quot;meet code&quot; with shutters — and they want glass that is on the house every day
-      of hurricane season. Miramar is Broward HVHZ. Licensed contractors install PGT, CGI, and ES Windows from our Hollywood
-      shop and pull the City of Miramar permit.
+      of hurricane season. Miramar is Broward HVHZ. Licensed contractors install PGT, CGI, and ES Windows
+      and pull the City of Miramar permit. The office is in Hollywood.
     </>
   ),
   countyBadge: "Miramar · Broward HVHZ",
@@ -536,7 +536,7 @@ const tequesta: CityPageOverride = {
         <InlineLink href="/areas/juno-beach/">Juno Beach</InlineLink> are farther south. For the
         difference between this county and Broward, read{" "}
         <InlineLink href="/blog/impact-window-cost-palm-beach-county/">Palm Beach County cost notes</InlineLink>.
-        A licensed contractor measures Tequesta from the Hollywood shop and pull the local permit.
+        A licensed contractor measures Tequesta and pulls the local permit. The office is in Hollywood.
       </p>
     </>
   ),
@@ -823,7 +823,7 @@ const cooperCity: CityPageOverride = {
         <InlineLink href="/areas/hollywood/">impact windows in Hollywood</InlineLink>. The garage still
         counts as an opening if the goal is the whole house — see{" "}
         <InlineLink href="/services/door-types/garage/">impact garage doors</InlineLink>. A licensed contractor measures
-        Cooper City. The office is the Hollywood shop.
+        Cooper City. The office is in Hollywood.
       </p>
     </>
   ),

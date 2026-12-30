@@ -33,7 +33,7 @@ export async function generateMetadata({
   const title = override?.title ?? `Impact Windows & Doors in ${city.name}, FL`;
   const description =
     override?.description ??
-    `Florida Impact Windows & Doors provides impact window and door projects installed by a licensed contractor in ${city.name}, ${city.county} County, FL. Hurricane-rated protection, energy savings & free estimates. Call today!`;
+    `Florida Impact Windows & Doors connects ${city.name} homeowners with a licensed contractor for impact windows and doors in ${city.county} County, FL. Hurricane-rated protection, energy savings, and free estimates. Call today!`;
 
   return {
     title,
@@ -431,9 +431,9 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
               Services Available in {city.name}
             </h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              We provide a full range of impact window, impact door, and
-              hurricane protection services for {city.name} homeowners and
-              businesses.
+              We connect {city.name} homeowners and businesses with licensed
+              contractors for impact windows, impact doors, and hurricane
+              protection.
             </p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -651,7 +651,7 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
                 </div>
                 {override?.officeLine && (
                   <div className="flex justify-between items-center py-3 border-b border-gray-100">
-                    <dt className="text-gray-500 font-medium">Our shop</dt>
+                    <dt className="text-gray-500 font-medium">Our office</dt>
                     <dd className="text-gray-900 font-semibold text-right max-w-[60%]">
                       {override.officeLine}
                     </dd>

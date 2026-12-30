@@ -229,7 +229,7 @@ export default function WindowTypesPage() {
             Serving All of South Florida
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto mb-12">
-            Licensed contractors install every impact window type across Miami-Dade, Broward, and Palm Beach counties. From Miami Beach to Boca Raton, we bring expert service to your doorstep.
+            Licensed contractors install every impact window type across Miami-Dade, Broward, and Palm Beach counties. From Miami Beach to Boca Raton, we connect homeowners with a contractor in the area.
           </p>
           <div className="grid md:grid-cols-3 gap-6">
             {["Miami-Dade County", "Broward County", "Palm Beach County"].map((area) => (

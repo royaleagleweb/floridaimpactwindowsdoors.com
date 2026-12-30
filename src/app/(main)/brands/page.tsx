@@ -21,7 +21,7 @@ const brands = [
     name: "CGI",
     href: "/brands/cgi/",
     summary:
-      "The Miami line we price when an opening is oversized, high design-pressure, or a waterfront slider the standard residential matrix will not stamp. Sentinel and Estate are the series we specify for that work.",
+      "The Miami line a licensed contractor may quote when an opening is oversized, high design-pressure, or a waterfront slider the standard residential matrix will not stamp. Sentinel and Estate are series used for that work.",
   },
   {
     name: "ES Windows",
@@ -33,7 +33,7 @@ const brands = [
     name: "Custom Window Systems",
     href: "/brands/custom-window-systems/",
     summary:
-      "The line we quote when the opening is not a catalog single-hung: a custom shape, a narrow sightline, or a multi-slide an architect already drew.",
+      "A line a licensed contractor may quote when the opening is not a catalog single-hung: a custom shape, a narrow sightline, or a multi-slide an architect already drew.",
   },
 ];
 
@@ -142,7 +142,7 @@ export default function BrandsPage() {
 
       <RelatedGuides
         heading="Brand and product guides"
-        intro="These articles are the same comparisons we use when a homeowner is choosing a line from the Hollywood shop."
+        intro="These articles compare product lines homeowners review when choosing windows and doors. The office is in Hollywood."
         guides={pgtGuides}
       />
 

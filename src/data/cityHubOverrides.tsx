@@ -28,7 +28,7 @@ function InlineLink({ href, children }: { href: string; children: ReactNode }) {
 export const fortLauderdale: CityPageOverride = {
   title: "Impact Windows in Fort Lauderdale | Broward HVHZ Referrals",
   description:
-    "Impact windows in Fort Lauderdale installed from our Hollywood shop. Las Olas, Victoria Park, and beach high-rises sit in Broward HVHZ — Miami-Dade NOA products, City of Fort Lauderdale permit. Free estimates. (754) 600-4876.",
+    "Impact windows in Fort Lauderdale, installed by a licensed contractor. Las Olas, Victoria Park, and beach high-rises sit in Broward HVHZ — Miami-Dade NOA products, City of Fort Lauderdale permit. Hollywood office. Free estimates. (754) 600-4876.",
   h1: (
     <>
       Impact Windows in <span className="gradient-text">Fort Lauderdale</span> — Hollywood office
@@ -103,7 +103,7 @@ export const fortLauderdale: CityPageOverride = {
 export const miami: CityPageOverride = {
   title: "Impact Windows in Miami | Miami-Dade NOA",
   description:
-    "Impact windows in Miami, with installation by a licensed contractor. Miami-Dade HVHZ — current NOA products, Miami-Dade permit, from our Hollywood shop. Brickell to Coconut Grove. Free estimates. (754) 600-4876.",
+    "Impact windows in Miami, with installation by a licensed contractor. Miami-Dade HVHZ — current NOA products, Miami-Dade permit. Hollywood office. Brickell to Coconut Grove. Free estimates. (754) 600-4876.",
   h1: (
     <>
       Impact Windows in <span className="gradient-text">Miami</span> — Miami-Dade NOA, Hollywood Office
@@ -231,12 +231,12 @@ export const weston: CityPageOverride = {
     {
       question: "Do Weston HOAs approve impact windows?",
       answer:
-        "Most Weston communities regulate frame color, grids, and door style. They are reviewing the street look, not whether you may have hurricane glass. We provide cut sheets for the ARB packet.",
+        "Most Weston communities regulate frame color, grids, and door style. They are reviewing the street look, not whether you may have hurricane glass. The licensed contractor can provide cut sheets for the ARB packet.",
     },
     {
       question: "PGT or ES Windows for a typical Weston two-story?",
       answer:
-        "PGT WinGuard is the usual whole-house spec. ES Windows is the usual value spec when every opening needs to be covered. Licensed contractors install both from Hollywood and will price them on the same opening list.",
+        "PGT WinGuard is the usual whole-house spec. ES Windows is the usual value spec when every opening needs to be covered. Licensed contractors install both and can price them on the same opening list. The office is in Hollywood.",
     },
   ],
 };
@@ -360,12 +360,12 @@ export const coralSprings: CityPageOverride = {
     {
       question: "Do Coral Springs HOAs allow impact windows?",
       answer:
-        "Most associations allow hurricane glass and regulate color, grids, and door style. We provide manufacturer cut sheets for the architectural review packet.",
+        "Most associations allow hurricane glass and regulate color, grids, and door style. The licensed contractor can provide manufacturer cut sheets for the architectural review packet.",
     },
     {
       question: "Do you pull City of Coral Springs permits?",
       answer:
-        "Yes. The licensed contractor pulls the City of Coral Springs / Broward permit and installs to the NOA from our Hollywood shop. Call (754) 600-4876.",
+        "The licensed contractor pulls the City of Coral Springs / Broward permit and installs to the NOA. The office is in Hollywood. Call (754) 600-4876.",
     },
   ],
 };
@@ -440,7 +440,7 @@ export const davie: CityPageOverride = {
     <>
       Davie mixes horse-country acreage with HOA subdivisions west of University. It is still Broward
       HVHZ. Open lots saw Wilma and Irma debris that suburban streets did not. The licensed contractor pulls the Town of
-      Davie permit from the Hollywood shop.
+      Davie permit. The office is in Hollywood.
     </>
   ),
   countyBadge: "Davie · Broward HVHZ",
@@ -539,7 +539,7 @@ export const aventura: CityPageOverride = {
     {
       question: "Do you handle Aventura association paperwork?",
       answer:
-        "We provide cut sheets, NOA pages, and insurance documents the board typically asks for. The association still has to approve. Call (754) 600-4876.",
+        "The licensed contractor can provide cut sheets, NOA pages, and insurance documents the board typically asks for. The association still has to approve. Call (754) 600-4876.",
     },
   ],
 };

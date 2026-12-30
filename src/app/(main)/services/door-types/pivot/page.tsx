@@ -253,7 +253,7 @@ export default function PivotDoorsPage() {
             Impact Pivot Door Installation Across South Florida
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto mb-10">
-            From modern mansions in Miami Beach to contemporary new builds in Palm Beach Gardens, our team delivers custom pivot door installations throughout South Florida.
+            From modern mansions in Miami Beach to contemporary new builds in Palm Beach Gardens, licensed contractors install custom pivot doors throughout South Florida. We connect homeowners with a contractor in the area.
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             {["Miami", "Fort Lauderdale", "West Palm Beach", "Boca Raton", "Coral Gables", "Hollywood", "Pembroke Pines", "Aventura", "Doral", "Weston", "Jupiter", "Delray Beach"].map((city) => (

@@ -60,7 +60,7 @@ export default function ThankYouPage() {
                 step: "1",
                 title: "We Review Your Request",
                 description:
-                  "Our team reviews your project details to prepare for a personalized consultation.",
+                  "We review your project details so a licensed contractor in your area can follow up.",
               },
               {
                 step: "2",

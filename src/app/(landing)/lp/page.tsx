@@ -440,7 +440,7 @@ export default function LandingPage() {
           <div className="grid sm:grid-cols-3 gap-6 max-w-3xl mx-auto mb-10">
             {[
               { step: "1", title: "See If You May Qualify", desc: "We explain the program. A licensed contractor does any installation." },
-              { step: "2", title: "We Handle Paperwork", desc: "Our team manages the application" },
+              { step: "2", title: "Program Paperwork", desc: "The homeowner files the grant application. A licensed contractor does the installation." },
               { step: "3", title: "Get Your Grant", desc: "Receive up to $10,000 back" },
             ].map((s) => (
               <div key={s.step} className="glass rounded-2xl p-6 text-center">
@@ -675,7 +675,7 @@ export default function LandingPage() {
               },
               {
                 q: "How long does installation take?",
-                a: "Most homes are completed in 1-3 days depending on the number of openings. We schedule around your availability and minimize disruption to your daily routine.",
+                a: "Most homes are completed in 1-3 days depending on the number of openings. The licensed contractor schedules around your availability and works to limit disruption.",
               },
               {
                 q: "Do impact windows really lower my insurance?",
@@ -683,7 +683,7 @@ export default function LandingPage() {
               },
               {
                 q: "What is the My Safe Florida Home program?",
-                a: "It's a state-funded grant program that reimburses Florida homeowners up to $10,000 for hurricane-hardening improvements like impact windows and doors. We help you with the entire application process at no extra charge.",
+                a: "It's a state-funded grant program that reimburses Florida homeowners up to $10,000 for hurricane-hardening improvements like impact windows and doors. The homeowner applies under the program rules. A licensed contractor does the installation.",
               },
               {
                 q: "Do you offer financing?",

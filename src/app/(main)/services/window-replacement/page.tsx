@@ -80,32 +80,32 @@ const faqs = [
   {
     question: "How do I know if my South Florida windows need to be replaced?",
     answer:
-      "Common signs that your windows need replacement include difficulty opening or closing, visible frame deterioration or corrosion, condensation between glass panes, drafts or air leaks, excessive noise penetration, and rising energy bills. If your home was built before 2002 in South Florida, your windows almost certainly pre-date current impact requirements and should be evaluated. We offer free in-home assessments to determine the condition of your windows and recommend the best course of action.",
+      "Common signs that your windows need replacement include difficulty opening or closing, visible frame deterioration or corrosion, condensation between glass panes, drafts or air leaks, excessive noise penetration, and rising energy bills. If your home was built before 2002 in South Florida, your windows almost certainly pre-date current impact requirements and should be evaluated. A free in-home assessment connects you with a licensed contractor who can look at the windows and recommend the next step.",
   },
   {
     question: "How much does window replacement cost in South Florida?",
     answer:
-      "Window replacement costs in South Florida depend on the number of windows, sizes, styles, and the impact glass options selected. On average, homeowners invest between $500 and $1,500 per window including professional installation and permit handling. A full-home replacement for an average-sized South Florida home with 12 to 18 windows typically ranges from $8,000 to $25,000. We provide free detailed estimates and offer financing options starting at $89 per month.",
+      "Window replacement costs in South Florida depend on the number of windows, sizes, styles, and the impact glass options selected. On average, homeowners invest between $500 and $1,500 per window including professional installation and permit handling. A full-home replacement for an average-sized South Florida home with 12 to 18 windows typically ranges from $8,000 to $25,000. A free detailed estimate comes from a licensed contractor in your area. Financing options starting at $89 per month are listed on the financing page.",
   },
   {
     question: "Can I replace my windows one room at a time?",
     answer:
-      "Yes. Many South Florida homeowners choose to replace their windows in phases, prioritizing the most critical or visible areas first. Common approaches include starting with the front-facing windows for curb appeal, replacing the largest openings first for maximum protection, or doing one floor at a time. We structure our proposals to accommodate phased replacement and can schedule multiple visits over time as your budget allows.",
+      "Yes. Many South Florida homeowners choose to replace their windows in phases, prioritizing the most critical or visible areas first. Common approaches include starting with the front-facing windows for curb appeal, replacing the largest openings first for maximum protection, or doing one floor at a time. The licensed contractor can write the proposal for phased replacement and schedule visits over time as your budget allows.",
   },
   {
     question: "How long does a full window replacement take?",
     answer:
-      "A complete window replacement for an average South Florida home takes 1 to 3 days of on-site installation work. Licensed installers typically replace 6 to 10 windows per day depending on size and complexity. The total project timeline from order to completion is usually 4 to 8 weeks, with most of that time dedicated to manufacturing your custom-sized impact windows. The licensed contractor pulls the permits before installation and schedules inspections after completion.",
+      "A complete window replacement for an average South Florida home takes 1 to 3 days of on-site installation work. A licensed contractor's crew typically replaces 6 to 10 windows per day depending on size and complexity. The total project timeline from order to completion is usually 4 to 8 weeks, with most of that time dedicated to manufacturing your custom-sized impact windows. The licensed contractor pulls the permits before installation and schedules inspections after completion.",
   },
   {
     question: "Will replacing my windows require drywall or stucco repair?",
     answer:
-      "In most cases, impact window replacement can be completed with minimal disruption to your interior drywall or exterior stucco. A typical replacement removes the old window and sets the new impact window in the existing opening, then seals and finishes the trim. Some homes with unusual framing conditions or significant structural deterioration may require minor stucco patching, which your licensed installer handles as part of the installation.",
+      "In most cases, impact window replacement can be completed with minimal disruption to your interior drywall or exterior stucco. A typical replacement removes the old window and sets the new impact window in the existing opening, then seals and finishes the trim. Some homes with unusual framing conditions or significant structural deterioration may require minor stucco patching, which the licensed contractor handles as part of the installation.",
   },
   {
     question: "Do I need a permit to replace windows in South Florida?",
     answer:
-      "Yes. All window replacements in Miami-Dade, Broward, and Palm Beach counties require a building permit. The permit ensures that the new windows meet current Florida Building Code requirements for hurricane protection, energy efficiency, and structural integrity. Florida Impact Windows & Doors handles the entire permit process for you, from application through final inspection, at no additional charge. This is included in every window replacement project.",
+      "Yes. All window replacements in Miami-Dade, Broward, and Palm Beach counties require a building permit. The permit ensures that the new windows meet current Florida Building Code requirements for hurricane protection, energy efficiency, and structural integrity. The licensed contractor matched to your area handles the permit process, from application through final inspection. Florida Impact Windows & Doors does not pull permits.",
   },
 ];
 
@@ -201,10 +201,10 @@ export default function WindowReplacementPage() {
               Florida Impact Windows & Doors connects homeowners across Miami-Dade, Broward, and Palm Beach with a licensed contractor for window replacement, from single-family houses to waterfront homes. The project starts when that contractor looks at the existing windows, measures every opening, and talks through style, glass, and budget.
             </p>
             <p>
-              Our replacement process is designed to minimize disruption to your daily life. The licensed contractor handles permitting with your local building department, order your custom-sized impact windows from our manufacturing partners, and schedule installation at a time that works for your family. A licensed crew usually completes a whole-home replacement in one to three days, carefully removing old windows, installing new impact windows with proper structural anchoring and waterproofing, and finishing both interior and exterior trim. We clean up completely before leaving and schedule the final building inspection on your behalf.
+              The replacement process is designed to minimize disruption to your daily life. The licensed contractor handles permitting with your local building department, orders the custom-sized impact windows, and schedules installation at a time that works for your family. A licensed crew usually completes a whole-home replacement in one to three days, carefully removing old windows, installing new impact windows with proper structural anchoring and waterproofing, and finishing both interior and exterior trim. That contractor cleans up and schedules the final building inspection.
             </p>
             <p>
-              For homeowners concerned about cost, we offer flexible financing options that make window replacement accessible at every budget level. Many clients find that the combination of lower energy bills, reduced insurance premiums, and increased property value means their new impact windows effectively pay for themselves over time. We also accommodate phased replacement projects, allowing you to upgrade your home room by room or section by section as your budget permits.
+              For homeowners concerned about cost, financing options can make window replacement more accessible. Many homeowners find that the combination of lower energy bills, reduced insurance premiums, and increased property value means their new impact windows effectively pay for themselves over time. Phased replacement is also possible, so you can upgrade room by room or section by section as your budget permits.
             </p>
           </div>
         </div>
@@ -287,13 +287,12 @@ export default function WindowReplacementPage() {
               </p>
               <ul className="space-y-4">
                 {[
-                  "Over 5,000 windows replaced across South Florida",
-                  "Precise laser measurement for custom-fit windows",
-                  "Installation by a licensed contractor",
-                  "Complete removal, disposal, and cleanup included",
+                  "A licensed contractor measures each opening for custom-fit windows",
+                  "Installation by an independent, state-licensed contractor",
+                  "Removal, disposal, and cleanup by the installing contractor",
                   "Proper structural anchoring and waterproof sealing",
-                  "Full permitting and final inspection coordination",
-                  "Interior and exterior trim finishing included",
+                  "Permitting and final inspection by the licensed contractor",
+                  "Interior and exterior trim finishing",
                   "Financing options starting at $89 per month",
                 ].map((item) => (
                   <li key={item} className="flex items-start gap-3">
@@ -306,7 +305,7 @@ export default function WindowReplacementPage() {
             <div className="bg-white/5 backdrop-blur-sm rounded-2xl p-10 border border-white/10">
               <h3 className="text-2xl font-bold text-white mb-6 font-display">Start Your Window Replacement</h3>
               <p className="text-gray-400 mb-8">
-                Get a detailed, no-pressure estimate for replacing your windows with modern impact glass. Our specialists handle everything from measurement to final inspection.
+                Get a detailed, no-pressure estimate for replacing your windows with modern impact glass. A licensed contractor in your area handles measurement, installation, and the final inspection.
               </p>
               <Link
                 href="/get-estimate/"

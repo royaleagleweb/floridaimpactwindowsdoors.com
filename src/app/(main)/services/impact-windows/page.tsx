@@ -19,7 +19,7 @@ const benefits = [
     icon: "🛡️",
     title: "Category 5 Hurricane Protection",
     description:
-      "Our impact windows are tested and certified to withstand wind speeds up to 200 mph and large missile impacts, meeting Florida Building Code and Miami-Dade NOA requirements.",
+      "Impact windows licensed contractors install are tested and certified to withstand wind speeds up to 200 mph and large missile impacts, meeting Florida Building Code and Miami-Dade NOA requirements.",
   },
   {
     icon: "💰",
@@ -68,7 +68,7 @@ const faqs = [
   {
     question: "How much do impact windows cost in South Florida?",
     answer:
-      "Impact window pricing varies based on size, style, glass type, and manufacturer. On average, South Florida homeowners invest between $500 and $1,500 per window including installation. Single hung impact windows are typically the most affordable, while large sliding or custom shapes cost more. We provide free in-home estimates with transparent pricing and flexible financing options starting at $89 per month.",
+      "Impact window pricing varies based on size, style, glass type, and manufacturer. On average, South Florida homeowners invest between $500 and $1,500 per window including installation. Single hung impact windows are typically the most affordable, while large sliding or custom shapes cost more. A free in-home estimate connects you with a licensed contractor who prices the openings. Financing options starting at $89 per month are listed on the financing page.",
   },
   {
     question: "Do impact windows really lower insurance premiums?",
@@ -93,7 +93,7 @@ const faqs = [
   {
     question: "What impact window brands are available?",
     answer:
-      "We are not an authorized dealer for the top impact window manufacturers including PGT, CGI, ES Windows, and Custom Window Systems (CWS). Each brand offers unique advantages in terms of design, performance, and warranty coverage. During your free consultation, we help you choose the best brand and product line for your home and budget.",
+      "We are not an authorized dealer for the top impact window manufacturers including PGT, CGI, ES Windows, and Custom Window Systems (CWS). Each brand offers unique advantages in terms of design, performance, and warranty coverage. During a free consultation, a licensed contractor can help you choose a brand and product line for your home and budget.",
   },
 ];
 
@@ -114,7 +114,7 @@ export default function ImpactWindowsPage() {
             <div>
             <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/10 rounded-full px-4 py-1.5 mb-6">
               <span className="w-2 h-2 bg-palm-400 rounded-full animate-pulse" />
-              <span className="text-sm text-palm-300 font-medium">South Florida&apos;s Impact Window Specialists</span>
+              <span className="text-sm text-palm-300 font-medium">South Florida Impact Window Referrals</span>
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold font-display text-white leading-tight mb-6">
               <span className="gradient-text">Impact Windows</span> from a Hollywood office
@@ -269,7 +269,7 @@ export default function ImpactWindowsPage() {
               Impact Window Types
             </h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              Every home is unique. We offer a full range of impact window styles to match your architecture, preferences, and budget.
+              Every home is unique. Licensed contractors install a full range of impact window styles to match your architecture, preferences, and budget.
             </p>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
@@ -297,7 +297,7 @@ export default function ImpactWindowsPage() {
 
       <RelatedGuides
         heading="South Florida impact window guides"
-        intro="Cost, HVHZ paperwork, noise, condensation, and insurance forms — the topics we cover on estimates from the Hollywood shop."
+        intro="Cost, HVHZ paperwork, noise, condensation, and insurance forms — topics homeowners ask about when they request an estimate from the Hollywood office."
         guides={impactWindowGuides}
       />
 

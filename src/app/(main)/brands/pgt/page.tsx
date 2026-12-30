@@ -6,7 +6,7 @@ import { faqPageJsonLd } from "@/lib/faqSchema";
 export const metadata: Metadata = {
   title: "PGT Impact Windows South Florida | Product Referrals",
   description:
-    "Licensed contractors install PGT impact windows in South Florida — not a WinGuard dealer, not the manufacturer. Permits pulled, Hollywood shop. Free estimates. (754) 600-4876.",
+    "Licensed contractors install PGT impact windows in South Florida — not a WinGuard dealer, not the manufacturer. The contractor pulls the permit. Hollywood office. Free estimates. (754) 600-4876.",
   alternates: { canonical: "https://floridaimpactwindowsdoors.com/brands/pgt/" },
 };
 
@@ -299,10 +299,10 @@ export default function PGTBrandPage() {
           </h2>
           <div className="space-y-6 text-gray-600 leading-relaxed text-lg">
             <p>
-              PGT is the brand we reach for when the job is a whole house, not a single trophy opening. WinGuard is the impact line most Broward and Miami-Dade inspectors already know how to read on a permit. EnergyVue is the conversation when vinyl thermal performance is the priority on that same impact path. We do not need a custom coastal series to replace fifteen single-hungs and a two-panel slider in Hollywood Hills or west Miramar.
+              PGT is a common choice when the job is a whole house, not a single trophy opening. WinGuard is the impact line most Broward and Miami-Dade inspectors already know how to read on a permit. EnergyVue is the conversation when vinyl thermal performance is the priority on that same impact path. A custom coastal series is not required to replace fifteen single-hungs and a two-panel slider in Hollywood Hills or west Miramar.
             </p>
             <p>
-              Inland and suburban openings — CBS ranches, two-story planned-community homes, typical lanai sliders — are PGT&apos;s home turf. Oceanfront condos and floor-to-ceiling glass still can be PGT when the NOA and design pressure match the elevation; they are not automatically a CGI job. The split is the opening, not the zip code. If the unit is a standard residential size with an HVHZ approval, WinGuard is usually the simpler specification. If the unit is an oversized multi-slide facing the Atlantic, we price{" "}
+              Inland and suburban openings — CBS ranches, two-story planned-community homes, typical lanai sliders — are PGT&apos;s home turf. Oceanfront condos and floor-to-ceiling glass still can be PGT when the NOA and design pressure match the elevation; they are not automatically a CGI job. The split is the opening, not the zip code. If the unit is a standard residential size with an HVHZ approval, WinGuard is usually the simpler specification. If the unit is an oversized multi-slide facing the Atlantic, a licensed contractor can price{" "}
               <Link href="/brands/cgi/" className="text-palm-600 font-semibold hover:text-palm-700 underline underline-offset-2">CGI</Link>{" "}
               on the same list so you can see why the heavier assembly costs more.
             </p>
@@ -401,7 +401,7 @@ export default function PGTBrandPage() {
       </section>
 
       <PageFaqSection
-        heading="PGT impact windows — questions we get in the Hollywood shop"
+        heading="PGT impact windows — questions homeowners ask"
         faqs={pgtFaqs}
       />
 

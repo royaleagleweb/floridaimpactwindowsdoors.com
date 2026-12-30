@@ -7,7 +7,7 @@ import { serviceIndexGuides } from "@/lib/guideLinks";
 export const metadata: Metadata = {
   title: "Our Services | Impact Windows, Doors & Hurricane Protection",
   description:
-    "Impact windows, impact doors, shutters, and replacements installed from 3001 N 29th Ave Suite C, Hollywood. HVHZ/NOA in Miami-Dade and Broward. Free estimates. (754) 600-4876.",
+    "Impact windows, impact doors, shutters, and replacements. We connect homeowners with licensed contractors from our Hollywood office at 3001 N 29th Ave Suite C. HVHZ/NOA in Miami-Dade and Broward. Free estimates. (754) 600-4876.",
   alternates: {
     canonical: "https://floridaimpactwindowsdoors.com/services/",
   },
@@ -107,10 +107,11 @@ export default function ServicesPage() {
               Impact Window &amp; Door Services
             </h1>
             <p className="text-lg text-gray-400 leading-relaxed">
-              Impact windows, impact doors, shutters, and replacements — measured
-              and permitted from our Hollywood shop. Miami-Dade and Broward jobs
-              use HVHZ/NOA products. Palm Beach jobs often use an FL#. Every
-              project is led by an owner.
+              Impact windows, impact doors, shutters, and replacements. We
+              connect homeowners with independent, state-licensed contractors
+              who measure, permit, and install. Miami-Dade and Broward jobs
+              use HVHZ/NOA products. Palm Beach jobs often use an FL#. The
+              office is at 3001 N 29th Ave Suite C, Hollywood.
             </p>
           </div>
         </div>
