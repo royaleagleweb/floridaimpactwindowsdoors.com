@@ -179,7 +179,7 @@ function getRecommendation(answers: Record<string, string>): Recommendation {
     return {
       service: "Window Replacement",
       description:
-        "Upgrading your windows improves your home\u2019s comfort, appearance, and protection. We carry top brands like PGT, CGI, and ES Windows in every style.",
+        "Upgrading your windows improves your home\u2019s comfort, appearance, and protection. Licensed contractors install brands such as PGT, CGI, and ES Windows in every style.",
       reasons: [
         "Top brands: PGT, CGI, ES Windows",
         "Every style: single-hung, casement, sliding, and more",

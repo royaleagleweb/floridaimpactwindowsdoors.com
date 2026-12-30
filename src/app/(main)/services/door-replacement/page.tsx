@@ -313,13 +313,13 @@ export default function DoorReplacementPage() {
         </div>
       </section>
 
-      {/* Brands We Carry */}
+      {/* Door brands */}
       <section className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <span className="inline-block text-sm font-semibold text-palm-600 uppercase tracking-wider mb-3">Our Brands</span>
+            <span className="inline-block text-sm font-semibold text-palm-600 uppercase tracking-wider mb-3">Product lines</span>
             <h2 className="text-3xl md:text-4xl font-bold font-display text-gray-900 mb-4">
-              Premium Impact Door Brands We Carry
+              Impact Door Brands Homeowners Ask About
             </h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
               We are not an authorized dealer for the top impact door manufacturers in the industry. Each brand offers distinct advantages in design, durability, and warranty coverage.
