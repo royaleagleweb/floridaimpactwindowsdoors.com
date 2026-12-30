@@ -136,7 +136,7 @@ export default function CWSBrandPage() {
               <span className="gradient-text">Product Referrals</span>
             </h1>
             <p className="text-lg text-gray-300 mb-8 max-w-2xl leading-relaxed">
-              CWS is the line we quote when the opening is not a catalog single-hung: a custom shape, a narrow-sightline wall, or a multi-slide that other plants will not stamp. We are the Hollywood office — CWS manufactures; a licensed contractor in your area measures, permits, and sets the unit.
+              CWS is a line a licensed contractor may quote when the opening is not a catalog single-hung: a custom shape, a narrow-sightline wall, or a multi-slide that other plants will not stamp. We are the Hollywood office — CWS manufactures; a licensed contractor in your area measures, permits, and sets the unit.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link
@@ -163,11 +163,11 @@ export default function CWSBrandPage() {
         <div className="max-w-4xl mx-auto px-4">
           <span className="inline-block text-sm font-semibold text-palm-600 uppercase tracking-wider mb-3">About CWS</span>
           <h2 className="text-3xl md:text-4xl font-bold font-display text-gray-900 mb-8">
-            When Do We Specify CWS Instead of PGT or ES?
+            When Does a Contractor Specify CWS Instead of PGT or ES?
           </h2>
           <div className="space-y-6 text-gray-600 leading-relaxed text-lg">
             <p>
-              We specify Custom Window Systems when the opening is the problem: a geometric lite, a multi-slide that needs a pocket or stack, or a sightline an architect already drew. PGT WinGuard covers most whole-house lists. ES Windows is the value aluminum path. CWS is not a cheaper PGT — it is the custom-shape and large-format conversation.
+              A licensed contractor may specify Custom Window Systems when the opening is the problem: a geometric lite, a multi-slide that needs a pocket or stack, or a sightline an architect already drew. PGT WinGuard covers most whole-house lists. ES Windows is the value aluminum path. CWS is not a cheaper PGT — it is the custom-shape and large-format conversation.
             </p>
             <p>
               What distinguishes CWS from the rest of the field is their willingness to push design boundaries. Where traditional impact window manufacturers stick to standard rectangular shapes and conventional frame profiles, CWS embraces custom geometry, ultra-narrow sightlines, and large-format door systems that blur the line between indoor and outdoor living. Their multi-slide doors, oversized pivot entries, and custom geometric fixed windows give architects tools that previously were only available in non-impact configurations, unlocking design possibilities for hurricane-zone homes that were difficult or impossible to achieve a decade ago.
@@ -291,7 +291,7 @@ export default function CWSBrandPage() {
             CWS publishes a full catalog, including custom-fabricated items. Florida Impact Windows & Doors is not an authorized CWS dealer. A licensed contractor installs those products, including large doors and custom shapes, to the manufacturer's instructions.
           </p>
           <p className="text-lg text-gray-600 mb-8 leading-relaxed max-w-3xl mx-auto">
-            If you are working with an architect or builder on a custom home or a major renovation, our team can collaborate directly with your design professionals to specify the right CWS products, confirm structural requirements, and coordinate installation scheduling. We bring the local knowledge and hands-on expertise that turns architectural drawings into a finished home protected by some of the most design-forward impact products available.
+            If you are working with an architect or builder on a custom home or a major renovation, a licensed contractor can collaborate with your design professionals to specify CWS products, confirm structural requirements, and schedule installation. Florida Impact Windows &amp; Doors connects you with that contractor.
           </p>
           <p className="text-lg text-gray-600 mb-8 leading-relaxed max-w-3xl mx-auto">
             Related reading:{" "}

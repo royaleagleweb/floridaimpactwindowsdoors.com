@@ -72,12 +72,12 @@ const faqs = [
   {
     question: "How much do impact doors cost in Miami and South Florida?",
     answer:
-      "Impact door pricing depends on the type, size, glass options, and hardware selected. Standard impact sliding glass doors typically range from $1,500 to $4,000 installed, while premium entry doors with decorative glass can range from $2,000 to $6,000. French impact doors generally cost between $2,500 and $5,500. We provide free in-home estimates with detailed pricing and offer flexible financing options.",
+      "Impact door pricing depends on the type, size, glass options, and hardware selected. Standard impact sliding glass doors typically range from $1,500 to $4,000 installed, while premium entry doors with decorative glass can range from $2,000 to $6,000. French impact doors generally cost between $2,500 and $5,500. A free in-home estimate connects you with a licensed contractor who prices the openings. Financing options are available.",
   },
   {
     question: "Can I replace my regular sliding glass door with an impact sliding door?",
     answer:
-      "Yes. Impact sliding glass door replacement is one of the most common upgrades we perform in South Florida. In most cases, a new impact sliding door can be installed into the existing opening with minimal modifications to the surrounding wall or frame. The licensed contractor handles the removal, installation, waterproofing, and finishing in a single visit, typically completing the work in half a day per door.",
+      "Yes. Impact sliding glass door replacement is one of the most common upgrades homeowners request in South Florida. In most cases, a new impact sliding door can be installed into the existing opening with minimal modifications to the surrounding wall or frame. The licensed contractor handles the removal, installation, waterproofing, and finishing in a single visit, typically completing the work in half a day per door.",
   },
   {
     question: "Do impact doors qualify for insurance discounts in Florida?",
@@ -228,21 +228,21 @@ export default function ImpactDoorsPage() {
             <div>
               <span className="inline-block text-sm font-semibold text-palm-400 uppercase tracking-wider mb-3">Why Choose Us</span>
               <h2 className="text-3xl md:text-4xl font-bold font-display text-white mb-6">
-                South Florida&apos;s Trusted Impact Door Installers
+                Impact Door Installation in South Florida
               </h2>
               <p className="text-gray-400 mb-8 leading-relaxed">
-                Florida Impact Windows & Doors brings specialized expertise to every impact door installation. Doors require precision fitting and structural anchoring that only experienced professionals can deliver reliably.
+                Florida Impact Windows &amp; Doors connects homeowners with independent, state-licensed contractors for impact door installation. Doors require precision fitting and structural anchoring that only experienced professionals can deliver reliably. The matched contractor does that work.
               </p>
               <ul className="space-y-4">
                 {[
-                  "Expert measurement and custom ordering for perfect fit",
-                  "Factory-trained installers for PGT, CGI, ES, and CWS doors",
+                  "A licensed contractor measures and orders custom-fit doors",
+                  "Independent contractors install PGT, CGI, ES, and CWS doors",
                   "Proper structural anchoring and waterproofing at every opening",
-                  "Complete permit handling for Miami-Dade, Broward, and Palm Beach",
+                  "The licensed contractor handles permits for Miami-Dade, Broward, and Palm Beach",
                   "Multi-point locking hardware installation and adjustment",
-                  "Comprehensive cleanup and debris removal after installation",
-                  "Manufacturer warranty registration and documentation",
-                  "Post-installation support and hardware adjustment service",
+                  "Cleanup and debris removal after installation",
+                  "Manufacturer warranty registration and documentation from the contractor",
+                  "Post-installation hardware adjustment by the installing contractor",
                 ].map((item) => (
                   <li key={item} className="flex items-start gap-3">
                     <svg className="w-5 h-5 text-palm-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" /></svg>
@@ -254,7 +254,7 @@ export default function ImpactDoorsPage() {
             <div className="bg-white/5 backdrop-blur-sm rounded-2xl p-10 border border-white/10">
               <h3 className="text-2xl font-bold text-white mb-6 font-display">Get a Free Door Consultation</h3>
               <p className="text-gray-400 mb-8">
-                Our door specialists will visit your home, evaluate your existing doors, and recommend the ideal impact door solutions for your needs and budget.
+                A licensed contractor in your area will visit your home, evaluate your existing doors, and recommend impact door options for your needs and budget.
               </p>
               <Link
                 href="/get-estimate/"

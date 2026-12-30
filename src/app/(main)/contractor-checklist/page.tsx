@@ -63,7 +63,7 @@ const checklistSections = [
     description:
       "The quality of your installation matters just as much as the product itself. Ask the right questions about who performs the work, what is included, and what happens after installation day.",
     items: [
-      "Clarify if installers are W-2 employees or subcontractors",
+      "Clarify if the crew members are W-2 employees or subcontractors",
       "If subcontractors are used, request proof of their licensing and insurance",
       "Confirm the scope includes full cleanup and debris removal",
       "Verify that stucco, drywall, and trim repairs are included",

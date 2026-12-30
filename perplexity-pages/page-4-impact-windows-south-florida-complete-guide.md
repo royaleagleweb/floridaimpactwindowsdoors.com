@@ -91,7 +91,7 @@ Yes. Many pre-1990s South Florida homes have non-impact windows that can be upgr
 - **Non-standard sizes**: Older openings may require custom fabrication
 - **Structural reinforcement**: Heavier impact assemblies may need additional support
 - **Historic districts**: Modern impact windows come in styles that complement traditional architecture
-- **Stucco and masonry**: Experienced installers know how to work with older construction methods
+- **Stucco and masonry**: Experienced licensed contractors know how to work with older construction methods
 
 ([Source](https://floridaimpactwindowsdoors.com/faq/))
 

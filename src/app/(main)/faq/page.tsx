@@ -408,7 +408,7 @@ export default function FAQPage() {
                 Visit Us
               </h3>
               <p className="text-gray-600 text-sm mb-4">
-                See our showroom in South Florida
+                See the Hollywood office
               </p>
               <Link
                 href="/contact/"

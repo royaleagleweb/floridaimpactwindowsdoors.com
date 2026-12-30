@@ -253,7 +253,7 @@ export default function GarageDoorsPage() {
             Impact Garage Door Installation Across South Florida
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto mb-10">
-            From Homestead to Jupiter, our team provides professional impact garage door installation throughout Miami-Dade, Broward, and Palm Beach County.
+            From Homestead to Jupiter, we connect homeowners with licensed contractors for impact garage door installation throughout Miami-Dade, Broward, and Palm Beach County.
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             {["Miami", "Fort Lauderdale", "West Palm Beach", "Boca Raton", "Coral Gables", "Hollywood", "Pembroke Pines", "Aventura", "Doral", "Weston", "Jupiter", "Delray Beach"].map((city) => (

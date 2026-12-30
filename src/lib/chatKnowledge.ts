@@ -60,7 +60,7 @@ export const ANSWERS = {
   areas:
     "We connect homeowners across Miami-Dade, Broward, and Palm Beach with independent, state-licensed contractors who measure, permit, and install. The office is at 3001 N 29th Ave Suite C in Hollywood, and a free estimate starts with your ZIP or city.",
   talk:
-    "Call (754) 600-4876 Monday through Friday, 8:00 AM to 6:00 PM, or Saturday, 9:00 AM to 3:00 PM. We are closed Sunday. You can also email info@floridaimpactwindowsdoors.com or visit the showroom at 3001 N 29th Ave Suite C, Hollywood, FL 33020.",
+    "Call (754) 600-4876 Monday through Friday, 8:00 AM to 6:00 PM, or Saturday, 9:00 AM to 3:00 PM. We are closed Sunday. You can also email info@floridaimpactwindowsdoors.com or visit the office at 3001 N 29th Ave Suite C, Hollywood, FL 33020.",
   estimate:
     "A free in-home estimate is how a licensed contractor in your area measures your openings and prepares a written proposal, with no obligation. Share a few details in this chat, or call (754) 600-4876.",
   brands:
@@ -78,7 +78,7 @@ export const ANSWERS = {
   energy:
     "Low-E impact glass is meant to cut solar heat gain so the air conditioner works less, while the laminated glass still provides hurricane protection. A free estimate is how the glass is matched to your openings.",
   noise:
-    "Laminated impact glass and tighter seals reduce outside noise from traffic, construction, and nearby activity. Noise reduction is one of the everyday benefits listed with our impact windows, along with UV blocking.",
+    "Laminated impact glass and tighter seals reduce outside noise from traffic, construction, and nearby activity. Noise reduction is one of the everyday benefits of impact windows, along with UV blocking.",
   commercial:
     "We connect businesses, storefronts, condos, and HOA communities across Miami-Dade, Broward, and Palm Beach with a licensed contractor for impact windows and doors. A free estimate is the way to scope a commercial opening.",
   careers:

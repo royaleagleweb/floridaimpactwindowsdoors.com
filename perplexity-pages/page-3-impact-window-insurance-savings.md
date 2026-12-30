@@ -30,7 +30,7 @@ The inspector verifies that all openings meet Florida Building Code standards. I
 
 ### What the Inspection Costs
 
-A Wind Mitigation Inspection typically costs **$75 to $150** — a minimal expense compared to the annual savings it unlocks. Many impact window installers can recommend qualified inspectors ([Source](https://floridaimpactwindowsdoors.com/services/impact-windows/)).
+A Wind Mitigation Inspection typically costs **$75 to $150** — a minimal expense compared to the annual savings it unlocks. Many impact window contractors can recommend qualified inspectors ([Source](https://floridaimpactwindowsdoors.com/services/impact-windows/)).
 
 ## Understanding Florida's Mitigation Discount Law
 

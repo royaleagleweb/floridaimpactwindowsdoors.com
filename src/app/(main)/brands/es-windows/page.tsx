@@ -406,7 +406,7 @@ export default function ESWindowsBrandPage() {
             ES Windows publishes a full product line. Florida Impact Windows & Doors is not an authorized ES Windows dealer and does not set dealer pricing. A licensed contractor can install those products. A licensed contractor in your area handles installation and the permit. You get a written estimate before any work starts.
           </p>
           <p className="text-lg text-gray-600 mb-8 leading-relaxed max-w-3xl mx-auto">
-            Our team will help you determine whether ES Windows is the right fit for your home based on your priorities, your budget, and the specific requirements of your property. We are transparent about the differences between brands and will always recommend the product that best matches your situation, because our goal is a satisfied customer, not just a sale.
+            A licensed contractor can help you determine whether ES Windows fits your home based on your priorities, your budget, and the requirements of the property. Florida Impact Windows &amp; Doors is a referral service and does not install the products.
           </p>
         </div>
       </section>

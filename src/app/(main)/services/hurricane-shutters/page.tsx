@@ -196,13 +196,13 @@ export default function HurricaneShuttersPage() {
               Hurricane shutters have been a cornerstone of storm protection in South Florida for decades. As one of the most proven and cost-effective methods for safeguarding windows, doors, and other openings against hurricane-force winds and debris, shutters remain a popular choice among homeowners throughout Miami-Dade, Broward, and Palm Beach counties. At Florida Impact Windows & Doors, licensed contractors install every major type of hurricane shutter and help you choose the right product based on your home, budget, and protection needs.
             </p>
             <p>
-              The most important factor in hurricane shutter performance is proper installation. Shutters must be anchored into the structural framing of your home using approved fasteners and mounting hardware. Incorrect installation can cause shutters to fail during a storm, leaving your home vulnerable to wind and water intrusion. Licensed installers are trained specifically in South Florida building requirements and follow manufacturer specifications precisely for every project, ensuring your shutters will perform when it matters most.
+              The most important factor in hurricane shutter performance is proper installation. Shutters must be anchored into the structural framing of your home using approved fasteners and mounting hardware. Incorrect installation can cause shutters to fail during a storm, leaving your home vulnerable to wind and water intrusion. Licensed contractors follow South Florida building requirements and the manufacturer specifications for every project, so the shutters can perform when it matters most.
             </p>
             <p>
-              For homeowners who want a budget-friendly path to full hurricane protection, shutters offer an excellent starting point. Protecting every opening in your home with approved shutters qualifies you for wind mitigation insurance discounts that can offset a meaningful portion of the investment over time. Many of our clients begin with hurricane shutters to secure immediate protection and insurance savings, then gradually transition to impact windows and doors as their budget allows.
+              For homeowners who want a budget-friendly path to full hurricane protection, shutters offer an excellent starting point. Protecting every opening in your home with approved shutters qualifies you for wind mitigation insurance discounts that can offset a meaningful portion of the investment over time. Some homeowners begin with hurricane shutters for immediate protection and insurance savings, then later add impact windows and doors as their budget allows.
             </p>
             <p>
-              South Florida&apos;s unique climate demands shutter products built from corrosion-resistant materials. The shutters installed on these projects are commercial-grade extruded aluminum shutters with powder-coat or anodized finishes designed to resist the salt air, humidity, and intense UV exposure that characterize life along the coast from Key Biscayne to Jupiter. Whether your home faces the Atlantic, sits on an Intracoastal lot in Fort Lauderdale, or is nestled in a western Broward suburb like Weston or Coral Springs, our shutter products are engineered for lasting performance in every South Florida environment.
+              South Florida&apos;s unique climate demands shutter products built from corrosion-resistant materials. Licensed contractors install commercial-grade extruded aluminum shutters with powder-coat or anodized finishes designed to resist the salt air, humidity, and intense UV exposure that characterize life along the coast from Key Biscayne to Jupiter. Whether your home faces the Atlantic, sits on an Intracoastal lot in Fort Lauderdale, or is nestled in a western Broward suburb like Weston or Coral Springs, those shutter products are engineered for lasting performance in South Florida.
             </p>
           </div>
         </div>
@@ -217,7 +217,7 @@ export default function HurricaneShuttersPage() {
               Hurricane Shutter Styles
             </h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              We offer the full range of hurricane shutter types to match every budget, aesthetic, and operational preference.
+              Licensed contractors install the full range of hurricane shutter types to match every budget, aesthetic, and operational preference.
             </p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -293,7 +293,7 @@ export default function HurricaneShuttersPage() {
             <div className="bg-white/5 backdrop-blur-sm rounded-2xl p-10 border border-white/10">
               <h3 className="text-2xl font-bold text-white mb-4 font-display">Compare Shutter Options</h3>
               <p className="text-gray-400 mb-6">
-                Not sure which shutter type is right for your home? Our specialists will evaluate your property and recommend the best combination of style, protection, and value.
+                Not sure which shutter type is right for your home? A licensed contractor in your area can evaluate the property and recommend a combination of style, protection, and value.
               </p>
               <Link
                 href="/get-estimate/"

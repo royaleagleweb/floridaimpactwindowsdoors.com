@@ -20,7 +20,7 @@ const countyDescriptions: Record<string, string> = {
   Broward:
     "Broward County stretches from the Atlantic coast to the Everglades, with diverse communities that all share one thing in common: the need for reliable hurricane protection. We serve every city in Broward with expert impact window installation.",
   "Palm Beach":
-    "Palm Beach County features everything from oceanfront estates to western equestrian communities. Whether you live in Boca Raton or Jupiter, our team delivers premium impact window and door solutions tailored to your home. Palm Beach County is a wind-borne debris region, not the High-Velocity Hurricane Zone.",
+    "Palm Beach County features everything from oceanfront estates to western equestrian communities. Whether you live in Boca Raton or Jupiter, we connect homeowners with licensed contractors for impact windows and doors. Palm Beach County is a wind-borne debris region, not the High-Velocity Hurricane Zone.",
   "St. Lucie":
     "St. Lucie County is on the Treasure Coast, north of Palm Beach County. It is not in the High-Velocity Hurricane Zone. Port St. Lucie is the city we list here.",
 };

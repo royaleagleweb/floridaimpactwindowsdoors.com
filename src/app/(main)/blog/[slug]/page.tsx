@@ -186,7 +186,7 @@ export default async function BlogPostPage({
             </div>
             <div>
               <p className="text-white font-semibold">{post.author}</p>
-              <p className="text-sm text-gray-400">Impact Window Specialists</p>
+              <p className="text-sm text-gray-400">Impact window referral service</p>
             </div>
           </div>
         </div>

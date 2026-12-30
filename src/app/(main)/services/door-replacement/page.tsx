@@ -72,7 +72,7 @@ const faqs = [
   {
     question: "How much does door replacement cost in South Florida?",
     answer:
-      "Door replacement costs vary by type and size. Standard impact sliding glass door replacement typically costs $1,800 to $4,500 installed. Impact entry door replacement ranges from $2,000 to $6,000 depending on style and decorative options. French door replacement generally costs $2,500 to $5,500. These prices include removal of the old door, installation of the new impact door, hardware, weatherproofing, trim finishing, and permit handling. We offer flexible financing options for every budget.",
+      "Door replacement costs vary by type and size. Standard impact sliding glass door replacement typically costs $1,800 to $4,500 installed. Impact entry door replacement ranges from $2,000 to $6,000 depending on style and decorative options. French door replacement generally costs $2,500 to $5,500. These prices include removal of the old door, installation of the new impact door, hardware, weatherproofing, trim finishing, and permit handling by the licensed contractor. Financing options are listed on the financing page.",
   },
   {
     question: "Can you replace a standard sliding door with a wider impact sliding door?",
@@ -177,10 +177,10 @@ export default function DoorReplacementPage() {
               Doors are among the most visible and frequently used elements of any South Florida home. The front entry door creates a first impression for every visitor. The sliding glass doors at the back of the house define how your family connects with the patio, pool, and outdoor living areas that are central to the South Florida lifestyle. When these doors become worn, damaged, or simply outdated, replacing them with modern impact-rated models delivers an immediate and transformative improvement to both the function and appearance of your home.
             </p>
             <p>
-              At Florida Impact Windows & Doors, we specialize in door replacement projects of every size, from a single entry door upgrade to a complete replacement of every door in the home. Our most common project is sliding glass door replacement, which is in high demand across South Florida because so many homes built from the 1960s through the 1990s still have their original non-impact aluminum sliders. These aging doors are typically difficult to operate, poorly insulated, noisy, and provide zero hurricane protection. Replacing them with modern impact sliding glass doors is one of the best improvements a South Florida homeowner can make.
+              Florida Impact Windows &amp; Doors connects homeowners with licensed contractors for door replacement projects of every size, from a single entry door upgrade to a complete replacement of every door in the home. Sliding glass door replacement is in high demand across South Florida because so many homes built from the 1960s through the 1990s still have their original non-impact aluminum sliders. These aging doors are typically difficult to operate, poorly insulated, noisy, and provide zero hurricane protection. Replacing them with modern impact sliding glass doors is one of the best improvements a South Florida homeowner can make.
             </p>
             <p>
-              Every door replacement project begins with a detailed assessment at your home. Our project manager evaluates the condition of your existing doors, measures each opening precisely, and discusses your preferences for style, color, hardware, and glass options. We then prepare a comprehensive proposal that includes product specifications, pricing, a timeline, and financing options. Once you approve the project, the licensed contractor handles permitting, order your custom doors, and schedule installation at a date that works for your family.
+              Every door replacement project begins with a detailed assessment at your home. The licensed contractor evaluates the condition of your existing doors, measures each opening, and discusses your preferences for style, color, hardware, and glass options. That contractor prepares a written proposal with product specifications, pricing, a timeline, and financing options. Once you approve the project, the licensed contractor handles permitting, orders the custom doors, and schedules installation at a date that works for your family.
             </p>
             <p>
               Installation quality is critical for doors because they must withstand both daily use and extreme storm conditions. The licensed contractor uses the manufacturer's installation method, including structural anchoring, threshold waterproofing, and multi-point lock alignment. That contractor sets and adjusts every door, checks the weatherstripping, and finishes the trim. After installation, the contractor schedules the building inspection and leaves the warranty paperwork.
@@ -228,21 +228,21 @@ export default function DoorReplacementPage() {
             <div>
               <span className="inline-block text-sm font-semibold text-palm-400 uppercase tracking-wider mb-3">Why Choose Us</span>
               <h2 className="text-3xl md:text-4xl font-bold font-display text-white mb-6">
-                South Florida&apos;s Door Replacement Professionals
+                Door Replacement with Licensed Contractors
               </h2>
               <p className="text-gray-400 mb-8 leading-relaxed">
-                Door replacement demands precision fitting, structural expertise, and attention to waterproofing details that only experienced specialists can deliver consistently.
+                Door replacement demands precision fitting, structural expertise, and attention to waterproofing details. An independent, state-licensed contractor in your area does that work.
               </p>
               <ul className="space-y-4">
                 {[
-                  "Expert measurement for perfect custom door fit",
-                  "Structural opening modifications when needed",
-                  "Factory-trained installers for all major brands",
+                  "A licensed contractor measures each opening for a custom door fit",
+                  "Structural opening modifications when the contractor finds they are needed",
+                  "Independent contractors install doors from major brands",
                   "Proper threshold and sill waterproofing systems",
                   "Multi-point lock installation and precision adjustment",
-                  "Complete old door removal, disposal, and site cleanup",
-                  "All permitting and inspection coordination included",
-                  "Post-installation service for hardware adjustment",
+                  "Old door removal, disposal, and site cleanup",
+                  "Permitting and inspection coordination by the licensed contractor",
+                  "Post-installation hardware adjustment by the installing contractor",
                 ].map((item) => (
                   <li key={item} className="flex items-start gap-3">
                     <svg className="w-5 h-5 text-palm-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" /></svg>
@@ -254,7 +254,7 @@ export default function DoorReplacementPage() {
             <div className="bg-white/5 backdrop-blur-sm rounded-2xl p-10 border border-white/10">
               <h3 className="text-2xl font-bold text-white mb-6 font-display">Plan Your Door Replacement</h3>
               <p className="text-gray-400 mb-8">
-                Our door replacement specialists will assess your existing doors, show you product options, and provide a detailed estimate tailored to your needs and budget.
+                A licensed contractor in your area will assess your existing doors, show you product options, and provide a detailed estimate tailored to your needs and budget.
               </p>
               <Link
                 href="/get-estimate/"
@@ -290,7 +290,7 @@ export default function DoorReplacementPage() {
               {
                 step: "02",
                 title: "Product Selection",
-                description: "Choose from our curated lineup of premium impact door brands. We bring samples, color swatches, and hardware options so you can see and feel the materials before making your final selection.",
+                description: "Choose from impact door brands the licensed contractor can quote, including samples, color swatches, and hardware options so you can see the materials before you decide.",
               },
               {
                 step: "03",
@@ -300,7 +300,7 @@ export default function DoorReplacementPage() {
               {
                 step: "04",
                 title: "Final Inspection",
-                description: "We coordinate the required building department inspection to verify code compliance. After approval, we walk you through your new doors, register warranties, and ensure your complete satisfaction.",
+                description: "The licensed contractor coordinates the required building department inspection. After approval, that contractor walks you through the new doors and leaves the warranty paperwork.",
               },
             ].map((process) => (
               <div key={process.step} className="relative">
@@ -313,13 +313,13 @@ export default function DoorReplacementPage() {
         </div>
       </section>
 
-      {/* Brands We Carry */}
+      {/* Door brands */}
       <section className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
-            <span className="inline-block text-sm font-semibold text-palm-600 uppercase tracking-wider mb-3">Our Brands</span>
+            <span className="inline-block text-sm font-semibold text-palm-600 uppercase tracking-wider mb-3">Product lines</span>
             <h2 className="text-3xl md:text-4xl font-bold font-display text-gray-900 mb-4">
-              Premium Impact Door Brands We Carry
+              Impact Door Brands Homeowners Ask About
             </h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
               We are not an authorized dealer for the top impact door manufacturers in the industry. Each brand offers distinct advantages in design, durability, and warranty coverage.
@@ -390,7 +390,7 @@ export default function DoorReplacementPage() {
 
       <RelatedGuides
         heading="Door replacement guides"
-        intro="Entry doors and sliders we replace from the Hollywood shop, including why the door opening matters as much as the windows."
+          intro="Entry doors and sliders homeowners replace through a licensed contractor, including why the door opening matters as much as the windows. The office is in Hollywood."
         guides={doorReplacementGuides}
       />
 

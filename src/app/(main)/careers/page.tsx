@@ -12,7 +12,7 @@ const cultureValues = [
   {
     title: "Craftsmanship First",
     description:
-      "We take pride in doing things the right way. Every member of our team is committed to quality work that protects families and stands the test of time. Cutting corners is never an option.",
+      "We take pride in doing things the right way. The team introduces homeowners to licensed contractors. We do not install windows or doors ourselves.",
   },
   {
     title: "Respect & Teamwork",
@@ -36,7 +36,7 @@ const benefits = [
   "Health, dental, and vision insurance",
   "Paid time off and paid holidays",
   "401(k) retirement plan with company match",
-  "Company vehicle for field positions",
+  "Support for local travel between the office and homeowner meetings",
   "Ongoing product training",
   "Career growth opportunities in a growing company",
   "Supportive, family-oriented work culture",
