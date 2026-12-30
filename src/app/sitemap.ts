@@ -27,6 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/terms-of-service/`, changeFrequency: "yearly", priority: 0.3, lastModified: now },
     { url: `${BASE}/hurricane-tips/`, changeFrequency: "monthly", priority: 0.8, lastModified: now },
     { url: `${BASE}/contractor-checklist/`, changeFrequency: "monthly", priority: 0.8, lastModified: now },
+    { url: `${BASE}/hvhz-window-door-permits/`, changeFrequency: "monthly", priority: 0.8, lastModified: "2026-12-10" },
   ];
 
   /* ── Service pages ──────────────────────────────────── */
